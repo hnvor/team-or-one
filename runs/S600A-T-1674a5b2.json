@@ -1,0 +1,2784 @@
+{
+ "run": "1674a5b2",
+ "batch": "S600A",
+ "size": 600,
+ "setup": "T",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T10:14:04+00:00",
+ "seconds": 288.91,
+ "cost": 1.299652,
+ "failed": false,
+ "score": {
+  "planted": 82,
+  "found": 81,
+  "false_alarms": 1,
+  "precision": 0.9878,
+  "recall": 0.9878,
+  "f1": 0.9878,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "item": "wall hook",
+   "place": "North",
+   "qty": 16
+  },
+  {
+   "item": "wall hook",
+   "place": "South",
+   "qty": 3
+  },
+  {
+   "item": "wall hook",
+   "place": "Dock",
+   "qty": 31
+  },
+  {
+   "item": "wall hook",
+   "place": "Shop",
+   "qty": 26
+  },
+  {
+   "item": "door mat",
+   "place": "North",
+   "qty": 22
+  },
+  {
+   "item": "door mat",
+   "place": "South",
+   "qty": 1
+  },
+  {
+   "item": "door mat",
+   "place": "Dock",
+   "qty": 3
+  },
+  {
+   "item": "door mat",
+   "place": "Shop",
+   "qty": 21
+  },
+  {
+   "item": "glass jar",
+   "place": "North",
+   "qty": 4
+  },
+  {
+   "item": "glass jar",
+   "place": "South",
+   "qty": 11
+  },
+  {
+   "item": "glass jar",
+   "place": "Dock",
+   "qty": 7
+  },
+  {
+   "item": "glass jar",
+   "place": "Shop",
+   "qty": 20
+  },
+  {
+   "item": "bar stool",
+   "place": "North",
+   "qty": 1
+  },
+  {
+   "item": "bar stool",
+   "place": "South",
+   "qty": 64
+  },
+  {
+   "item": "bar stool",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "bar stool",
+   "place": "Shop",
+   "qty": 4
+  },
+  {
+   "item": "coat rack",
+   "place": "South",
+   "qty": 7
+  },
+  {
+   "item": "coat rack",
+   "place": "Dock",
+   "qty": 2
+  },
+  {
+   "item": "bread bin",
+   "place": "North",
+   "qty": 2
+  },
+  {
+   "item": "bread bin",
+   "place": "South",
+   "qty": 2
+  },
+  {
+   "item": "bread bin",
+   "place": "Shop",
+   "qty": 2
+  },
+  {
+   "item": "fruit bowl",
+   "place": "North",
+   "qty": 1
+  },
+  {
+   "item": "fruit bowl",
+   "place": "South",
+   "qty": 1
+  },
+  {
+   "item": "fruit bowl",
+   "place": "Dock",
+   "qty": 1
+  },
+  {
+   "item": "plant stand",
+   "place": "North",
+   "qty": 36
+  },
+  {
+   "item": "plant stand",
+   "place": "South",
+   "qty": 27
+  },
+  {
+   "item": "plant stand",
+   "place": "Dock",
+   "qty": 6
+  },
+  {
+   "item": "plant stand",
+   "place": "Shop",
+   "qty": 18
+  },
+  {
+   "item": "clay pot",
+   "place": "North",
+   "qty": 4
+  },
+  {
+   "item": "clay pot",
+   "place": "South",
+   "qty": 16
+  },
+  {
+   "item": "clay pot",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "clay pot",
+   "place": "Shop",
+   "qty": 7
+  },
+  {
+   "item": "book end",
+   "place": "North",
+   "qty": 40
+  },
+  {
+   "item": "book end",
+   "place": "South",
+   "qty": 9
+  },
+  {
+   "item": "book end",
+   "place": "Dock",
+   "qty": 11
+  },
+  {
+   "item": "book end",
+   "place": "Shop",
+   "qty": 16
+  },
+  {
+   "item": "steel tray",
+   "place": "North",
+   "qty": 33
+  },
+  {
+   "item": "steel tray",
+   "place": "South",
+   "qty": 19
+  },
+  {
+   "item": "steel tray",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "tea towel",
+   "place": "North",
+   "qty": 21
+  },
+  {
+   "item": "tea towel",
+   "place": "South",
+   "qty": 4
+  },
+  {
+   "item": "tea towel",
+   "place": "Dock",
+   "qty": 5
+  },
+  {
+   "item": "tea towel",
+   "place": "Shop",
+   "qty": 3
+  },
+  {
+   "item": "oak shelf",
+   "place": "North",
+   "qty": 22
+  },
+  {
+   "item": "oak shelf",
+   "place": "South",
+   "qty": 87
+  },
+  {
+   "item": "wine rack",
+   "place": "Dock",
+   "qty": 12
+  },
+  {
+   "item": "wine rack",
+   "place": "Shop",
+   "qty": 42
+  },
+  {
+   "item": "soap dish",
+   "place": "North",
+   "qty": 1
+  },
+  {
+   "item": "soap dish",
+   "place": "South",
+   "qty": 10
+  },
+  {
+   "item": "soap dish",
+   "place": "Dock",
+   "qty": 17
+  },
+  {
+   "item": "soap dish",
+   "place": "Shop",
+   "qty": 5
+  },
+  {
+   "item": "mirror",
+   "place": "North",
+   "qty": 120
+  },
+  {
+   "item": "mirror",
+   "place": "South",
+   "qty": 3
+  },
+  {
+   "item": "mirror",
+   "place": "Dock",
+   "qty": 6
+  },
+  {
+   "item": "mirror",
+   "place": "Shop",
+   "qty": 3
+  },
+  {
+   "item": "desk lamp",
+   "place": "North",
+   "qty": 12
+  },
+  {
+   "item": "desk lamp",
+   "place": "South",
+   "qty": 8
+  },
+  {
+   "item": "desk lamp",
+   "place": "Dock",
+   "qty": 5
+  },
+  {
+   "item": "desk lamp",
+   "place": "Shop",
+   "qty": 29
+  },
+  {
+   "item": "key box",
+   "place": "South",
+   "qty": 2
+  },
+  {
+   "item": "key box",
+   "place": "Dock",
+   "qty": 43
+  },
+  {
+   "item": "key box",
+   "place": "Shop",
+   "qty": 54
+  },
+  {
+   "item": "table runner",
+   "place": "North",
+   "qty": 21
+  },
+  {
+   "item": "table runner",
+   "place": "South",
+   "qty": 51
+  },
+  {
+   "item": "table runner",
+   "place": "Shop",
+   "qty": 3
+  },
+  {
+   "item": "cork board",
+   "place": "North",
+   "qty": 32
+  },
+  {
+   "item": "cork board",
+   "place": "Shop",
+   "qty": 1
+  },
+  {
+   "item": "candle",
+   "place": "North",
+   "qty": 13
+  },
+  {
+   "item": "candle",
+   "place": "South",
+   "qty": 37
+  },
+  {
+   "item": "candle",
+   "place": "Dock",
+   "qty": 3
+  },
+  {
+   "item": "candle",
+   "place": "Shop",
+   "qty": 3
+  },
+  {
+   "item": "wicker basket",
+   "place": "North",
+   "qty": 4
+  },
+  {
+   "item": "wicker basket",
+   "place": "South",
+   "qty": 59
+  },
+  {
+   "item": "wicker basket",
+   "place": "Dock",
+   "qty": 1
+  },
+  {
+   "item": "wicker basket",
+   "place": "Shop",
+   "qty": 5
+  },
+  {
+   "item": "bath mat",
+   "place": "North",
+   "qty": 7
+  },
+  {
+   "item": "bath mat",
+   "place": "South",
+   "qty": 2
+  },
+  {
+   "item": "bath mat",
+   "place": "Dock",
+   "qty": 7
+  },
+  {
+   "item": "picture frame",
+   "place": "North",
+   "qty": 2
+  },
+  {
+   "item": "picture frame",
+   "place": "South",
+   "qty": 31
+  },
+  {
+   "item": "picture frame",
+   "place": "Dock",
+   "qty": 22
+  },
+  {
+   "item": "picture frame",
+   "place": "Shop",
+   "qty": 22
+  }
+ ],
+ "calls": [
+  {
+   "step": "leader: split the work",
+   "start": 0.01,
+   "end": 51.95,
+   "cost": 0.13466,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 8888,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 11444,
+     "webSearchRequests": 0,
+     "costUSD": 0.13466,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 5812,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 11444,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 51061,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}\nYou lead a team of 16 workers and one checker. You split the work; you do not check documents yourself.",
+   "prompt": "Split these documents between 16 workers. Each worker sees only the documents you give them, so keep everything a worker needs together. A document may go to several workers.\nYou may give each worker a short note on what to cover.\nAnswer with one JSON object and nothing else: {\"workers\": [[\"D001\", ...], ...], \"notes\": [\"note for worker 1\", ...]}\n\nD000: opening count, all items\nD001: message 1, table runner, bar stool, tea towel, Dock\nD002: message 2, soap dish, South\nD003: message 3, coat rack, Shop\nD004: message 4, key box, South\nD005: message 5, bar stool, Dock to South\nD006: message 6, bread bin, South\nD007: message 7, clay pot, Shop\nD008: message 8, desk lamp, soap dish, wall hook, South\nD009: message 9, fruit bowl, bread bin, wicker basket, South\nD010: message 10, steel tray, Shop to South\nD011: message 11, oak shelf, glass jar, wine rack, Dock\nD012: message 12, coat rack, Dock\nD013: message 13, changes message 12\nD014: message 14, desk lamp, Shop\nD015: message 15, soap dish, bread bin, fruit bowl, South\nD016: message 16, key box, Dock to South\nD017: message 17, changes message 6\nD018: message 18, changes message 3\nD019: message 19, bar stool, bread bin, picture frame, South\nD020: message 20, table runner, South to Shop\nD021: message 21, candle, South to Shop\nD022: message 22, changes message 4\nD023: message 23, wall hook, Dock\nD024: message 24, mirror, Dock to Shop\nD025: message 25, wicker basket, desk lamp, wall hook, South\nD026: message 26, table runner, bar stool, soap dish, North\nD027: message 27, bread bin, Shop\nD028: message 28, changes message 7\nD029: message 29, desk lamp, Shop to Dock\nD030: message 30, changes message 16\nD031: message 31, table runner, Shop to Dock\nD032: message 32, clay pot, South to Dock\nD033: message 33, oak shelf, Shop\nD034: message 34, book end, North\nD035: message 35, candle, oak shelf, wicker basket, Dock\nD036: message 36, bar stool, Dock\nD037: message 37, door mat, North\nD038: message 38, fruit bowl, South to Shop\nD039: message 39, oak shelf, Shop\nD040: message 40, steel tray, Shop\nD041: message 41, table runner, Shop\nD042: message 42, fruit bowl, Dock\nD043: message 43, steel tray, South\nD044: message 44, oak shelf, Dock to South\nD045: message 45, soap dish, Dock\nD046: message 46, wine rack, South\nD047: message 47, fruit bowl, Dock\nD048: message 48, fruit bowl, Shop to Dock\nD049: message 49, candle, Dock\nD050: message 50, candle, Dock\nD051: message 51, glass jar, soap dish, wall hook, Dock\nD052: message 52, bath mat, bread bin, oak shelf, Shop\nD053: message 53, changes message 49\nD054: message 54, plant stand, North to Dock\nD055: message 55, steel tray, South\nD056: message 56, coat rack, Dock\nD057: message 57, coat rack, South\nD058: message 58, wine rack, South\nD059: message 59, wall hook, South\nD060: message 60, coat rack, Dock to Shop\nD061: message 61, tea towel, Shop\nD062: message 62, changes message 46\nD063: message 63, glass jar, South\nD064: message 64, desk lamp, coat rack, wall hook, Shop\nD065: message 65, cork board, North\nD066: message 66, bar stool, book end, cork board, North\nD067: message 67, bath mat, Dock\nD068: message 68, key box, Dock to South\nD069: message 69, mirror, cork board, door mat, Shop\nD070: message 70, coat rack, South to Dock\nD071: message 71, changes message 61\nD072: message 72, glass jar, Dock\nD073: message 73, desk lamp, Shop to South\nD074: message 74, candle, Dock\nD075: message 75, changes message 63\nD076: message 76, tea towel, South\nD077: message 77, door mat, Dock\nD078: message 78, wall hook, clay pot, coat rack, Shop\nD079: message 79, desk lamp, Dock\nD080: message 80, plant stand, Dock to North\nD081: message 81, changes message 67\nD082: message 82, wine rack, Dock to South\nD083: message 83, wine rack, Dock to North\nD084: message 84, coat rack, Shop\nD085: message 85, cork board, Shop to North\nD086: message 86, picture frame, Dock to Shop\nD087: message 87, table runner, Dock\nD088: message 88, wall hook, Shop\nD089: message 89, glass jar, North to Dock\nD090: message 90, wine rack, North to Shop\nD091: message 91, tea towel, South\nD092: message 92, bar stool, coat rack, desk lamp, South\nD093: message 93, picture frame, Shop to South\nD094: message 94, clay pot, Dock\nD095: message 95, picture frame, Dock to South\nD096: message 96, key box, South to Dock\nD097: message 97, cork board, Shop to Dock\nD098: message 98, mirror, Shop\nD099: message 99, oak shelf, Dock\nD100: message 100, bath mat, North\nD101: message 101, bath mat, Shop\nD102: message 102, door mat, Dock to Shop\nD103: message 103, steel tray, desk lamp, key box, Dock\nD104: message 104, cork board, Dock\nD105: message 105, candle, Dock\nD106: message 106, cork board, Dock\nD107: message 107, key box, door mat, fruit bowl, Shop\nD108: message 108, mirror, Shop\nD109: message 109, desk lamp, South\nD110: message 110, coat rack, North\nD111: message 111, bar stool, North to Dock\nD112: message 112, soap dish, South\nD113: message 113, mirror, North\nD114: message 114, cork board, coat rack, wicker basket, South\nD115: message 115, oak shelf, North\nD116: message 116, bread bin, glass jar, mirror, North\nD117: message 117, clay pot, desk lamp, table runner, North\nD118: message 118, bread bin, oak shelf, soap dish, South\nD119: message 119, table runner, South to North\nD120: message 120, desk lamp, Dock\nD121: message 121, fruit bowl, Shop\nD122: message 122, fruit bowl, Shop\nD123: message 123, table runner, Shop\nD124: message 124, table runner, North to Dock\nD125: message 125, oak shelf, South\nD126: message 126, coat rack, soap dish, steel tray, South\nD127: message 127, desk lamp, book end, soap dish, North\nD128: message 128, bread bin, Shop\nD129: message 129, key box, Dock to South\nD130: message 130, wall hook, South\nD131: message 131, coat rack, Shop\nD132: message 132, glass jar, North\nD133: message 133, changes message 132\nD134: message 134, wine rack, Shop\nD135: message 135, desk lamp, Dock\nD136: message 136, wine rack, Shop\nD137: message 137, wicker basket, candle, clay pot, Shop\nD138: message 138, cork board, North\nD139: message 139, bread bin, Shop to South\nD140: message 140, soap dish, steel tray, wall hook, South\nD141: message 141, wicker basket, Dock to North\nD142: message 142, bread bin, Shop to North\nD143: message 143, desk lamp, bread bin, mirror, Shop\nD144: message 144, coat rack, fruit bowl, wall hook, Dock\nD145: message 145, oak shelf, Dock\nD146: message 146, fruit bowl, South\nD147: message 147, wicker basket, coat rack, steel tray, Shop\nD148: message 148, door mat, Shop\nD149: message 149, mirror, South\nD150: message 150, picture frame, door mat, mirror, Shop\nD151: message 151, table runner, Dock to South\nD152: message 152, bread bin, key box, tea towel, South\nD153: message 153, door mat, bar stool, plant stand, Dock\nD154: message 154, changes message 135\nD155: message 155, picture frame, North\nD156: message 156, oak shelf, Dock to Shop\nD157: message 157, door mat, South\nD158: message 158, changes message 157\nD159: message 159, changes message 141\nD160: message 160, bath mat, South\nD161: message 161, soap dish, North\nD162: message 162, desk lamp, Dock to North\nD163: message 163, picture frame, North\nD164: message 164, clay pot, South\nD165: message 165, soap dish, North\nD166: message 166, bar stool, Dock to South\nD167: message 167, mirror, South\nD168: message 168, tea towel, South\nD169: message 169, bar stool, Shop\nD170: message 170, changes message 151\nD171: message 171, changes message 146\nD172: message 172, plant stand, North\nD173: message 173, picture frame, Shop to Dock\nD174: message 174, bar stool, South\nD175: message 175, picture frame, Dock\nD176: message 176, wine rack, North to Shop\nD177: message 177, table runner, Shop\nD178: message 178, changes message 169\nD179: message 179, plant stand, Dock to Shop\nD180: message 180, fruit bowl, South\nD181: message 181, mirror, South to North\nD182: message 182, cork board, candle, clay pot, Dock\nD183: message 183, bread bin, North\nD184: message 184, coat rack, North\nD185: message 185, candle, Dock\nD186: message 186, fruit bowl, South to North\nD187: message 187, door mat, Shop\nD188: message 188, cork board, North to Shop\nD189: message 189, wall hook, South\nD190: message 190, changes message 183\nD191: message 191, cork board, North\nD192: message 192, cork board, Dock\nD193: message 193, fruit bowl, North\nD194: message 194, glass jar, candle, plant stand, Dock\nD195: message 195, coat rack, South\nD196: message 196, bar stool, Shop\nD197: message 197, fruit bowl, Shop\nD198: message 198, door mat, bread bin, coat rack, South\nD199: message 199, bar stool, South\nD200: message 200, changes message 177\nD201: message 201, door mat, Shop\nD202: message 202, wall hook, South\nD203: message 203, steel tray, candle, clay pot, South\nD204: message 204, bar stool, Shop to North\nD205: message 205, changes message 201\nD206: message 206, picture frame, door mat, oak shelf, Shop\nD207: message 207, book end, clay pot, plant stand, Shop\nD208: message 208, wicker basket, Dock\nD209: message 209, desk lamp, South\nD210: message 210, desk lamp, door mat, fruit bowl, Shop\nD211: message 211, steel tray, North\nD212: message 212, clay pot, bath mat, bread bin, North\nD213: message 213, steel tray, North\nD214: message 214, steel tray, South\nD215: message 215, fruit bowl, Dock\nD216: message 216, wine rack, South to Dock\nD217: message 217, wall hook, Dock\nD218: message 218, plant stand, desk lamp, mirror, North\nD219: message 219, glass jar, South\nD220: message 220, steel tray, South\nD221: message 221, key box, South to Shop\nD222: message 222, changes message 213\nD223: message 223, door mat, desk lamp, wine rack, South\nD224: message 224, door mat, picture frame, soap dish, South\nD225: message 225, wall hook, key box, tea towel, South\nD226: message 226, book end, North\nD227: message 227, desk lamp, Shop to North\nD228: message 228, fruit bowl, coat rack, mirror, North\nD229: message 229, key box, Shop\nD230: message 230, picture frame, North to South\nD231: message 231, wine rack, North\nD232: message 232, steel tray, South\nD233: message 233, bath mat, Shop\nD234: message 234, wall hook, fruit bowl, wine rack, South\nD235: message 235, wall hook, steel tray, wine rack, North\nD236: message 236, wicker basket, South\nD237: message 237, plant stand, Shop\nD238: message 238, key box, North\nD239: message 239, candle, South\nD240: message 240, steel tray, South\nD241: message 241, oak shelf, North\nD242: message 242, oak shelf, Shop\nD243: message 243, table runner, Dock to North\nD244: message 244, clay pot, North\nD245: message 245, glass jar, Dock\nD246: message 246, book end, plant stand, table runner, Shop\nD247: message 247, mirror, glass jar, picture frame, South\nD248: message 248, door mat, Shop\nD249: message 249, changes message 248\nD250: message 250, bath mat, clay pot, plant stand, North\nD251: message 251, clay pot, fruit bowl, wall hook, South\nD252: message 252, table runner, South\nD253: message 253, soap dish, Dock\nD254: message 254, cork board, book end, table runner, North\nD255: message 255, door mat, Shop\nD256: message 256, changes message 236\nD257: message 257, desk lamp, clay pot, wicker basket, South\nD258: message 258, wine rack, Dock to Shop\nD259: message 259, wine rack, Dock\nD260: message 260, wine rack, Shop\nD261: message 261, desk lamp, oak shelf, plant stand, North\nD262: message 262, wicker basket, North\nD263: message 263, cork board, Shop\nD264: message 264, changes message 255\nD265: message 265, clay pot, North\nD266: message 266, changes message 258\nD267: message 267, steel tray, Shop\nD268: message 268, candle, Dock\nD269: message 269, bar stool, Dock\nD270: message 270, fruit bowl, North to Shop\nD271: message 271, plant stand, North\nD272: message 272, wine rack, South to Dock\nD273: message 273, picture frame, steel tray, wicker basket, Shop\nD274: message 274, cork board, Dock\nD275: message 275, steel tray, South to Dock\nD276: message 276, desk lamp, North\nD277: message 277, plant stand, Shop\nD278: message 278, desk lamp, North\nD279: message 279, mirror, Dock\nD280: message 280, picture frame, Shop to South\nD281: message 281, fruit bowl, Shop\nD282: message 282, changes message 272\nD283: message 283, wine rack, Shop\nD284: message 284, fruit bowl, North\nD285: message 285, bread bin, South\nD286: message 286, wall hook, wicker basket, wine rack, Dock\nD287: message 287, clay pot, South\nD288: message 288, coat rack, South\nD289: message 289, coat rack, Shop\nD290: message 290, coat rack, bread bin, glass jar, South\nD291: message 291, glass jar, Dock\nD292: message 292, glass jar, South\nD293: message 293, wall hook, clay pot, fruit bowl, Shop\nD294: message 294, desk lamp, North to South\nD295: message 295, steel tray, Dock\nD296: message 296, glass jar, North\nD297: message 297, book end, North to Dock\nD298: message 298, changes message 287\nD299: message 299, wall hook, Shop\nD300: message 300, changes message 289\nD301: message 301, table runner, North to Dock\nD302: message 302, bar stool, bath mat, book end, Shop\nD303: message 303, bread bin, South\nD304: message 304, tea towel, North\nD305: message 305, wicker basket, North to Shop\nD306: message 306, door mat, South to Shop\nD307: message 307, changes message 301\nD308: message 308, candle, Dock to Shop\nD309: message 309, wine rack, Dock\nD310: message 310, door mat, Shop\nD311: message 311, cork board, North to Dock\nD312: message 312, door mat, South to North\nD313: message 313, changes message 295\nD314: message 314, table runner, Dock to Shop\nD315: message 315, glass jar, Dock\nD316: message 316, glass jar, South\nD317: message 317, clay pot, Dock\nD318: message 318, coat rack, Dock to North\nD319: message 319, soap dish, Dock to Shop\nD320: message 320, bread bin, Shop\nD321: message 321, plant stand, Shop\nD322: message 322, coat rack, South\nD323: message 323, clay pot, Dock to South\nD324: message 324, wall hook, desk lamp, key box, North\nD325: message 325, candle, South\nD326: message 326, plant stand, coat rack, cork board, Shop\nD327: message 327, table runner, North\nD328: message 328, changes message 320\nD329: message 329, wall hook, South\nD330: message 330, tea towel, Shop\nD331: message 331, cork board, Dock\nD332: message 332, coat rack, North\nD333: message 333, candle, South\nD334: message 334, picture frame, bar stool, plant stand, Shop\nD335: message 335, bread bin, South to Dock\nD336: message 336, wine rack, South\nD337: message 337, key box, North\nD338: message 338, bar stool, clay pot, tea towel, North\nD339: message 339, steel tray, Dock to North\nD340: message 340, wine rack, Dock\nD341: message 341, oak shelf, coat rack, glass jar, North\nD342: message 342, candle, Dock\nD343: message 343, glass jar, South to Dock\nD344: message 344, fruit bowl, Shop\nD345: message 345, plant stand, Dock\nD346: message 346, glass jar, South\nD347: message 347, candle, fruit bowl, table runner, North\nD348: message 348, soap dish, North\nD349: message 349, bar stool, North\nD350: message 350, soap dish, North to South\nD351: message 351, steel tray, North to South\nD352: message 352, plant stand, Shop\nD353: message 353, coat rack, table runner, wall hook, Shop\nD354: message 354, glass jar, door mat, picture frame, Shop\nD355: message 355, wall hook, Dock to South\nD356: message 356, glass jar, tea towel, wall hook, South\nD357: message 357, wall hook, South\nD358: message 358, clay pot, glass jar, wall hook, North\nD359: message 359, clay pot, Shop\nD360: message 360, soap dish, cork board, plant stand, Dock\nD361: message 361, bar stool, steel tray, wall hook, North\nD362: message 362, candle, South\nD363: message 363, wall hook, South to North\nD364: message 364, bar stool, Dock to South\nD365: message 365, glass jar, North to Shop\nD366: message 366, changes message 343\nD367: message 367, oak shelf, bath mat, coat rack, South\nD368: message 368, wicker basket, South\nD369: message 369, picture frame, Shop\nD370: message 370, glass jar, Dock to Shop\nD371: message 371, tea towel, Shop to North\nD372: message 372, candle, South\nD373: message 373, bath mat, Dock\nD374: message 374, changes message 369\nD375: message 375, candle, Shop to South\nD376: message 376, soap dish, South\nD377: message 377, bread bin, South to Dock\nD378: message 378, steel tray, South\nD379: message 379, tea towel, glass jar, soap dish, Shop\nD380: message 380, clay pot, North\nD381: message 381, table runner, North\nD382: message 382, changes message 372\nD383: message 383, changes message 364\nD384: message 384, door mat, tea towel, wine rack, Shop\nD385: message 385, cork board, Dock\nD386: message 386, table runner, clay pot, wall hook, Shop\nD387: message 387, wall hook, South\nD388: message 388, changes message 373\nD389: message 389, steel tray, Shop\nD390: message 390, coat rack, Shop\nD391: message 391, changes message 380\nD392: message 392, fruit bowl, cork board, soap dish, Dock\nD393: message 393, door mat, Dock\nD394: message 394, table runner, North\nD395: message 395, bread bin, South\nD396: message 396, wall hook, South to Shop\nD397: message 397, fruit bowl, South\nD398: message 398, plant stand, North to Shop\nD399: message 399, picture frame, South to Shop\nD400: message 400, picture frame, Shop to Dock\nD401: message 401, wine rack, Shop to North\nD402: message 402, mirror, Dock to North\nD403: message 403, wicker basket, North to Shop\nD404: message 404, changes message 389\nD405: message 405, wine rack, bar stool, bath mat, North\nD406: message 406, coat rack, South\nD407: message 407, candle, South to North\nD408: message 408, bar stool, Shop to Dock\nD409: message 409, soap dish, North to South\nD410: message 410, wicker basket, North\nD411: message 411, mirror, bread bin, picture frame, Dock\nD412: message 412, wine rack, South\nD413: message 413, bar stool, Shop\nD414: message 414, glass jar, South to Shop\nD415: message 415, wicker basket, Shop to South\nD416: message 416, bath mat, North to Dock\nD417: message 417, picture frame, Dock to South\nD418: message 418, steel tray, bath mat, door mat, Dock\nD419: message 419, wicker basket, South\nD420: message 420, bread bin, Dock\nD421: message 421, fruit bowl, Dock to North\nD422: message 422, steel tray, soap dish, wall hook, Shop\nD423: message 423, wall hook, Shop to South\nD424: message 424, glass jar, South to Dock\nD425: message 425, mirror, Dock\nD426: message 426, glass jar, Dock\nD427: message 427, changes message 415\nD428: message 428, key box, North\nD429: message 429, plant stand, Shop\nD430: message 430, picture frame, Dock to South\nD431: message 431, door mat, bread bin, steel tray, Shop\nD432: message 432, soap dish, Dock\nD433: message 433, fruit bowl, North to Shop\nD434: message 434, bar stool, Shop\nD435: message 435, soap dish, Shop\nD436: message 436, fruit bowl, table runner, wine rack, North\nD437: message 437, changes message 413\nD438: message 438, glass jar, South to Shop\nD439: message 439, cork board, Dock\nD440: message 440, oak shelf, Shop to South\nD441: message 441, candle, North\nD442: message 442, book end, Shop to South\nD443: message 443, plant stand, Dock to North\nD444: message 444, changes message 429\nD445: message 445, wine rack, Dock to Shop\nD446: message 446, changes message 434\nD447: message 447, fruit bowl, South\nD448: message 448, wall hook, South to North\nD449: message 449, book end, South to North\nD450: message 450, soap dish, North\nD451: message 451, fruit bowl, Dock to South\nD452: message 452, tea towel, South\nD453: message 453, door mat, North to South\nD454: message 454, glass jar, Shop\nD455: message 455, soap dish, North\nD456: message 456, desk lamp, South\nD457: message 457, table runner, South\nD458: message 458, clay pot, South to Dock\nD459: message 459, fruit bowl, North\nD460: message 460, glass jar, South\nD461: message 461, bar stool, cork board, fruit bowl, North\nD462: message 462, wine rack, North to South\nD463: message 463, door mat, North\nD464: message 464, changes message 447\nD465: message 465, book end, Shop\nD466: message 466, bath mat, North to South\nD467: message 467, door mat, Dock to Shop\nD468: message 468, tea towel, Shop\nD469: message 469, bath mat, Dock\nD470: message 470, bath mat, Dock\nD471: message 471, door mat, Dock\nD472: message 472, wall hook, South\nD473: message 473, changes message 449\nD474: message 474, bar stool, door mat, soap dish, North\nD475: message 475, candle, South\nD476: message 476, glass jar, Dock\nD477: message 477, bath mat, bread bin, candle, South\nD478: message 478, plant stand, Shop\nD479: message 479, clay pot, North to South\nD480: message 480, door mat, South to North\nD481: message 481, candle, Shop\nD482: message 482, desk lamp, South to North\nD483: message 483, bar stool, Dock to Shop\nD484: message 484, coat rack, South to Dock\nD485: message 485, plant stand, book end, wicker basket, Shop\nD486: message 486, book end, North to Dock\nD487: message 487, tea towel, North\nD488: message 488, picture frame, South to Shop\nD489: message 489, candle, Shop\nD490: message 490, picture frame, South\nD491: message 491, wicker basket, fruit bowl, picture frame, South\nD492: message 492, soap dish, Dock\nD493: message 493, bread bin, Dock\nD494: message 494, table runner, South\nD495: message 495, clay pot, North\nD496: message 496, clay pot, North\nD497: message 497, bath mat, South to Dock\nD498: message 498, desk lamp, Shop\nD499: message 499, clay pot, North\nD500: message 500, picture frame, Shop\nD501: message 501, glass jar, bath mat, wall hook, North\nD502: message 502, oak shelf, book end, door mat, Dock\nD503: message 503, plant stand, bread bin, tea towel, South\nD504: message 504, cork board, bath mat, door mat, Dock\nD505: message 505, plant stand, North to Shop\nD506: message 506, coat rack, Shop\nD507: message 507, bath mat, Dock\nD508: message 508, book end, bath mat, coat rack, Dock\nD509: message 509, picture frame, bar stool, candle, North\nD510: message 510, plant stand, Shop to South\nD511: message 511, bread bin, North\nD512: message 512, candle, North to South\nD513: message 513, key box, Dock\nD514: message 514, bar stool, bath mat, wicker basket, South\nD515: message 515, oak shelf, Dock\nD516: message 516, mirror, Dock to North\nD517: message 517, door mat, bar stool, fruit bowl, Shop\nD518: message 518, plant stand, bread bin, coat rack, Dock\nD519: message 519, bread bin, South\nD520: message 520, bar stool, North to South\nD521: message 521, key box, Dock\nD522: message 522, wine rack, South to Dock\nD523: message 523, plant stand, door mat, tea towel, Shop\nD524: message 524, glass jar, Dock\nD525: message 525, candle, South\nD526: message 526, bar stool, Shop to South\nD527: message 527, door mat, Dock\nD528: message 528, cork board, Dock to Shop\nD529: message 529, changes message 527\nD530: message 530, clay pot, door mat, key box, Dock\nD531: message 531, bath mat, South\nD532: message 532, changes message 516\nD533: message 533, steel tray, bath mat, book end, South\nD534: message 534, changes message 512\nD535: message 535, changes message 519\nD536: message 536, key box, Dock\nD537: message 537, door mat, plant stand, table runner, South\nD538: message 538, bar stool, Dock to South\nD539: message 539, desk lamp, South\nD540: message 540, cork board, South\nD541: message 541, wall hook, South\nD542: message 542, tea towel, bread bin, soap dish, Dock\nD543: message 543, plant stand, South to Dock\nD544: message 544, key box, Shop\nD545: message 545, wicker basket, Shop\nD546: message 546, bar stool, South to Dock\nD547: message 547, soap dish, South\nD548: message 548, plant stand, South\nD549: message 549, wall hook, Shop\nD550: message 550, wall hook, oak shelf, tea towel, Dock\nD551: message 551, oak shelf, Dock\nD552: message 552, wall hook, bath mat, wine rack, Dock\nD553: message 553, steel tray, North\nD554: message 554, tea towel, North\nD555: message 555, coat rack, Shop to South\nD556: message 556, wine rack, Dock to North\nD557: message 557, table runner, bath mat, clay pot, South\nD558: message 558, steel tray, South to North\nD559: message 559, bread bin, North\nD560: message 560, plant stand, Dock\nD561: message 561, candle, South\nD562: message 562, glass jar, cork board, wall hook, Shop\nD563: message 563, mirror, Dock to North\nD564: message 564, wall hook, South\nD565: message 565, oak shelf, North\nD566: message 566, mirror, key box, oak shelf, North\nD567: message 567, table runner, Dock to North\nD568: message 568, plant stand, South\nD569: message 569, changes message 564\nD570: message 570, picture frame, South\nD571: message 571, glass jar, Dock to South\nD572: message 572, book end, Dock to Shop\nD573: message 573, picture frame, clay pot, oak shelf, Dock\nD574: message 574, door mat, Shop\nD575: message 575, wicker basket, Shop\nD576: message 576, wall hook, South\nD577: message 577, changes message 559\nD578: message 578, steel tray, South\nD579: message 579, clay pot, Dock to Shop\nD580: message 580, cork board, South to North\nD581: message 581, plant stand, Shop to North\nD582: message 582, changes message 570\nD583: message 583, key box, North to Shop\nD584: message 584, clay pot, steel tray, tea towel, South\nD585: message 585, changes message 578\nD586: message 586, bar stool, Shop to South\nD587: message 587, bath mat, Dock to North\nD588: message 588, mirror, glass jar, key box, Shop\nD589: message 589, mirror, bath mat, soap dish, Dock\nD590: message 590, plant stand, Dock to South\nD591: message 591, changes message 572\nD592: message 592, table runner, South\nD593: message 593, changes message 576\nD594: message 594, soap dish, South to Shop\nD595: message 595, book end, North\nD596: message 596, door mat, mirror, wine rack, North\nD597: message 597, glass jar, North\nD598: message 598, door mat, Shop to Dock\nD599: message 599, soap dish, Shop to South\nD600: message 600, wall hook, Shop",
+   "answer": "{\"workers\":[[\"D000\",\"D008\",\"D023\",\"D025\",\"D051\",\"D059\",\"D064\",\"D078\",\"D088\",\"D130\",\"D140\",\"D144\",\"D189\",\"D202\",\"D217\",\"D225\",\"D234\",\"D235\",\"D251\",\"D286\",\"D293\",\"D299\",\"D324\",\"D329\",\"D353\",\"D355\",\"D356\",\"D357\",\"D358\",\"D361\",\"D363\",\"D386\",\"D387\",\"D396\",\"D422\",\"D423\",\"D448\",\"D472\",\"D501\",\"D541\",\"D549\",\"D550\",\"D552\",\"D562\",\"D564\",\"D569\",\"D576\",\"D593\",\"D600\"],[\"D000\",\"D037\",\"D069\",\"D077\",\"D102\",\"D107\",\"D148\",\"D153\",\"D157\",\"D158\",\"D187\",\"D198\",\"D201\",\"D205\",\"D206\",\"D210\",\"D223\",\"D224\",\"D248\",\"D249\",\"D255\",\"D264\",\"D306\",\"D310\",\"D312\",\"D354\",\"D384\",\"D393\",\"D418\",\"D431\",\"D453\",\"D463\",\"D467\",\"D471\",\"D474\",\"D480\",\"D502\",\"D504\",\"D517\",\"D523\",\"D527\",\"D529\",\"D530\",\"D537\",\"D574\",\"D596\",\"D598\"],[\"D000\",\"D011\",\"D051\",\"D063\",\"D072\",\"D075\",\"D089\",\"D116\",\"D132\",\"D133\",\"D194\",\"D219\",\"D245\",\"D247\",\"D290\",\"D291\",\"D292\",\"D296\",\"D315\",\"D316\",\"D341\",\"D343\",\"D346\",\"D354\",\"D356\",\"D358\",\"D365\",\"D366\",\"D370\",\"D379\",\"D414\",\"D424\",\"D426\",\"D438\",\"D454\",\"D460\",\"D476\",\"D501\",\"D524\",\"D562\",\"D571\",\"D588\",\"D597\"],[\"D000\",\"D001\",\"D005\",\"D019\",\"D026\",\"D036\",\"D066\",\"D092\",\"D111\",\"D153\",\"D166\",\"D169\",\"D174\",\"D178\",\"D196\",\"D199\",\"D204\",\"D269\",\"D302\",\"D334\",\"D338\",\"D349\",\"D361\",\"D364\",\"D383\",\"D405\",\"D408\",\"D413\",\"D434\",\"D437\",\"D446\",\"D461\",\"D474\",\"D483\",\"D509\",\"D514\",\"D517\",\"D520\",\"D526\",\"D538\",\"D546\",\"D586\"],[\"D000\",\"D003\",\"D012\",\"D013\",\"D018\",\"D056\",\"D057\",\"D060\",\"D064\",\"D070\",\"D078\",\"D084\",\"D092\",\"D110\",\"D114\",\"D126\",\"D131\",\"D144\",\"D147\",\"D184\",\"D195\",\"D198\",\"D228\",\"D288\",\"D289\",\"D290\",\"D300\",\"D318\",\"D322\",\"D326\",\"D332\",\"D341\",\"D353\",\"D367\",\"D390\",\"D406\",\"D484\",\"D506\",\"D508\",\"D518\",\"D555\"],[\"D000\",\"D006\",\"D009\",\"D015\",\"D017\",\"D019\",\"D027\",\"D052\",\"D116\",\"D118\",\"D128\",\"D139\",\"D142\",\"D143\",\"D152\",\"D183\",\"D190\",\"D198\",\"D212\",\"D285\",\"D290\",\"D303\",\"D320\",\"D328\",\"D335\",\"D377\",\"D395\",\"D411\",\"D420\",\"D431\",\"D477\",\"D493\",\"D503\",\"D511\",\"D518\",\"D519\",\"D535\",\"D542\",\"D559\",\"D577\"],[\"D000\",\"D009\",\"D015\",\"D038\",\"D042\",\"D047\",\"D048\",\"D107\",\"D121\",\"D122\",\"D144\",\"D146\",\"D171\",\"D180\",\"D186\",\"D193\",\"D197\",\"D210\",\"D215\",\"D228\",\"D234\",\"D251\",\"D270\",\"D281\",\"D284\",\"D293\",\"D344\",\"D347\",\"D392\",\"D397\",\"D421\",\"D433\",\"D436\",\"D447\",\"D451\",\"D459\",\"D461\",\"D464\",\"D491\",\"D517\"],[\"D000\",\"D054\",\"D080\",\"D153\",\"D172\",\"D179\",\"D194\",\"D207\",\"D218\",\"D237\",\"D246\",\"D250\",\"D261\",\"D271\",\"D277\",\"D321\",\"D326\",\"D334\",\"D345\",\"D352\",\"D360\",\"D398\",\"D429\",\"D443\",\"D444\",\"D478\",\"D485\",\"D503\",\"D505\",\"D510\",\"D518\",\"D523\",\"D537\",\"D543\",\"D548\",\"D560\",\"D568\",\"D581\",\"D590\"],[\"D000\",\"D007\",\"D028\",\"D032\",\"D034\",\"D066\",\"D078\",\"D094\",\"D117\",\"D127\",\"D137\",\"D164\",\"D182\",\"D203\",\"D207\",\"D212\",\"D226\",\"D244\",\"D246\",\"D250\",\"D251\",\"D254\",\"D257\",\"D265\",\"D287\",\"D293\",\"D297\",\"D298\",\"D302\",\"D317\",\"D323\",\"D338\",\"D358\",\"D359\",\"D380\",\"D386\",\"D391\",\"D442\",\"D449\",\"D458\",\"D465\",\"D473\",\"D479\",\"D485\",\"D486\",\"D495\",\"D496\",\"D499\",\"D502\",\"D508\",\"D530\",\"D533\",\"D557\",\"D572\",\"D573\",\"D579\",\"D584\",\"D591\",\"D595\"],[\"D000\",\"D001\",\"D010\",\"D040\",\"D043\",\"D055\",\"D061\",\"D071\",\"D076\",\"D091\",\"D103\",\"D126\",\"D140\",\"D147\",\"D152\",\"D168\",\"D203\",\"D211\",\"D213\",\"D214\",\"D220\",\"D222\",\"D225\",\"D232\",\"D235\",\"D240\",\"D267\",\"D273\",\"D275\",\"D295\",\"D304\",\"D313\",\"D330\",\"D338\",\"D339\",\"D351\",\"D356\",\"D361\",\"D371\",\"D378\",\"D379\",\"D384\",\"D389\",\"D404\",\"D418\",\"D422\",\"D431\",\"D452\",\"D468\",\"D487\",\"D503\",\"D523\",\"D533\",\"D542\",\"D550\",\"D553\",\"D554\",\"D558\",\"D578\",\"D584\",\"D585\"],[\"D000\",\"D011\",\"D033\",\"D039\",\"D044\",\"D046\",\"D052\",\"D058\",\"D062\",\"D082\",\"D083\",\"D090\",\"D099\",\"D115\",\"D118\",\"D125\",\"D134\",\"D136\",\"D145\",\"D156\",\"D176\",\"D206\",\"D216\",\"D223\",\"D231\",\"D234\",\"D235\",\"D241\",\"D242\",\"D258\",\"D259\",\"D260\",\"D261\",\"D266\",\"D272\",\"D282\",\"D283\",\"D286\",\"D309\",\"D336\",\"D340\",\"D341\",\"D367\",\"D384\",\"D401\",\"D405\",\"D412\",\"D436\",\"D440\",\"D445\",\"D462\",\"D502\",\"D515\",\"D522\",\"D550\",\"D551\",\"D552\",\"D556\",\"D565\",\"D566\",\"D573\",\"D596\"],[\"D000\",\"D002\",\"D008\",\"D015\",\"D024\",\"D026\",\"D045\",\"D051\",\"D069\",\"D098\",\"D108\",\"D112\",\"D113\",\"D116\",\"D118\",\"D126\",\"D127\",\"D140\",\"D143\",\"D149\",\"D150\",\"D161\",\"D165\",\"D167\",\"D181\",\"D218\",\"D224\",\"D228\",\"D247\",\"D253\",\"D279\",\"D319\",\"D348\",\"D350\",\"D360\",\"D376\",\"D379\",\"D392\",\"D402\",\"D409\",\"D411\",\"D422\",\"D425\",\"D432\",\"D435\",\"D450\",\"D455\",\"D474\",\"D492\",\"D516\",\"D532\",\"D542\",\"D547\",\"D563\",\"D566\",\"D588\",\"D589\",\"D594\",\"D596\",\"D599\"],[\"D000\",\"D004\",\"D008\",\"D014\",\"D016\",\"D022\",\"D025\",\"D029\",\"D030\",\"D064\",\"D068\",\"D073\",\"D079\",\"D092\",\"D096\",\"D103\",\"D107\",\"D109\",\"D117\",\"D120\",\"D127\",\"D129\",\"D135\",\"D143\",\"D152\",\"D154\",\"D162\",\"D209\",\"D210\",\"D218\",\"D221\",\"D223\",\"D225\",\"D227\",\"D229\",\"D238\",\"D257\",\"D261\",\"D276\",\"D278\",\"D294\",\"D324\",\"D337\",\"D428\",\"D456\",\"D482\",\"D498\",\"D513\",\"D521\",\"D530\",\"D536\",\"D539\",\"D544\",\"D566\",\"D583\",\"D588\"],[\"D000\",\"D001\",\"D020\",\"D026\",\"D031\",\"D041\",\"D065\",\"D066\",\"D069\",\"D085\",\"D087\",\"D097\",\"D104\",\"D106\",\"D114\",\"D117\",\"D119\",\"D123\",\"D124\",\"D138\",\"D151\",\"D170\",\"D177\",\"D182\",\"D188\",\"D191\",\"D192\",\"D200\",\"D243\",\"D246\",\"D252\",\"D254\",\"D263\",\"D274\",\"D301\",\"D307\",\"D311\",\"D314\",\"D326\",\"D327\",\"D331\",\"D347\",\"D353\",\"D360\",\"D381\",\"D385\",\"D386\",\"D392\",\"D394\",\"D436\",\"D439\",\"D457\",\"D461\",\"D494\",\"D504\",\"D528\",\"D537\",\"D540\",\"D557\",\"D562\",\"D567\",\"D580\",\"D592\"],[\"D000\",\"D009\",\"D021\",\"D025\",\"D035\",\"D049\",\"D050\",\"D053\",\"D074\",\"D105\",\"D114\",\"D137\",\"D141\",\"D147\",\"D159\",\"D182\",\"D185\",\"D194\",\"D203\",\"D208\",\"D236\",\"D239\",\"D256\",\"D257\",\"D262\",\"D268\",\"D273\",\"D286\",\"D305\",\"D308\",\"D325\",\"D333\",\"D342\",\"D347\",\"D362\",\"D368\",\"D372\",\"D375\",\"D382\",\"D403\",\"D407\",\"D410\",\"D415\",\"D419\",\"D427\",\"D441\",\"D475\",\"D477\",\"D481\",\"D485\",\"D489\",\"D491\",\"D509\",\"D512\",\"D514\",\"D525\",\"D534\",\"D545\",\"D561\",\"D575\"],[\"D000\",\"D019\",\"D052\",\"D067\",\"D081\",\"D086\",\"D093\",\"D095\",\"D100\",\"D101\",\"D150\",\"D155\",\"D160\",\"D163\",\"D173\",\"D175\",\"D206\",\"D212\",\"D224\",\"D230\",\"D233\",\"D247\",\"D250\",\"D273\",\"D280\",\"D302\",\"D334\",\"D354\",\"D367\",\"D369\",\"D373\",\"D374\",\"D388\",\"D399\",\"D400\",\"D405\",\"D411\",\"D416\",\"D417\",\"D430\",\"D466\",\"D469\",\"D470\",\"D477\",\"D488\",\"D490\",\"D491\",\"D497\",\"D500\",\"D501\",\"D504\",\"D507\",\"D508\",\"D509\",\"D514\",\"D531\",\"D533\",\"D552\",\"D557\",\"D570\",\"D573\",\"D582\",\"D587\",\"D589\"]],\"notes\":[\"Items: wall hook only. Replay in message order, applying later corrections/cancellations as if the original had been right. Report final stock per place (non-zero). If a kit or step depends on an item not yours, report the message number, place, your stock just before it, and what it needs.\",\"Items: door mat only. Same method: replay in order, apply corrections retroactively, report non-zero stock per place, and flag any kit that depends on another item (message number, place, your stock then).\",\"Items: glass jar only. Same method, and flag kit dependencies on other items.\",\"Items: bar stool only. Same method, and flag kit dependencies on other items.\",\"Items: coat rack only. Same method, and flag kit dependencies on other items.\",\"Items: bread bin only. Same method, and flag kit dependencies on other items.\",\"Items: fruit bowl only. Same method, and flag kit dependencies on other items.\",\"Items: plant stand only. Same method, and flag kit dependencies on other items.\",\"Items: clay pot and book end. Same method, and flag kit dependencies on other items.\",\"Items: steel tray and tea towel. Same method, and flag kit dependencies on other items.\",\"Items: wine rack and oak shelf. Same method, and flag kit dependencies on other items.\",\"Items: soap dish and mirror. Same method, and flag kit dependencies on other items.\",\"Items: desk lamp and key box. Same method, and flag kit dependencies on other items.\",\"Items: table runner and cork board. Same method, and flag kit dependencies on other items.\",\"Items: candle and wicker basket. Same method, and flag kit dependencies on other items.\",\"Items: picture frame and bath mat. Same method, and flag kit dependencies on other items.\"]}"
+  },
+  {
+   "step": "worker 1",
+   "start": 51.95,
+   "end": 70.8,
+   "cost": 0.042248,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2560,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4161,
+     "webSearchRequests": 0,
+     "costUSD": 0.042248,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1899,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4161,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 17638,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: wall hook only. Replay in message order, applying later corrections/cancellations as if the original had been right. Report final stock per place (non-zero). If a kit or step depends on an item not yours, report the message number, place, your stock just before it, and what it needs.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D008}}\n\n{{doc D023}}\n\n{{doc D025}}\n\n{{doc D051}}\n\n{{doc D059}}\n\n{{doc D064}}\n\n{{doc D078}}\n\n{{doc D088}}\n\n{{doc D130}}\n\n{{doc D140}}\n\n{{doc D144}}\n\n{{doc D189}}\n\n{{doc D202}}\n\n{{doc D217}}\n\n{{doc D225}}\n\n{{doc D234}}\n\n{{doc D235}}\n\n{{doc D251}}\n\n{{doc D286}}\n\n{{doc D293}}\n\n{{doc D299}}\n\n{{doc D324}}\n\n{{doc D329}}\n\n{{doc D353}}\n\n{{doc D355}}\n\n{{doc D356}}\n\n{{doc D357}}\n\n{{doc D358}}\n\n{{doc D361}}\n\n{{doc D363}}\n\n{{doc D386}}\n\n{{doc D387}}\n\n{{doc D396}}\n\n{{doc D422}}\n\n{{doc D423}}\n\n{{doc D448}}\n\n{{doc D472}}\n\n{{doc D501}}\n\n{{doc D541}}\n\n{{doc D549}}\n\n{{doc D550}}\n\n{{doc D552}}\n\n{{doc D562}}\n\n{{doc D564}}\n\n{{doc D569}}\n\n{{doc D576}}\n\n{{doc D593}}\n\n{{doc D600}}",
+   "answer": "{\"findings\":[{\"item\":\"wall hook\",\"place\":\"South\",\"qty\":3},{\"item\":\"wall hook\",\"place\":\"Dock\",\"qty\":31}],\"pending\":[{\"item\":\"wall hook\",\"place\":\"North\",\"message\":235,\"stock_before\":\"0\",\"needs\":\"North steel tray and wine rack just before 235. a = min(floor(steel tray/2), wine rack) wall hook sets are added. Neither is in North's opening count.\"},{\"item\":\"wall hook\",\"place\":\"North\",\"message\":324,\"stock_before\":\"a\",\"needs\":\"North desk lamp and key box just before 324. b = min(floor(desk lamp/2), floor(key box/2)) wall hook sets are added. Opening: 38 desk lamp, 0 key box.\"},{\"item\":\"wall hook\",\"place\":\"North\",\"message\":501,\"stock_before\":\"22 + a + b\",\"needs\":\"North bath mat just before 501 (opening 73). c = min(floor(bath mat/2), floor((22+a+b)/2)). Final North wall hook = 22 + a + b - 2c.\"},{\"item\":\"wall hook\",\"place\":\"Shop\",\"message\":353,\"stock_before\":\"22\",\"needs\":\"Shop table runner just before 353 (none in the opening count). k = min(floor(table runner/3), 22) coat rack sets, using k wall hook.\"},{\"item\":\"wall hook\",\"place\":\"Shop\",\"message\":562,\"stock_before\":\"43 - k\",\"needs\":\"Shop cork board just before 562 (opening 65). m = min(floor(cork board/2), 43-k). Final Shop wall hook = 43 - k - m - 7 (message 600 is the last step).\"}],\"notes\":\"South and Dock are final. Other part-dependent builds in those places (25, 51, 140, 144, 225, 251, 286, 356) do not change the result: message 355 empties Dock of wall hook into South, and the count in message 357 then resets South to 28. Message 564 is taken as 52 (corrected by 569), and message 576 is ignored (cancelled by 593).\"}"
+  },
+  {
+   "step": "worker 2",
+   "start": 51.96,
+   "end": 74.45,
+   "cost": 0.047768,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 3234,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3856,
+     "webSearchRequests": 0,
+     "costUSD": 0.047768,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 2339,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3856,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 21281,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: door mat only. Same method: replay in order, apply corrections retroactively, report non-zero stock per place, and flag any kit that depends on another item (message number, place, your stock then).\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D037}}\n\n{{doc D069}}\n\n{{doc D077}}\n\n{{doc D102}}\n\n{{doc D107}}\n\n{{doc D148}}\n\n{{doc D153}}\n\n{{doc D157}}\n\n{{doc D158}}\n\n{{doc D187}}\n\n{{doc D198}}\n\n{{doc D201}}\n\n{{doc D205}}\n\n{{doc D206}}\n\n{{doc D210}}\n\n{{doc D223}}\n\n{{doc D224}}\n\n{{doc D248}}\n\n{{doc D249}}\n\n{{doc D255}}\n\n{{doc D264}}\n\n{{doc D306}}\n\n{{doc D310}}\n\n{{doc D312}}\n\n{{doc D354}}\n\n{{doc D384}}\n\n{{doc D393}}\n\n{{doc D418}}\n\n{{doc D431}}\n\n{{doc D453}}\n\n{{doc D463}}\n\n{{doc D467}}\n\n{{doc D471}}\n\n{{doc D474}}\n\n{{doc D480}}\n\n{{doc D502}}\n\n{{doc D504}}\n\n{{doc D517}}\n\n{{doc D523}}\n\n{{doc D527}}\n\n{{doc D529}}\n\n{{doc D530}}\n\n{{doc D537}}\n\n{{doc D574}}\n\n{{doc D596}}\n\n{{doc D598}}",
+   "answer": "{\"findings\": [{\"item\": \"door mat\", \"place\": \"North\", \"qty\": 10}, {\"item\": \"door mat\", \"place\": \"South\", \"qty\": 1}, {\"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 3}, {\"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 21}], \"flags\": [{\"message\": 69, \"place\": \"Shop\", \"my_stock_then\": 46, \"depends_on\": \"cork board\", \"assumed\": \"at least 46, so 23 kits (opening 65)\"}, {\"message\": 210, \"place\": \"Shop\", \"my_stock_then\": 50, \"depends_on\": \"fruit bowl\", \"assumed\": \"20 (opening 24 less 4 at message 107), so 10 kits\"}, {\"message\": 354, \"place\": \"Shop\", \"my_stock_then\": 16, \"depends_on\": \"picture frame\", \"assumed\": \"2 (built at message 206), so 1 kit\"}, {\"message\": 384, \"place\": \"Shop\", \"my_stock_then\": 14, \"depends_on\": \"tea towel, wine rack\", \"assumed\": \"0 kits (none in Shop at opening; arrivals are not in my documents)\"}, {\"message\": 431, \"place\": \"Shop\", \"my_stock_then\": 14, \"depends_on\": \"bread bin, steel tray\", \"assumed\": \"opening 77 and 69, so 25 kits\"}, {\"message\": 474, \"place\": \"North\", \"my_stock_then\": 20, \"depends_on\": \"soap dish\", \"assumed\": \"at least 12 (opening 27), so 6 kits\"}, {\"message\": 504, \"place\": \"Dock\", \"my_stock_then\": 11, \"depends_on\": \"bath mat\", \"assumed\": \"0 kits (none at opening, but the build at message 418 implies some arrived; please check)\"}, {\"message\": 517, \"place\": \"Shop\", \"my_stock_then\": 57, \"depends_on\": \"bar stool, fruit bowl\", \"assumed\": \"0 kits\"}, {\"message\": 530, \"place\": \"Dock\", \"my_stock_then\": 26, \"depends_on\": \"key box\", \"assumed\": \"at least 52 (opening 52), so 26 kits\"}, {\"message\": 596, \"place\": \"North\", \"my_stock_then\": 10, \"depends_on\": \"mirror, wine rack\", \"assumed\": \"0 kits (no wine rack in North at opening)\"}], \"notes\": \"Figures are provisional on the assumptions in flags. The shelf count at message 574 fixes Shop door mat, so earlier Shop flags do not change its final 21, though they may affect other items. North final changes if message 596 could build any kits. Dock depends on messages 504 and 530. Fixed-quantity builds were assumed to have had enough of their other parts.\"}"
+  },
+  {
+   "step": "worker 4",
+   "start": 51.98,
+   "end": 72.94,
+   "cost": 0.041692,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2768,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3502,
+     "webSearchRequests": 0,
+     "costUSD": 0.041692,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1960,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3502,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 19714,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: bar stool only. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D005}}\n\n{{doc D019}}\n\n{{doc D026}}\n\n{{doc D036}}\n\n{{doc D066}}\n\n{{doc D092}}\n\n{{doc D111}}\n\n{{doc D153}}\n\n{{doc D166}}\n\n{{doc D169}}\n\n{{doc D174}}\n\n{{doc D178}}\n\n{{doc D196}}\n\n{{doc D199}}\n\n{{doc D204}}\n\n{{doc D269}}\n\n{{doc D302}}\n\n{{doc D334}}\n\n{{doc D338}}\n\n{{doc D349}}\n\n{{doc D361}}\n\n{{doc D364}}\n\n{{doc D383}}\n\n{{doc D405}}\n\n{{doc D408}}\n\n{{doc D413}}\n\n{{doc D434}}\n\n{{doc D437}}\n\n{{doc D446}}\n\n{{doc D461}}\n\n{{doc D474}}\n\n{{doc D483}}\n\n{{doc D509}}\n\n{{doc D514}}\n\n{{doc D517}}\n\n{{doc D520}}\n\n{{doc D526}}\n\n{{doc D538}}\n\n{{doc D546}}\n\n{{doc D586}}",
+   "answer": "{\"findings\": [{\"item\": \"bar stool\", \"place\": \"South\", \"qty\": 62}, {\"item\": \"bar stool\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"bar stool\", \"place\": \"Shop\", \"qty\": 1}], \"flags\": {\"status\": \"Provisional. North is unresolved and left out of findings, which does not mean it is 0. South assumes message 520 moved the full 14.\", \"conflict\": \"Message 520 moves 14 bar stool from North to South, but North has only 12 if its parts come from just the opening count and the bar stool messages. Some other message probably changes a part stock. The likeliest case is clay pot and tea towel reaching North before message 338.\", \"to_resolve\": \"Check North clay pot and tea towel before message 338. If 338 built k sets, North before message 520 is ceil((3+k)/2) + 10 (461, cork board limit) + 4 (474, soap dish limit) - 2 (509), minus 2 for message 405 (net of +1 from 361 and -3 from 405). For example, k=0 gives 12, and k=4 or 5 gives 14, leaving North at 0. Changes to the parts for 461 or 474 would also change this.\", \"kit_dependencies\": [{\"message\": 1, \"place\": \"Dock\", \"parts\": \"tea towel\", \"assumed\": \"25, so 25 sets\"}, {\"message\": 19, \"place\": \"South\", \"parts\": \"bread bin, picture frame\", \"assumed\": \"81 and 75, so 27 sets\"}, {\"message\": 26, \"place\": \"North\", \"parts\": \"soap dish\", \"assumed\": \"27, so 19 sets (bar stool limit)\"}, {\"message\": 302, \"place\": \"Shop\", \"parts\": \"bath mat, book end\", \"assumed\": \"71 and 73, so 35 sets\"}, {\"message\": 338, \"place\": \"North\", \"parts\": \"clay pot, tea towel\", \"assumed\": \"0, so 0 sets (doubtful, see conflict)\"}, {\"message\": 461, \"place\": \"North\", \"parts\": \"cork board, fruit bowl\", \"assumed\": \"10 (25 less 15 used in message 66) and 77, so 10 sets\"}, {\"message\": 474, \"place\": \"North\", \"parts\": \"door mat, soap dish\", \"assumed\": \"23 and 8, so 4 sets\"}, {\"message\": 517, \"place\": \"Shop\", \"parts\": \"fruit bowl\", \"assumed\": \"24, so 12 sets\"}]}}"
+  },
+  {
+   "step": "worker 3",
+   "start": 51.98,
+   "end": 73.1,
+   "cost": 0.04321,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2917,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3509,
+     "webSearchRequests": 0,
+     "costUSD": 0.04321,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1856,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3509,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 19722,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: glass jar only. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D011}}\n\n{{doc D051}}\n\n{{doc D063}}\n\n{{doc D072}}\n\n{{doc D075}}\n\n{{doc D089}}\n\n{{doc D116}}\n\n{{doc D132}}\n\n{{doc D133}}\n\n{{doc D194}}\n\n{{doc D219}}\n\n{{doc D245}}\n\n{{doc D247}}\n\n{{doc D290}}\n\n{{doc D291}}\n\n{{doc D292}}\n\n{{doc D296}}\n\n{{doc D315}}\n\n{{doc D316}}\n\n{{doc D341}}\n\n{{doc D343}}\n\n{{doc D346}}\n\n{{doc D354}}\n\n{{doc D356}}\n\n{{doc D358}}\n\n{{doc D365}}\n\n{{doc D366}}\n\n{{doc D370}}\n\n{{doc D379}}\n\n{{doc D414}}\n\n{{doc D424}}\n\n{{doc D426}}\n\n{{doc D438}}\n\n{{doc D454}}\n\n{{doc D460}}\n\n{{doc D476}}\n\n{{doc D501}}\n\n{{doc D524}}\n\n{{doc D562}}\n\n{{doc D571}}\n\n{{doc D588}}\n\n{{doc D597}}",
+   "answer": "{\"findings\": [{\"item\": \"glass jar\", \"place\": \"North\", \"qty\": 4}, {\"item\": \"glass jar\", \"place\": \"South\", \"qty\": 16}, {\"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 7}, {\"item\": \"glass jar\", \"place\": \"Shop\", \"qty\": 61}], \"status\": \"provisional: depends on other items' stock, which should be checked against the full log\", \"kit_dependencies\": [{\"msg\": 356, \"place\": \"South\", \"parts\": \"tea towel, wall hook\", \"assumed\": \"52 kits from opening stock (52 tea towel, 77 wall hook)\", \"affects\": \"South, Shop, Dock\"}, {\"msg\": 562, \"place\": \"Shop\", \"parts\": \"cork board, wall hook\", \"assumed\": \"32 kits from opening stock (65 cork board, 50 wall hook)\", \"affects\": \"Shop\"}, {\"msg\": 51, \"place\": \"Dock\", \"parts\": \"soap dish, wall hook\", \"assumed\": \"0 kits (none in Dock at opening)\", \"affects\": \"Dock, Shop\"}, {\"msg\": 194, \"place\": \"Dock\", \"parts\": \"candle, plant stand\", \"assumed\": \"0 kits (no candle in Dock at opening)\", \"affects\": \"Dock, Shop\"}, {\"msg\": 341, \"place\": \"North\", \"parts\": \"coat rack\", \"assumed\": \"0 kits (none in North at opening); no effect on the glass jar count if 358 onward is unchanged except through this kit, so check it\", \"affects\": \"North, Shop\"}, {\"msg\": 354, \"place\": \"Shop\", \"parts\": \"door mat, picture frame\", \"assumed\": \"0 kits (no picture frame in Shop at opening)\", \"affects\": \"Shop\"}, {\"msg\": 379, \"place\": \"Shop\", \"parts\": \"soap dish\", \"assumed\": \"0 kits (none in Shop at opening)\", \"affects\": \"Shop\"}, {\"msg\": 501, \"place\": \"North\", \"parts\": \"bath mat, wall hook\", \"assumed\": \"0 kits (no wall hook in North at opening)\", \"affects\": \"North\"}, {\"msg\": 11, \"place\": \"Dock\", \"parts\": \"wine rack\", \"assumed\": \"41 kits (82 wine rack at opening)\", \"affects\": \"Dock, Shop\"}, {\"msg\": 116, \"place\": \"North\", \"parts\": \"mirror\", \"assumed\": \"14 kits (22 mirror at opening), leaving 0 glass jar\", \"affects\": \"North until the count in message 296\"}, {\"msg\": 358, \"place\": \"North\", \"parts\": \"wall hook\", \"assumed\": \"1 kit built as stated, although North has no wall hook at opening, so other messages must have supplied it; this may also change message 501\", \"affects\": \"North, Shop\"}, {\"msg\": 588, \"place\": \"Shop\", \"parts\": \"key box\", \"assumed\": \"3 kits built as stated, although Shop has no key box at opening\", \"affects\": \"Shop\"}], \"conflicts\": [\"Message 132 (corrected to 2 by message 133) sells glass jar from North when the replay above shows 0 there. Check the North mirror stock before message 116. The count in message 296 resets North, so the final figure is not affected.\"]}"
+  },
+  {
+   "step": "worker 5",
+   "start": 70.81,
+   "end": 91.86,
+   "cost": 0.042802,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2869,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3527,
+     "webSearchRequests": 0,
+     "costUSD": 0.042802,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 2047,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3527,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 19465,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: coat rack only. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D003}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D018}}\n\n{{doc D056}}\n\n{{doc D057}}\n\n{{doc D060}}\n\n{{doc D064}}\n\n{{doc D070}}\n\n{{doc D078}}\n\n{{doc D084}}\n\n{{doc D092}}\n\n{{doc D110}}\n\n{{doc D114}}\n\n{{doc D126}}\n\n{{doc D131}}\n\n{{doc D144}}\n\n{{doc D147}}\n\n{{doc D184}}\n\n{{doc D195}}\n\n{{doc D198}}\n\n{{doc D228}}\n\n{{doc D288}}\n\n{{doc D289}}\n\n{{doc D290}}\n\n{{doc D300}}\n\n{{doc D318}}\n\n{{doc D322}}\n\n{{doc D326}}\n\n{{doc D332}}\n\n{{doc D341}}\n\n{{doc D353}}\n\n{{doc D367}}\n\n{{doc D390}}\n\n{{doc D406}}\n\n{{doc D484}}\n\n{{doc D506}}\n\n{{doc D508}}\n\n{{doc D518}}\n\n{{doc D555}}",
+   "answer": "{\"findings\": [{\"item\": \"coat rack\", \"place\": \"South\", \"qty\": 7}, {\"item\": \"coat rack\", \"place\": \"Dock\", \"qty\": null}], \"zero_places\": [\"North\", \"Shop\"], \"dock_formula\": \"Dock = B - 24 + C - 2*D, where B = coat racks built at message 144, C = coat racks built at message 290, D = oak shelf sets built at message 367. If C = 0 and D = 0, then Dock = B - 24.\", \"flags\": [{\"message\": 144, \"depends_on\": [\"fruit bowl in Dock\", \"wall hook in Dock\"], \"note\": \"Needed to finalise Dock. B is the smaller of the two stocks at that moment. Both are 0 in the opening count, and my documents show no transfers of them into Dock. But B = 0 cannot be right for the log as I have it: message 318 takes 23 from Dock when only 4 would be there, and message 518 implies B is at least 24. Please get B from whoever tracks fruit bowl and wall hook.\"}, {\"message\": 290, \"depends_on\": [\"glass jar in South\", \"bread bin in South\"], \"note\": \"South glass jar is 0 in the opening count, so C = 0 unless some were moved in. This affects Dock only, through message 484.\"}, {\"message\": 367, \"depends_on\": [\"bath mat in South\"], \"note\": \"South bath mat is 0 in the opening count, so D = 0 unless some were moved in. This affects Dock only, through message 484.\"}, {\"message\": 353, \"depends_on\": [\"table runner in Shop\", \"wall hook in Shop\"], \"note\": \"Assumed 0 built, as Shop has no table runner in the opening count. The count at message 390 overrides Shop coat rack anyway, but the parts used would affect those other items.\"}, {\"message\": 341, \"depends_on\": [\"glass jar in North\"], \"note\": \"Assumed at least 4 glass jars (opening 55), so 4 sets were built and North coat rack ends at 0.\"}, {\"message\": 114, \"depends_on\": [\"wicker basket in South\"], \"note\": \"Assumed at least 8 (opening 32), so 4 sets were built.\"}, {\"message\": 147, \"depends_on\": [\"steel tray in Shop\"], \"note\": \"Assumed at least 5 (opening 69), so 5 sets were built.\"}, {\"message\": 326, \"depends_on\": [\"cork board in Shop\"], \"note\": \"Assumed at least 18 (opening 65), so 9 sets were built.\"}]}"
+  },
+  {
+   "step": "worker 6",
+   "start": 72.94,
+   "end": 86.12,
+   "cost": 0.03105,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1709,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3489,
+     "webSearchRequests": 0,
+     "costUSD": 0.03105,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1097,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3489,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 11856,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: bread bin only. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D006}}\n\n{{doc D009}}\n\n{{doc D015}}\n\n{{doc D017}}\n\n{{doc D019}}\n\n{{doc D027}}\n\n{{doc D052}}\n\n{{doc D116}}\n\n{{doc D118}}\n\n{{doc D128}}\n\n{{doc D139}}\n\n{{doc D142}}\n\n{{doc D143}}\n\n{{doc D152}}\n\n{{doc D183}}\n\n{{doc D190}}\n\n{{doc D198}}\n\n{{doc D212}}\n\n{{doc D285}}\n\n{{doc D290}}\n\n{{doc D303}}\n\n{{doc D320}}\n\n{{doc D328}}\n\n{{doc D335}}\n\n{{doc D377}}\n\n{{doc D395}}\n\n{{doc D411}}\n\n{{doc D420}}\n\n{{doc D431}}\n\n{{doc D477}}\n\n{{doc D493}}\n\n{{doc D503}}\n\n{{doc D511}}\n\n{{doc D518}}\n\n{{doc D519}}\n\n{{doc D535}}\n\n{{doc D542}}\n\n{{doc D559}}\n\n{{doc D577}}",
+   "answer": "{\"findings\": [{\"item\": \"bread bin\", \"place\": \"North\", \"qty\": 2}, {\"item\": \"bread bin\", \"place\": \"South\", \"qty\": 2}, {\"item\": \"bread bin\", \"place\": \"Dock\", \"qty\": 16}], \"flags\": [\"Shop bread bin ends at 0, so it is omitted from findings.\", \"These figures assume the other parts stood at their opening counts when each kit was built. I did not have the messages about those items, so please check the stock at each message below.\", \"Msg 19 (South, picture frame): assumed 75. Bread bin was the limit at 26 sets; this holds if there were at least 52 picture frames.\", \"Msg 52 (Shop, oak shelf): assumed 0, so no sets were built. Any oak shelf there by then would change the Shop bread bin count at that point.\", \"Msg 116 (North, glass jar and mirror): assumed 55 and 22, giving 22 bread bin sets, limited by mirror.\", \"Msg 212 (North, bath mat): assumed 73. Bread bin was the limit at 30 sets; this holds if there were at least 60 bath mats.\", \"Msg 290 (South, glass jar): assumed 0, so no coat rack sets were built.\", \"Msg 411 (Dock, picture frame): assumed 61. Bread bin was the limit at 37 sets; this holds if there were at least 37 picture frames.\", \"Msg 431 (Shop, steel tray): assumed 69. Bread bin was the limit at 17 sets; this holds if there were at least 34 steel trays.\", \"Msg 542 (Dock, soap dish): assumed 0, so no tea towel sets were built.\", \"Fixed-number builds (msgs 9, 15, 118, 143, 152, 198, 477, 503, 518) were applied as logged; their other parts were not checked.\"]}"
+  },
+  {
+   "step": "worker 7",
+   "start": 73.1,
+   "end": 93.14,
+   "cost": 0.04229,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2837,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3479,
+     "webSearchRequests": 0,
+     "costUSD": 0.04229,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1870,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3479,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 18912,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: fruit bowl only. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D009}}\n\n{{doc D015}}\n\n{{doc D038}}\n\n{{doc D042}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D107}}\n\n{{doc D121}}\n\n{{doc D122}}\n\n{{doc D144}}\n\n{{doc D146}}\n\n{{doc D171}}\n\n{{doc D180}}\n\n{{doc D186}}\n\n{{doc D193}}\n\n{{doc D197}}\n\n{{doc D210}}\n\n{{doc D215}}\n\n{{doc D228}}\n\n{{doc D234}}\n\n{{doc D251}}\n\n{{doc D270}}\n\n{{doc D281}}\n\n{{doc D284}}\n\n{{doc D293}}\n\n{{doc D344}}\n\n{{doc D347}}\n\n{{doc D392}}\n\n{{doc D397}}\n\n{{doc D421}}\n\n{{doc D433}}\n\n{{doc D436}}\n\n{{doc D447}}\n\n{{doc D451}}\n\n{{doc D459}}\n\n{{doc D461}}\n\n{{doc D464}}\n\n{{doc D491}}\n\n{{doc D517}}",
+   "answer": "{\"findings\": [{\"item\": \"fruit bowl\", \"place\": \"North\", \"qty\": 1}, {\"item\": \"fruit bowl\", \"place\": \"South\", \"qty\": 1}, {\"item\": \"fruit bowl\", \"place\": \"Dock\", \"qty\": 20}, {\"item\": \"fruit bowl\", \"place\": \"Shop\", \"qty\": 14}], \"status\": \"Provisional. Dock and Shop assume no wall hooks reached Dock and no bar stools reached Shop, because my documents show none. North and South assume enough parts for the kit builds noted below. The leader should check these against the other items' results.\", \"dependencies\": [{\"message\": 144, \"needs\": \"Dock wall hook stock at message 144 (W)\", \"effect\": \"Kits = min(56, W). Dock fruit bowl final = 20 - W for W from 0 to 20. If W is over 20, replay the later Dock steps, including the move at message 451.\", \"assumed\": \"W = 0\"}, {\"message\": 517, \"needs\": \"Shop bar stool stock at message 517 (B)\", \"effect\": \"Shop fruit bowl final = 14 - 2 * min(7, floor(B / 2)). It is 0 if B is 14 or more.\", \"assumed\": \"B = 0\"}, {\"message\": 210, \"needs\": \"Shop door mat stock of at least 12\", \"effect\": \"All 24 fruit bowl are used. With fewer door mats, the later Shop figures change.\", \"assumed\": \"Enough (46 at opening, 4 used at message 107)\"}, {\"message\": 251, \"needs\": \"South wall hook stock of at least 7\", \"effect\": \"All 7 fruit bowl are used.\", \"assumed\": \"Enough (77 at opening, plus 3 built at message 234)\"}, {\"message\": 461, \"needs\": \"North cork board stock of at least 8\", \"effect\": \"8 kits, leaving 1 fruit bowl. With C cork boards below 8, North = 17 - 2 * C.\", \"assumed\": \"Enough (25 at opening)\"}, {\"message\": 491, \"needs\": \"South picture frame stock of at least 36\", \"effect\": \"18 kits, leaving 1 fruit bowl. With P picture frames below 36, South = 55 - 3 * floor(P / 2).\", \"assumed\": \"Enough (75 at opening)\"}, {\"message\": 436, \"needs\": \"North table runner and wine rack stock\", \"effect\": \"No effect on the final fruit bowl figure, since the count at message 459 replaces it. It does affect table runner and wine rack.\", \"assumed\": \"Not needed\"}, {\"messages\": [9, 15, 228, 234, 347, 392], \"needs\": \"Fixed-quantity kit builds are taken as carried out in full\", \"effect\": \"They also use or add other items: bread bin, wicker basket, soap dish, coat rack, mirror, wine rack, wall hook, table runner, candle and cork board.\", \"assumed\": \"Parts were available\"}]}"
+  },
+  {
+   "step": "worker 8",
+   "start": 74.45,
+   "end": 89.75,
+   "cost": 0.034186,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2061,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3393,
+     "webSearchRequests": 0,
+     "costUSD": 0.034186,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1359,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3393,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 14323,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: plant stand only. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D054}}\n\n{{doc D080}}\n\n{{doc D153}}\n\n{{doc D172}}\n\n{{doc D179}}\n\n{{doc D194}}\n\n{{doc D207}}\n\n{{doc D218}}\n\n{{doc D237}}\n\n{{doc D246}}\n\n{{doc D250}}\n\n{{doc D261}}\n\n{{doc D271}}\n\n{{doc D277}}\n\n{{doc D321}}\n\n{{doc D326}}\n\n{{doc D334}}\n\n{{doc D345}}\n\n{{doc D352}}\n\n{{doc D360}}\n\n{{doc D398}}\n\n{{doc D429}}\n\n{{doc D443}}\n\n{{doc D444}}\n\n{{doc D478}}\n\n{{doc D485}}\n\n{{doc D503}}\n\n{{doc D505}}\n\n{{doc D510}}\n\n{{doc D518}}\n\n{{doc D523}}\n\n{{doc D537}}\n\n{{doc D543}}\n\n{{doc D548}}\n\n{{doc D560}}\n\n{{doc D568}}\n\n{{doc D581}}\n\n{{doc D590}}",
+   "answer": "{\"findings\": [{\"item\": \"plant stand\", \"place\": \"North\", \"qty\": 60}, {\"item\": \"plant stand\", \"place\": \"South\", \"qty\": 27}, {\"item\": \"plant stand\", \"place\": \"Dock\", \"qty\": 6}, {\"item\": \"plant stand\", \"place\": \"Shop\", \"qty\": 16}], \"status\": \"Provisional: part stocks were taken from the opening count, plus book ends built in message 207. I did not see other messages that move, sell, count or correct these parts.\", \"kit_dependencies\": [{\"message\": 194, \"place\": \"Dock\", \"parts\": \"candle\", \"assumed\": \"0 candle, so 0 kits\", \"affects\": \"North, through the move of all Dock stock in message 443\"}, {\"message\": 207, \"place\": \"Shop\", \"parts\": \"clay pot\", \"assumed\": \"at least 12, so 6 kits\", \"affects\": \"no final plant stand figure, because of the Shop count in message 352; it does add book ends that matter for message 485\"}, {\"message\": 218, \"place\": \"North\", \"parts\": \"desk lamp, mirror\", \"assumed\": \"38 desk lamp and 22 mirror, so 11 kits\", \"affects\": \"North\"}, {\"message\": 246, \"place\": \"Shop\", \"parts\": \"table runner\", \"assumed\": \"0, so 0 kits\", \"affects\": \"no final plant stand figure directly, because of message 352; it can change Shop book ends for message 485\"}, {\"message\": 261, \"place\": \"North\", \"parts\": \"oak shelf\", \"assumed\": \"69, so 23 kits\", \"affects\": \"North\"}, {\"message\": 326, \"place\": \"Shop\", \"parts\": \"coat rack, cork board\", \"assumed\": \"19 kits\", \"affects\": \"no final figure, because of message 352\"}, {\"message\": 360, \"place\": \"Dock\", \"parts\": \"cork board\", \"assumed\": \"0, so 0 kits\", \"affects\": \"North, through message 443\"}, {\"message\": 485, \"place\": \"Shop\", \"parts\": \"book end, wicker basket\", \"assumed\": \"79 book end and 0 wicker basket, so 0 kits\", \"affects\": \"Shop, and also South and North through later moves\"}]}"
+  },
+  {
+   "step": "worker 9",
+   "start": 86.12,
+   "end": 125.21,
+   "cost": 0.07399,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 5607,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4479,
+     "webSearchRequests": 0,
+     "costUSD": 0.07399,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 4489,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4479,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 38216,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: clay pot and book end. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D007}}\n\n{{doc D028}}\n\n{{doc D032}}\n\n{{doc D034}}\n\n{{doc D066}}\n\n{{doc D078}}\n\n{{doc D094}}\n\n{{doc D117}}\n\n{{doc D127}}\n\n{{doc D137}}\n\n{{doc D164}}\n\n{{doc D182}}\n\n{{doc D203}}\n\n{{doc D207}}\n\n{{doc D212}}\n\n{{doc D226}}\n\n{{doc D244}}\n\n{{doc D246}}\n\n{{doc D250}}\n\n{{doc D251}}\n\n{{doc D254}}\n\n{{doc D257}}\n\n{{doc D265}}\n\n{{doc D287}}\n\n{{doc D293}}\n\n{{doc D297}}\n\n{{doc D298}}\n\n{{doc D302}}\n\n{{doc D317}}\n\n{{doc D323}}\n\n{{doc D338}}\n\n{{doc D358}}\n\n{{doc D359}}\n\n{{doc D380}}\n\n{{doc D386}}\n\n{{doc D391}}\n\n{{doc D442}}\n\n{{doc D449}}\n\n{{doc D458}}\n\n{{doc D465}}\n\n{{doc D473}}\n\n{{doc D479}}\n\n{{doc D485}}\n\n{{doc D486}}\n\n{{doc D495}}\n\n{{doc D496}}\n\n{{doc D499}}\n\n{{doc D502}}\n\n{{doc D508}}\n\n{{doc D530}}\n\n{{doc D533}}\n\n{{doc D557}}\n\n{{doc D572}}\n\n{{doc D573}}\n\n{{doc D579}}\n\n{{doc D584}}\n\n{{doc D591}}\n\n{{doc D595}}",
+   "answer": "{\"findings\": [\n{\"item\": \"clay pot\", \"place\": \"North\", \"qty\": 4, \"status\": \"firm\", \"note\": \"The count of 22 in message 495 resets earlier history, then 14 are picked up and half of the remaining 8 are sent out.\"},\n{\"item\": \"clay pot\", \"place\": \"South\", \"qty\": null, \"status\": \"blocked: kit dependency\", \"depends_on\": [\"fruit bowl and wall hook in South at message 251\", \"wicker basket in South at message 257\"], \"formula\": \"qty = X + 3, where f = min(fruit bowl, wall hook) at message 251, w = wicker basket at message 257, and X = 34 + f - min(34 + f, w) - 4\", \"note\": \"Using only the opening counts (f = 0, w = 32) gives X = -2, which is impossible. Other messages must change these parts.\"},\n{\"item\": \"clay pot\", \"place\": \"Dock\", \"qty\": null, \"status\": \"blocked: kit dependency\", \"depends_on\": [\"door mat and key box in Dock at message 530\", \"oak shelf in Dock at message 573\", \"candle in Dock at message 182\"], \"formula\": \"c = min(floor(candle/2), 16) at message 182, which message 317's count overrides; d = min(door mat, floor(key box/2)); p = min(floor((30 + d)/2), floor(oak shelf/2)); R = 30 + d - 2p; qty = R - floor(R/2)\", \"note\": \"The count of 24 in message 317 removes any effect of message 182.\"},\n{\"item\": \"clay pot\", \"place\": \"Shop\", \"qty\": null, \"status\": \"blocked: kit dependency\", \"depends_on\": [\"candle in Shop at message 137\", \"plant stand in Shop at message 207\", \"Dock clay pot result R (door mat, key box, oak shelf)\"], \"formula\": \"a = 78 - 2*min(floor(candle/3), 39); b = a - 2*min(floor(a/2), plant stand) - 4; qty = b - floor(b/2) - 6 + floor(R/2)\", \"note\": \"Opening counts alone give 17, but that is not reliable. They leave too few book ends in Shop to move 26 at message 442, so plant stand or bath mat stock must have changed.\"},\n{\"item\": \"book end\", \"place\": \"North\", \"qty\": 40, \"status\": \"firm\", \"note\": \"Set by the count in message 595.\"},\n{\"item\": \"book end\", \"place\": \"South\", \"qty\": 9, \"status\": \"firm\", \"note\": \"26 in, 11 out (corrected by message 473), 6 used in message 533.\"},\n{\"item\": \"book end\", \"place\": \"Dock\", \"qty\": 11, \"status\": \"firm if the fixed-number builds in messages 502 and 508 happened as logged\", \"depends_on\": [\"door mat in Dock at message 502\", \"bath mat and coat rack in Dock at message 508\"], \"note\": \"The opening counts show none of these parts in Dock, so they must arrive in other messages.\"},\n{\"item\": \"book end\", \"place\": \"Shop\", \"qty\": 16, \"status\": \"conditional: kit dependency\", \"depends_on\": [\"wicker basket in Shop at message 485 (at least 4 needed)\"], \"note\": \"Count of 8 at message 465, all used by 4 plant stand sets, then 16 arrive (message 572 as corrected by 591). Message 137 builds wicker baskets in Shop, so at least 4 is likely.\"}\n]}"
+  },
+  {
+   "step": "worker 10",
+   "start": 89.75,
+   "end": 126.22,
+   "cost": 0.067466,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 4963,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4458,
+     "webSearchRequests": 0,
+     "costUSD": 0.067466,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 4081,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4458,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 35394,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: steel tray and tea towel. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D010}}\n\n{{doc D040}}\n\n{{doc D043}}\n\n{{doc D055}}\n\n{{doc D061}}\n\n{{doc D071}}\n\n{{doc D076}}\n\n{{doc D091}}\n\n{{doc D103}}\n\n{{doc D126}}\n\n{{doc D140}}\n\n{{doc D147}}\n\n{{doc D152}}\n\n{{doc D168}}\n\n{{doc D203}}\n\n{{doc D211}}\n\n{{doc D213}}\n\n{{doc D214}}\n\n{{doc D220}}\n\n{{doc D222}}\n\n{{doc D225}}\n\n{{doc D232}}\n\n{{doc D235}}\n\n{{doc D240}}\n\n{{doc D267}}\n\n{{doc D273}}\n\n{{doc D275}}\n\n{{doc D295}}\n\n{{doc D304}}\n\n{{doc D313}}\n\n{{doc D330}}\n\n{{doc D338}}\n\n{{doc D339}}\n\n{{doc D351}}\n\n{{doc D356}}\n\n{{doc D361}}\n\n{{doc D371}}\n\n{{doc D378}}\n\n{{doc D379}}\n\n{{doc D384}}\n\n{{doc D389}}\n\n{{doc D404}}\n\n{{doc D418}}\n\n{{doc D422}}\n\n{{doc D431}}\n\n{{doc D452}}\n\n{{doc D468}}\n\n{{doc D487}}\n\n{{doc D503}}\n\n{{doc D523}}\n\n{{doc D533}}\n\n{{doc D542}}\n\n{{doc D550}}\n\n{{doc D553}}\n\n{{doc D554}}\n\n{{doc D558}}\n\n{{doc D578}}\n\n{{doc D584}}\n\n{{doc D585}}",
+   "answer": "{\"findings\": [\n{\"item\": \"steel tray\", \"place\": \"North\", \"qty\": 28},\n{\"item\": \"steel tray\", \"place\": \"South\", \"qty\": 19},\n{\"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 4},\n{\"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 1},\n{\"item\": \"tea towel\", \"place\": \"North\", \"qty\": 21},\n{\"item\": \"tea towel\", \"place\": \"South\", \"qty\": 4},\n{\"item\": \"tea towel\", \"place\": \"Shop\", \"qty\": 3}\n],\n\"flags\": [\n\"Firm, given that the explicit-count builds were possible: steel tray South 19 and Dock 4, tea towel North 21. Tea towel South 4 also needs the key box and wall hook conditions below.\",\n\"PROVISIONAL steel tray North 28: M235 (North) is assumed to have enough wine rack (at least 5) to build 5 kits. North opens with 0 wine rack, so check its wine rack history. With w kits built (0 to 5), the final is 40 - 2w - floor(floor((19 - 2w)/2)/2), which is 36 if none were built.\",\n\"PROVISIONAL steel tray Shop 1: M147 depends on Shop coat rack. The opening 38 would use all 10 trays, leaving only 13 for M273, which needs 15. So coat rack must have been reduced by messages outside my share, allowing k <= 8 kits. The final is 1 if k is even and 0 if k is odd. M431 also assumes Shop has enough bread bin that steel tray is the limit.\",\n\"PROVISIONAL tea towel Shop 3: the exact value is 3 plus the tea towels left after M379 and M384. It depends on Shop glass jar and soap dish (M379) and wine rack (M384), none of which are in the opening count. I assumed nothing was left over.\",\n\"PROVISIONAL tea towel Dock 0 (omitted from findings): the value is N - 11, where N is the number of kits built in M542, limited by Dock bread bin and soap dish. M550 requires N >= 11. I assumed N = 11.\",\n\"Tea towel South: M225 assumes South key box is at least 45, so that all 30 tea towels are used. M152 alone needs 82 key box against an opening 59, so check the key box history. M356 then builds 0.\",\n\"Steel tray South: M140 assumes South wall hook is at least 50 at that point (opening 77).\",\n\"M1 assumes Dock bar stool is at least 25 (opening 75). M338 (North clay pot) does not affect the final counts because M487 and M554 reset North tea towel.\"\n]}"
+  },
+  {
+   "step": "worker 11",
+   "start": 91.86,
+   "end": 110.88,
+   "cost": 0.046788,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2892,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4466,
+     "webSearchRequests": 0,
+     "costUSD": 0.046788,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 2208,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4466,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 18129,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: wine rack and oak shelf. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D011}}\n\n{{doc D033}}\n\n{{doc D039}}\n\n{{doc D044}}\n\n{{doc D046}}\n\n{{doc D052}}\n\n{{doc D058}}\n\n{{doc D062}}\n\n{{doc D082}}\n\n{{doc D083}}\n\n{{doc D090}}\n\n{{doc D099}}\n\n{{doc D115}}\n\n{{doc D118}}\n\n{{doc D125}}\n\n{{doc D134}}\n\n{{doc D136}}\n\n{{doc D145}}\n\n{{doc D156}}\n\n{{doc D176}}\n\n{{doc D206}}\n\n{{doc D216}}\n\n{{doc D223}}\n\n{{doc D231}}\n\n{{doc D234}}\n\n{{doc D235}}\n\n{{doc D241}}\n\n{{doc D242}}\n\n{{doc D258}}\n\n{{doc D259}}\n\n{{doc D260}}\n\n{{doc D261}}\n\n{{doc D266}}\n\n{{doc D272}}\n\n{{doc D282}}\n\n{{doc D283}}\n\n{{doc D286}}\n\n{{doc D309}}\n\n{{doc D336}}\n\n{{doc D340}}\n\n{{doc D341}}\n\n{{doc D367}}\n\n{{doc D384}}\n\n{{doc D401}}\n\n{{doc D405}}\n\n{{doc D412}}\n\n{{doc D436}}\n\n{{doc D440}}\n\n{{doc D445}}\n\n{{doc D462}}\n\n{{doc D502}}\n\n{{doc D515}}\n\n{{doc D522}}\n\n{{doc D550}}\n\n{{doc D551}}\n\n{{doc D552}}\n\n{{doc D556}}\n\n{{doc D565}}\n\n{{doc D566}}\n\n{{doc D573}}\n\n{{doc D596}}",
+   "answer": "{\"findings\":[{\"item\":\"oak shelf\",\"place\":\"North\",\"qty\":22},{\"item\":\"oak shelf\",\"place\":\"South\",\"qty\":85},{\"item\":\"oak shelf\",\"place\":\"Dock\",\"qty\":38},{\"item\":\"wine rack\",\"place\":\"North\",\"qty\":1},{\"item\":\"wine rack\",\"place\":\"Dock\",\"qty\":21},{\"item\":\"wine rack\",\"place\":\"Shop\",\"qty\":47}],\"flags\":[\"Assumption: parts other than oak shelf and wine rack were taken from the opening count plus only the messages in my share. Any other messages that move, add, use or recount those parts could change these figures.\",\"Message 235 (North wall hooks, steel tray) was taken as 0 kits because North has no steel tray.\",\"Message 341 (North oak shelf, coat rack and glass jar) was taken as 0 kits because North has no coat rack.\",\"Message 367 (South oak shelf, bath mat and coat rack) was taken as 0 kits because South has no bath mat.\",\"Message 384 (Shop door mats, tea towel) was taken as 0 kits because Shop has no tea towel.\",\"Message 436 (North fruit bowls, table runner) was taken as 0 kits because North has no table runner.\",\"Message 573 (Dock picture frames, clay pot) was taken as 0 kits because Dock has no clay pot.\",\"Kit limits that depend on other items: message 11 (Dock glass jar, 41 kits), 52 (Shop bread bin and oak shelf, 10 kits, limited by oak shelf), 261 (North plant stand and oak shelf, 16 kits, limited by oak shelf), 286 (Dock wicker basket and wine rack, 4 kits, limited by wine rack), 596 (North mirror and wine rack, 10 kits, limited by wine rack; 24 mirrors assumed).\",\"Fixed-count builds use parts that my share does not show in stock: 223 (South desk lamp), 234 (South fruit bowl), 502 (Dock book end and door mat). They were applied as written; check them against the other items' stock.\"]}"
+  },
+  {
+   "step": "worker 12",
+   "start": 93.14,
+   "end": 121.11,
+   "cost": 0.061736,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 4352,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4553,
+     "webSearchRequests": 0,
+     "costUSD": 0.061736,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 3090,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4553,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 27269,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: soap dish and mirror. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D002}}\n\n{{doc D008}}\n\n{{doc D015}}\n\n{{doc D024}}\n\n{{doc D026}}\n\n{{doc D045}}\n\n{{doc D051}}\n\n{{doc D069}}\n\n{{doc D098}}\n\n{{doc D108}}\n\n{{doc D112}}\n\n{{doc D113}}\n\n{{doc D116}}\n\n{{doc D118}}\n\n{{doc D126}}\n\n{{doc D127}}\n\n{{doc D140}}\n\n{{doc D143}}\n\n{{doc D149}}\n\n{{doc D150}}\n\n{{doc D161}}\n\n{{doc D165}}\n\n{{doc D167}}\n\n{{doc D181}}\n\n{{doc D218}}\n\n{{doc D224}}\n\n{{doc D228}}\n\n{{doc D247}}\n\n{{doc D253}}\n\n{{doc D279}}\n\n{{doc D319}}\n\n{{doc D348}}\n\n{{doc D350}}\n\n{{doc D360}}\n\n{{doc D376}}\n\n{{doc D379}}\n\n{{doc D392}}\n\n{{doc D402}}\n\n{{doc D409}}\n\n{{doc D411}}\n\n{{doc D422}}\n\n{{doc D425}}\n\n{{doc D432}}\n\n{{doc D435}}\n\n{{doc D450}}\n\n{{doc D455}}\n\n{{doc D474}}\n\n{{doc D492}}\n\n{{doc D516}}\n\n{{doc D532}}\n\n{{doc D542}}\n\n{{doc D547}}\n\n{{doc D563}}\n\n{{doc D566}}\n\n{{doc D588}}\n\n{{doc D589}}\n\n{{doc D594}}\n\n{{doc D596}}\n\n{{doc D599}}",
+   "answer": "{\"findings\":[{\"item\":\"soap dish\",\"place\":\"North\",\"qty\":1},{\"item\":\"soap dish\",\"place\":\"South\",\"qty\":16},{\"item\":\"soap dish\",\"place\":\"Dock\",\"qty\":25},{\"item\":\"soap dish\",\"place\":\"Shop\",\"qty\":11},{\"item\":\"mirror\",\"place\":\"North\",\"qty\":110},{\"item\":\"mirror\",\"place\":\"South\",\"qty\":3},{\"item\":\"mirror\",\"place\":\"Dock\",\"qty\":null},{\"item\":\"mirror\",\"place\":\"Shop\",\"qty\":21}],\"flags\":[{\"message\":411,\"affects\":\"mirror Dock\",\"depends_on\":[\"bread bin in Dock\",\"picture frame in Dock\"],\"note\":\"Unresolved. Final Dock mirror = k - 14, where k is the number of kits built in message 411. My documents show no bread bin in Dock, but message 563 takes 52 mirror when only 37 are there without these kits, so k must be at least 15. Get the Dock bread bin and picture frame stock at message 411.\"},{\"message\":596,\"affects\":\"mirror North\",\"depends_on\":[\"wine rack in North\"],\"note\":\"Assumed 0 wine rack, so 0 kits. If k kits were possible, North mirror is 110 - k.\"},{\"message\":150,\"affects\":\"mirror Shop\",\"depends_on\":[\"door mat in Shop\"],\"note\":\"Assumed 0 door mat left after message 69, so 0 kits. Each kit would take 2 mirror.\"},{\"message\":51,\"affects\":\"soap dish Dock\",\"depends_on\":[\"wall hook in Dock\"],\"note\":\"Assumed 0, so 0 kits.\"},{\"message\":360,\"affects\":\"soap dish Dock\",\"depends_on\":[\"cork board in Dock\",\"plant stand in Dock\"],\"note\":\"Assumed 0 cork board, so 0 kits. Message 392 uses Dock cork board, so some may have arrived by then; check whether it was there by message 360.\"},{\"message\":379,\"affects\":\"soap dish Shop\",\"depends_on\":[\"glass jar in Shop\"],\"note\":\"Assumed 0, so 0 kits. Message 588 uses Shop glass jar, so some arrives at some point; check whether it was there by message 379.\"},{\"message\":542,\"affects\":\"soap dish Dock\",\"depends_on\":[\"bread bin in Dock\"],\"note\":\"Assumed 0 left after message 411, so 0 kits. Any kits here change the later half in Dock soap dish (message 492 is earlier and unaffected).\"},{\"message\":26,\"affects\":\"soap dish North\",\"depends_on\":[\"bar stool in North\"],\"note\":\"Used 39 bar stool, giving 19 kits.\"},{\"message\":69,\"affects\":\"mirror Shop\",\"depends_on\":[\"cork board in Shop\",\"door mat in Shop\"],\"note\":\"Used 65 and 46, giving 23 kits.\"},{\"message\":116,\"affects\":\"mirror North\",\"depends_on\":[\"glass jar in North\"],\"note\":\"Assumed at least 22, so mirror limits it to 11 kits.\"},{\"message\":140,\"affects\":\"soap dish South\",\"depends_on\":[\"steel tray in South\",\"wall hook in South\"],\"note\":\"Used 37 steel tray and 59 wall hook, giving 29 kits.\"},{\"message\":218,\"affects\":\"mirror North\",\"depends_on\":[\"desk lamp in North\"],\"note\":\"Used 42 desk lamp, giving 14 kits.\"},{\"message\":474,\"affects\":\"soap dish North\",\"depends_on\":[\"door mat in North\"],\"note\":\"Assumed at least 12, so soap dish limits it to 4 kits.\"},{\"message\":\"fixed-count kits\",\"affects\":\"soap dish and mirror\",\"depends_on\":[\"other parts, e.g. fruit bowl in South (message 15)\"],\"note\":\"Fixed-count builds are taken as carried out as written. Their other parts were not checked.\"}]}"
+  },
+  {
+   "step": "worker 13",
+   "start": 110.88,
+   "end": 132.15,
+   "cost": 0.04933799999999999,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 3277,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4141,
+     "webSearchRequests": 0,
+     "costUSD": 0.04933799999999999,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 2501,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4141,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 20625,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: desk lamp and key box. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D004}}\n\n{{doc D008}}\n\n{{doc D014}}\n\n{{doc D016}}\n\n{{doc D022}}\n\n{{doc D025}}\n\n{{doc D029}}\n\n{{doc D030}}\n\n{{doc D064}}\n\n{{doc D068}}\n\n{{doc D073}}\n\n{{doc D079}}\n\n{{doc D092}}\n\n{{doc D096}}\n\n{{doc D103}}\n\n{{doc D107}}\n\n{{doc D109}}\n\n{{doc D117}}\n\n{{doc D120}}\n\n{{doc D127}}\n\n{{doc D129}}\n\n{{doc D135}}\n\n{{doc D143}}\n\n{{doc D152}}\n\n{{doc D154}}\n\n{{doc D162}}\n\n{{doc D209}}\n\n{{doc D210}}\n\n{{doc D218}}\n\n{{doc D221}}\n\n{{doc D223}}\n\n{{doc D225}}\n\n{{doc D227}}\n\n{{doc D229}}\n\n{{doc D238}}\n\n{{doc D257}}\n\n{{doc D261}}\n\n{{doc D276}}\n\n{{doc D278}}\n\n{{doc D294}}\n\n{{doc D324}}\n\n{{doc D337}}\n\n{{doc D428}}\n\n{{doc D456}}\n\n{{doc D482}}\n\n{{doc D498}}\n\n{{doc D513}}\n\n{{doc D521}}\n\n{{doc D530}}\n\n{{doc D536}}\n\n{{doc D539}}\n\n{{doc D544}}\n\n{{doc D566}}\n\n{{doc D583}}\n\n{{doc D588}}",
+   "answer": "{\"findings\": [{\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 13}, {\"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 16}, {\"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 5}, {\"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 27}, {\"item\": \"key box\", \"place\": \"South\", \"qty\": 8}, {\"item\": \"key box\", \"place\": \"Dock\", \"qty\": 73}, {\"item\": \"key box\", \"place\": \"Shop\", \"qty\": 54}], \"flags\": [\"These figures use only the messages in my share. The 'as many as the parts allowed' builds below depend on other items, so please check their stock at that message against the full log.\", \"Message 210 (Shop desk lamp): assumed door mat 42 and fruit bowl 20, giving 10 kits.\", \"Message 218 (North, uses desk lamp): assumed mirror 22. Desk lamp limits it to 6 kits, as long as mirror is at least 12.\", \"Message 225 (South, uses key box): assumed tea towel 11, giving 5 kits.\", \"Message 257 (South desk lamp): assumed clay pot 80 and wicker basket 36, giving 36 kits.\", \"Message 261 (North desk lamp): assumed oak shelf 69 and plant stand 96, giving 23 kits.\", \"Message 324 (North, uses desk lamp and key box): no other items are involved, but it depends on the desk lamp count from the builds above.\", \"Message 25 (South, uses desk lamp): assumed wall hook 59. Desk lamp limits it to 4 kits.\", \"Message 530 (Dock, uses key box): assumed door mat 0 at Dock, so no kits and no key box used. Any door mats there would lower Dock key box by 2 per kit.\", \"Gaps showing that my share lacks messages on other items: 64 needs 50 Shop coat rack (38 known); 117 needs 18 North table runner (0 known); 143 needs 5 Shop mirror (0 known); 566 needs 4 North oak shelf (0 left after 261); 588 needs 9 Shop glass jar (0 known). I assumed all these fixed-count builds happened in full.\", \"The oak shelf gap at 566 could also change the 261 result, so check North oak shelf first.\"]}"
+  },
+  {
+   "step": "worker 14",
+   "start": 121.11,
+   "end": 141.14,
+   "cost": 0.048586,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 3083,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4438,
+     "webSearchRequests": 0,
+     "costUSD": 0.048586,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 2272,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4438,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 19298,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: table runner and cork board. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D020}}\n\n{{doc D026}}\n\n{{doc D031}}\n\n{{doc D041}}\n\n{{doc D065}}\n\n{{doc D066}}\n\n{{doc D069}}\n\n{{doc D085}}\n\n{{doc D087}}\n\n{{doc D097}}\n\n{{doc D104}}\n\n{{doc D106}}\n\n{{doc D114}}\n\n{{doc D117}}\n\n{{doc D119}}\n\n{{doc D123}}\n\n{{doc D124}}\n\n{{doc D138}}\n\n{{doc D151}}\n\n{{doc D170}}\n\n{{doc D177}}\n\n{{doc D182}}\n\n{{doc D188}}\n\n{{doc D191}}\n\n{{doc D192}}\n\n{{doc D200}}\n\n{{doc D243}}\n\n{{doc D246}}\n\n{{doc D252}}\n\n{{doc D254}}\n\n{{doc D263}}\n\n{{doc D274}}\n\n{{doc D301}}\n\n{{doc D307}}\n\n{{doc D311}}\n\n{{doc D314}}\n\n{{doc D326}}\n\n{{doc D327}}\n\n{{doc D331}}\n\n{{doc D347}}\n\n{{doc D353}}\n\n{{doc D360}}\n\n{{doc D381}}\n\n{{doc D385}}\n\n{{doc D386}}\n\n{{doc D392}}\n\n{{doc D394}}\n\n{{doc D436}}\n\n{{doc D439}}\n\n{{doc D457}}\n\n{{doc D461}}\n\n{{doc D494}}\n\n{{doc D504}}\n\n{{doc D528}}\n\n{{doc D537}}\n\n{{doc D540}}\n\n{{doc D557}}\n\n{{doc D562}}\n\n{{doc D567}}\n\n{{doc D580}}\n\n{{doc D592}}",
+   "answer": "{\"findings\": [{\"item\": \"table runner\", \"place\": \"North\", \"qty\": 34}, {\"item\": \"table runner\", \"place\": \"South\", \"qty\": 51}, {\"item\": \"table runner\", \"place\": \"Shop\", \"qty\": 2}, {\"item\": \"cork board\", \"place\": \"North\", \"qty\": 30}, {\"item\": \"cork board\", \"place\": \"Shop\", \"qty\": 1}], \"flags\": [\"These results assume my documents include every message that moves or changes the other parts. Please check the points below against the other workers' shares.\", \"Msg 1 (Dock table runner build, 25 sets): depends on Dock bar stool (75) and tea towel (25).\", \"Msg 26 (North table runner build, 19 sets): depends on North bar stool (39) and soap dish (27).\", \"Msg 69 (Shop mirror build, 23 sets, uses cork board): limited by Shop door mat (46).\", \"Msg 114 (South cork board build, 16 sets): depends on South coat rack (69) and wicker basket (32).\", \"Msg 182 (Dock cork board build): counted as 0 sets because I see no candle or clay pot at Dock.\", \"Msg 246 (Shop book end build, uses table runner): counted as 0 sets because I see no plant stand at Shop at that point.\", \"Msg 326 (Shop plant stand build, 6 sets): assumes Shop coat rack is at least 12 (opening 38).\", \"Msg 353 (Shop coat rack build, 11 sets): assumes Shop wall hook is at least 11 (opening 50).\", \"Msg 360 (Dock soap dish build, 19 sets): assumes Dock plant stand is at least 19 (opening 63).\", \"Msg 436 (North fruit bowl build, uses table runner): counted as 0 sets because I see no wine rack at North.\", \"Msg 461 (North bar stool build, 10 sets): assumes North fruit bowl is at least 20 (71 by my count).\", \"Msg 504 (Dock cork board build): counted as 0 sets because I see no bath mat or door mat at Dock.\", \"Msg 537 (South door mat build, 1 set): needs 1 plant stand at South, but I see no source for it. Applied as written.\", \"Msg 557 (South table runner build, 5 sets): needs 5 bath mat and 5 clay pot at South. The opening has clay pot (80) but no bath mat, and I see no source for it. Applied as written.\"]}"
+  },
+  {
+   "step": "worker 15",
+   "start": 125.21,
+   "end": 143.27,
+   "cost": 0.04348,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2646,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4254,
+     "webSearchRequests": 0,
+     "costUSD": 0.04348,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1761,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4254,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 17070,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: candle and wicker basket. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D009}}\n\n{{doc D021}}\n\n{{doc D025}}\n\n{{doc D035}}\n\n{{doc D049}}\n\n{{doc D050}}\n\n{{doc D053}}\n\n{{doc D074}}\n\n{{doc D105}}\n\n{{doc D114}}\n\n{{doc D137}}\n\n{{doc D141}}\n\n{{doc D147}}\n\n{{doc D159}}\n\n{{doc D182}}\n\n{{doc D185}}\n\n{{doc D194}}\n\n{{doc D203}}\n\n{{doc D208}}\n\n{{doc D236}}\n\n{{doc D239}}\n\n{{doc D256}}\n\n{{doc D257}}\n\n{{doc D262}}\n\n{{doc D268}}\n\n{{doc D273}}\n\n{{doc D286}}\n\n{{doc D305}}\n\n{{doc D308}}\n\n{{doc D325}}\n\n{{doc D333}}\n\n{{doc D342}}\n\n{{doc D347}}\n\n{{doc D362}}\n\n{{doc D368}}\n\n{{doc D372}}\n\n{{doc D375}}\n\n{{doc D382}}\n\n{{doc D403}}\n\n{{doc D407}}\n\n{{doc D410}}\n\n{{doc D415}}\n\n{{doc D419}}\n\n{{doc D427}}\n\n{{doc D441}}\n\n{{doc D475}}\n\n{{doc D477}}\n\n{{doc D481}}\n\n{{doc D485}}\n\n{{doc D489}}\n\n{{doc D491}}\n\n{{doc D509}}\n\n{{doc D512}}\n\n{{doc D514}}\n\n{{doc D525}}\n\n{{doc D534}}\n\n{{doc D545}}\n\n{{doc D561}}\n\n{{doc D575}}",
+   "answer": "{\"findings\": [{\"item\": \"candle\", \"place\": \"North\", \"qty\": 13}, {\"item\": \"candle\", \"place\": \"South\", \"qty\": 37}, {\"item\": \"candle\", \"place\": \"Dock\", \"qty\": 3}, {\"item\": \"candle\", \"place\": \"Shop\", \"qty\": 3}, {\"item\": \"wicker basket\", \"place\": \"North\", \"qty\": 4}, {\"item\": \"wicker basket\", \"place\": \"South\", \"qty\": 44}, {\"item\": \"wicker basket\", \"place\": \"Dock\", \"qty\": 1}, {\"item\": \"wicker basket\", \"place\": \"Shop\", \"qty\": 4}], \"flags\": [\"These quantities assume that messages outside my share do not change the other parts used in the 'as many as allowed' builds. I used opening counts plus the builds in my documents, so the leader should check the items below against the other shares.\", \"Msg 25 (South wicker basket): needs desk lamp and wall hook. South desk lamp taken as 0, so 0 sets were built.\", \"Msg 114 (South cork board): needs coat rack (69 assumed). Wicker basket was the limit at 5 sets, which holds if South coat rack is at least 10.\", \"Msg 137 (Shop wicker basket): needs clay pot (80 assumed). Candle was the limit at 21 sets, which holds if Shop clay pot is at least 42.\", \"Msg 147 (Shop wicker basket): needs coat rack (38) and steel tray (69). Coat rack was the limit at 12 sets.\", \"Msg 182 (Dock cork board): needs clay pot. Dock clay pot taken as 0, so 0 sets were built.\", \"Msg 194 (Dock glass jar): needs plant stand (63 assumed). Candle was the limit at 12 sets, which holds if Dock plant stand is at least 12.\", \"Msg 257 (South desk lamp): needs clay pot (74 after msg 203). Wicker basket was the limit at 18 sets, which holds if South clay pot is at least 18.\", \"Msg 286 (Dock wall hook): needs wine rack (82 assumed). Wicker basket was the limit at 3 sets, which holds if Dock wine rack is at least 6.\", \"Msg 485 (Shop plant stand): needs book end (73 assumed). Wicker basket was the limit at 14 sets, which holds if Shop book end is at least 28.\", \"Msg 491 (South wicker basket): needs fruit bowl (11, from the msg 9 sets) and picture frame (75 assumed). Fruit bowl was the limit at 3 sets, so any other change to South fruit bowl or a low picture frame count would change the result.\"]}"
+  },
+  {
+   "step": "worker 16",
+   "start": 126.22,
+   "end": 158.18,
+   "cost": 0.066252,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 4750,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4687,
+     "webSearchRequests": 0,
+     "costUSD": 0.066252,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 3716,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4687,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 31255,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Items: picture frame and bath mat. Same method, and flag kit dependencies on other items.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D019}}\n\n{{doc D052}}\n\n{{doc D067}}\n\n{{doc D081}}\n\n{{doc D086}}\n\n{{doc D093}}\n\n{{doc D095}}\n\n{{doc D100}}\n\n{{doc D101}}\n\n{{doc D150}}\n\n{{doc D155}}\n\n{{doc D160}}\n\n{{doc D163}}\n\n{{doc D173}}\n\n{{doc D175}}\n\n{{doc D206}}\n\n{{doc D212}}\n\n{{doc D224}}\n\n{{doc D230}}\n\n{{doc D233}}\n\n{{doc D247}}\n\n{{doc D250}}\n\n{{doc D273}}\n\n{{doc D280}}\n\n{{doc D302}}\n\n{{doc D334}}\n\n{{doc D354}}\n\n{{doc D367}}\n\n{{doc D369}}\n\n{{doc D373}}\n\n{{doc D374}}\n\n{{doc D388}}\n\n{{doc D399}}\n\n{{doc D400}}\n\n{{doc D405}}\n\n{{doc D411}}\n\n{{doc D416}}\n\n{{doc D417}}\n\n{{doc D430}}\n\n{{doc D466}}\n\n{{doc D469}}\n\n{{doc D470}}\n\n{{doc D477}}\n\n{{doc D488}}\n\n{{doc D490}}\n\n{{doc D491}}\n\n{{doc D497}}\n\n{{doc D500}}\n\n{{doc D501}}\n\n{{doc D504}}\n\n{{doc D507}}\n\n{{doc D508}}\n\n{{doc D509}}\n\n{{doc D514}}\n\n{{doc D531}}\n\n{{doc D533}}\n\n{{doc D552}}\n\n{{doc D557}}\n\n{{doc D570}}\n\n{{doc D573}}\n\n{{doc D582}}\n\n{{doc D587}}\n\n{{doc D589}}",
+   "answer": "{\"findings\": [\n{\"item\": \"bath mat\", \"place\": \"North\", \"qty\": 63, \"note\": \"provisional, see flags for messages 212 and 501\"},\n{\"item\": \"bath mat\", \"place\": \"South\", \"qty\": 2, \"note\": \"provisional\"},\n{\"item\": \"bath mat\", \"place\": \"Dock\", \"qty\": 18, \"note\": \"provisional, see flag for message 504\"},\n{\"item\": \"bath mat\", \"place\": \"Shop\", \"qty\": 1, \"note\": \"provisional, see flags for messages 52 and 302\"},\n{\"item\": \"picture frame\", \"place\": \"North\", \"qty\": 2},\n{\"item\": \"picture frame\", \"place\": \"South\", \"qty\": null, \"formula\": \"69 + ceil(floor(N/2)/2)\", \"note\": \"N = number of picture frame sets built in Shop by message 150\"},\n{\"item\": \"picture frame\", \"place\": \"Dock\", \"qty\": null, \"formula\": \"ceil(N/2) + 8\", \"note\": \"N as above\"},\n{\"item\": \"picture frame\", \"place\": \"Shop\", \"qty\": 22, \"note\": \"provisional, assumes message 354 had at least 10 door mat in Shop\"}\n],\n\"flags\": [\n{\"message\": 150, \"blocking\": true, \"need\": \"Shop mirror and door mat stock just before message 150. N = min(door mat, floor(mirror/2)).\", \"why\": \"Shop opens with 0 mirror, but message 175 sells 5 picture frame from Dock, which can only have come from this build through message 173. So N should be at least 5, and mirrors must have reached Shop through messages outside my share. The formulas assume N <= 32.\"},\n{\"message\": 19, \"need\": \"South bread bin before message 19\", \"assumed\": \"81 (opening), so 27 sets using 54 picture frame\"},\n{\"message\": 52, \"need\": \"Shop oak shelf and bread bin before message 52\", \"assumed\": \"0 oak shelf, so 0 sets\"},\n{\"message\": 212, \"need\": \"North bread bin before message 212\", \"assumed\": \"0, so 0 sets\"},\n{\"message\": 302, \"need\": \"Shop book end before message 302\", \"assumed\": \"at least 27, so 27 sets using 54 bath mat\"},\n{\"message\": 354, \"need\": \"Shop door mat before message 354\", \"assumed\": \"at least 10, so 5 sets using 10 picture frame\"},\n{\"message\": 367, \"need\": \"South coat rack before message 367\", \"assumed\": \"at least 4, so 2 sets using 6 bath mat\"},\n{\"message\": 411, \"need\": \"Dock bread bin before message 411\", \"assumed\": \"0, so 0 sets\"},\n{\"message\": 491, \"need\": \"South fruit bowl before message 491\", \"assumed\": \"0, so 0 sets\"},\n{\"message\": 501, \"need\": \"North wall hook before message 501\", \"assumed\": \"0, so 0 sets\"},\n{\"message\": 504, \"need\": \"Dock door mat before message 504\", \"assumed\": \"0, so 0 sets\"},\n{\"message\": 573, \"need\": \"Dock clay pot and oak shelf before message 573\", \"assumed\": \"0 clay pot, so 0 sets\"}\n]}"
+  },
+  {
+   "step": "checker",
+   "start": 158.18,
+   "end": 274.42,
+   "cost": 0.326898,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 20397,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 30731,
+     "webSearchRequests": 0,
+     "costUSD": 0.326898,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 17849,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 30731,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 115387,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}",
+   "prompt": "You are the checker in a team. Workers each saw only part of the documents and reported the findings below. Verify every finding against the documents and look for what the workers missed.\nAnswer with one JSON object and nothing else: {\"confirmed\": [\"F1\"], \"rejected\": [{\"id\": \"F2\", \"reason\": \"...\"}], \"added\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}]}\n\nFindings:\n{\"id\": \"F1\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"South\", \"qty\": 3}\n{\"id\": \"F2\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": 31}\n{\"id\": \"F3\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"North\", \"qty\": 10}\n{\"id\": \"F4\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"South\", \"qty\": 1}\n{\"id\": \"F5\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 3}\n{\"id\": \"F6\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 21}\n{\"id\": \"F7\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"North\", \"qty\": 4}\n{\"id\": \"F8\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"South\", \"qty\": 16}\n{\"id\": \"F9\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 7}\n{\"id\": \"F10\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"Shop\", \"qty\": 61}\n{\"id\": \"F11\", \"worker\": 4, \"item\": \"bar stool\", \"place\": \"South\", \"qty\": 62}\n{\"id\": \"F12\", \"worker\": 4, \"item\": \"bar stool\", \"place\": \"Dock\", \"qty\": 4}\n{\"id\": \"F13\", \"worker\": 4, \"item\": \"bar stool\", \"place\": \"Shop\", \"qty\": 1}\n{\"id\": \"F14\", \"worker\": 5, \"item\": \"coat rack\", \"place\": \"South\", \"qty\": 7}\n{\"id\": \"F15\", \"worker\": 6, \"item\": \"bread bin\", \"place\": \"North\", \"qty\": 2}\n{\"id\": \"F16\", \"worker\": 6, \"item\": \"bread bin\", \"place\": \"South\", \"qty\": 2}\n{\"id\": \"F17\", \"worker\": 6, \"item\": \"bread bin\", \"place\": \"Dock\", \"qty\": 16}\n{\"id\": \"F18\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F19\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"South\", \"qty\": 1}\n{\"id\": \"F20\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"Dock\", \"qty\": 20}\n{\"id\": \"F21\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"Shop\", \"qty\": 14}\n{\"id\": \"F22\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"North\", \"qty\": 60}\n{\"id\": \"F23\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"South\", \"qty\": 27}\n{\"id\": \"F24\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"Dock\", \"qty\": 6}\n{\"id\": \"F25\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"Shop\", \"qty\": 16}\n{\"id\": \"F26\", \"worker\": 9, \"item\": \"clay pot\", \"place\": \"North\", \"qty\": 4, \"status\": \"firm\", \"note\": \"The count of 22 in message 495 resets earlier history, then 14 are picked up and half of the remaining 8 are sent out.\"}\n{\"id\": \"F27\", \"worker\": 9, \"item\": \"book end\", \"place\": \"North\", \"qty\": 40, \"status\": \"firm\", \"note\": \"Set by the count in message 595.\"}\n{\"id\": \"F28\", \"worker\": 9, \"item\": \"book end\", \"place\": \"South\", \"qty\": 9, \"status\": \"firm\", \"note\": \"26 in, 11 out (corrected by message 473), 6 used in message 533.\"}\n{\"id\": \"F29\", \"worker\": 9, \"item\": \"book end\", \"place\": \"Dock\", \"qty\": 11, \"status\": \"firm if the fixed-number builds in messages 502 and 508 happened as logged\", \"depends_on\": [\"door mat in Dock at message 502\", \"bath mat and coat rack in Dock at message 508\"], \"note\": \"The opening counts show none of these parts in Dock, so they must arrive in other messages.\"}\n{\"id\": \"F30\", \"worker\": 9, \"item\": \"book end\", \"place\": \"Shop\", \"qty\": 16, \"status\": \"conditional: kit dependency\", \"depends_on\": [\"wicker basket in Shop at message 485 (at least 4 needed)\"], \"note\": \"Count of 8 at message 465, all used by 4 plant stand sets, then 16 arrive (message 572 as corrected by 591). Message 137 builds wicker baskets in Shop, so at least 4 is likely.\"}\n{\"id\": \"F31\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"North\", \"qty\": 28}\n{\"id\": \"F32\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"South\", \"qty\": 19}\n{\"id\": \"F33\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 4}\n{\"id\": \"F34\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 1}\n{\"id\": \"F35\", \"worker\": 10, \"item\": \"tea towel\", \"place\": \"North\", \"qty\": 21}\n{\"id\": \"F36\", \"worker\": 10, \"item\": \"tea towel\", \"place\": \"South\", \"qty\": 4}\n{\"id\": \"F37\", \"worker\": 10, \"item\": \"tea towel\", \"place\": \"Shop\", \"qty\": 3}\n{\"id\": \"F38\", \"worker\": 11, \"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 22}\n{\"id\": \"F39\", \"worker\": 11, \"item\": \"oak shelf\", \"place\": \"South\", \"qty\": 85}\n{\"id\": \"F40\", \"worker\": 11, \"item\": \"oak shelf\", \"place\": \"Dock\", \"qty\": 38}\n{\"id\": \"F41\", \"worker\": 11, \"item\": \"wine rack\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F42\", \"worker\": 11, \"item\": \"wine rack\", \"place\": \"Dock\", \"qty\": 21}\n{\"id\": \"F43\", \"worker\": 11, \"item\": \"wine rack\", \"place\": \"Shop\", \"qty\": 47}\n{\"id\": \"F44\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F45\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"South\", \"qty\": 16}\n{\"id\": \"F46\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"Dock\", \"qty\": 25}\n{\"id\": \"F47\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"Shop\", \"qty\": 11}\n{\"id\": \"F48\", \"worker\": 12, \"item\": \"mirror\", \"place\": \"North\", \"qty\": 110}\n{\"id\": \"F49\", \"worker\": 12, \"item\": \"mirror\", \"place\": \"South\", \"qty\": 3}\n{\"id\": \"F50\", \"worker\": 12, \"item\": \"mirror\", \"place\": \"Shop\", \"qty\": 21}\n{\"id\": \"F51\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 13}\n{\"id\": \"F52\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 16}\n{\"id\": \"F53\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 5}\n{\"id\": \"F54\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 27}\n{\"id\": \"F55\", \"worker\": 13, \"item\": \"key box\", \"place\": \"South\", \"qty\": 8}\n{\"id\": \"F56\", \"worker\": 13, \"item\": \"key box\", \"place\": \"Dock\", \"qty\": 73}\n{\"id\": \"F57\", \"worker\": 13, \"item\": \"key box\", \"place\": \"Shop\", \"qty\": 54}\n{\"id\": \"F58\", \"worker\": 14, \"item\": \"table runner\", \"place\": \"North\", \"qty\": 34}\n{\"id\": \"F59\", \"worker\": 14, \"item\": \"table runner\", \"place\": \"South\", \"qty\": 51}\n{\"id\": \"F60\", \"worker\": 14, \"item\": \"table runner\", \"place\": \"Shop\", \"qty\": 2}\n{\"id\": \"F61\", \"worker\": 14, \"item\": \"cork board\", \"place\": \"North\", \"qty\": 30}\n{\"id\": \"F62\", \"worker\": 14, \"item\": \"cork board\", \"place\": \"Shop\", \"qty\": 1}\n{\"id\": \"F63\", \"worker\": 15, \"item\": \"candle\", \"place\": \"North\", \"qty\": 13}\n{\"id\": \"F64\", \"worker\": 15, \"item\": \"candle\", \"place\": \"South\", \"qty\": 37}\n{\"id\": \"F65\", \"worker\": 15, \"item\": \"candle\", \"place\": \"Dock\", \"qty\": 3}\n{\"id\": \"F66\", \"worker\": 15, \"item\": \"candle\", \"place\": \"Shop\", \"qty\": 3}\n{\"id\": \"F67\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"North\", \"qty\": 4}\n{\"id\": \"F68\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"South\", \"qty\": 44}\n{\"id\": \"F69\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"Dock\", \"qty\": 1}\n{\"id\": \"F70\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"Shop\", \"qty\": 4}\n{\"id\": \"F71\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"North\", \"qty\": 63, \"note\": \"provisional, see flags for messages 212 and 501\"}\n{\"id\": \"F72\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"South\", \"qty\": 2, \"note\": \"provisional\"}\n{\"id\": \"F73\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"Dock\", \"qty\": 18, \"note\": \"provisional, see flag for message 504\"}\n{\"id\": \"F74\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"Shop\", \"qty\": 1, \"note\": \"provisional, see flags for messages 52 and 302\"}\n{\"id\": \"F75\", \"worker\": 16, \"item\": \"picture frame\", \"place\": \"North\", \"qty\": 2}\n{\"id\": \"F76\", \"worker\": 16, \"item\": \"picture frame\", \"place\": \"Shop\", \"qty\": 22, \"note\": \"provisional, assumes message 354 had at least 10 door mat in Shop\"}\n\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D016}}\n\n{{doc D017}}\n\n{{doc D018}}\n\n{{doc D019}}\n\n{{doc D020}}\n\n{{doc D021}}\n\n{{doc D022}}\n\n{{doc D023}}\n\n{{doc D024}}\n\n{{doc D025}}\n\n{{doc D026}}\n\n{{doc D027}}\n\n{{doc D028}}\n\n{{doc D029}}\n\n{{doc D030}}\n\n{{doc D031}}\n\n{{doc D032}}\n\n{{doc D033}}\n\n{{doc D034}}\n\n{{doc D035}}\n\n{{doc D036}}\n\n{{doc D037}}\n\n{{doc D038}}\n\n{{doc D039}}\n\n{{doc D040}}\n\n{{doc D041}}\n\n{{doc D042}}\n\n{{doc D043}}\n\n{{doc D044}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D049}}\n\n{{doc D050}}\n\n{{doc D051}}\n\n{{doc D052}}\n\n{{doc D053}}\n\n{{doc D054}}\n\n{{doc D055}}\n\n{{doc D056}}\n\n{{doc D057}}\n\n{{doc D058}}\n\n{{doc D059}}\n\n{{doc D060}}\n\n{{doc D061}}\n\n{{doc D062}}\n\n{{doc D063}}\n\n{{doc D064}}\n\n{{doc D065}}\n\n{{doc D066}}\n\n{{doc D067}}\n\n{{doc D068}}\n\n{{doc D069}}\n\n{{doc D070}}\n\n{{doc D071}}\n\n{{doc D072}}\n\n{{doc D073}}\n\n{{doc D074}}\n\n{{doc D075}}\n\n{{doc D076}}\n\n{{doc D077}}\n\n{{doc D078}}\n\n{{doc D079}}\n\n{{doc D080}}\n\n{{doc D081}}\n\n{{doc D082}}\n\n{{doc D083}}\n\n{{doc D084}}\n\n{{doc D085}}\n\n{{doc D086}}\n\n{{doc D087}}\n\n{{doc D088}}\n\n{{doc D089}}\n\n{{doc D090}}\n\n{{doc D091}}\n\n{{doc D092}}\n\n{{doc D093}}\n\n{{doc D094}}\n\n{{doc D095}}\n\n{{doc D096}}\n\n{{doc D097}}\n\n{{doc D098}}\n\n{{doc D099}}\n\n{{doc D100}}\n\n{{doc D101}}\n\n{{doc D102}}\n\n{{doc D103}}\n\n{{doc D104}}\n\n{{doc D105}}\n\n{{doc D106}}\n\n{{doc D107}}\n\n{{doc D108}}\n\n{{doc D109}}\n\n{{doc D110}}\n\n{{doc D111}}\n\n{{doc D112}}\n\n{{doc D113}}\n\n{{doc D114}}\n\n{{doc D115}}\n\n{{doc D116}}\n\n{{doc D117}}\n\n{{doc D118}}\n\n{{doc D119}}\n\n{{doc D120}}\n\n{{doc D121}}\n\n{{doc D122}}\n\n{{doc D123}}\n\n{{doc D124}}\n\n{{doc D125}}\n\n{{doc D126}}\n\n{{doc D127}}\n\n{{doc D128}}\n\n{{doc D129}}\n\n{{doc D130}}\n\n{{doc D131}}\n\n{{doc D132}}\n\n{{doc D133}}\n\n{{doc D134}}\n\n{{doc D135}}\n\n{{doc D136}}\n\n{{doc D137}}\n\n{{doc D138}}\n\n{{doc D139}}\n\n{{doc D140}}\n\n{{doc D141}}\n\n{{doc D142}}\n\n{{doc D143}}\n\n{{doc D144}}\n\n{{doc D145}}\n\n{{doc D146}}\n\n{{doc D147}}\n\n{{doc D148}}\n\n{{doc D149}}\n\n{{doc D150}}\n\n{{doc D151}}\n\n{{doc D152}}\n\n{{doc D153}}\n\n{{doc D154}}\n\n{{doc D155}}\n\n{{doc D156}}\n\n{{doc D157}}\n\n{{doc D158}}\n\n{{doc D159}}\n\n{{doc D160}}\n\n{{doc D161}}\n\n{{doc D162}}\n\n{{doc D163}}\n\n{{doc D164}}\n\n{{doc D165}}\n\n{{doc D166}}\n\n{{doc D167}}\n\n{{doc D168}}\n\n{{doc D169}}\n\n{{doc D170}}\n\n{{doc D171}}\n\n{{doc D172}}\n\n{{doc D173}}\n\n{{doc D174}}\n\n{{doc D175}}\n\n{{doc D176}}\n\n{{doc D177}}\n\n{{doc D178}}\n\n{{doc D179}}\n\n{{doc D180}}\n\n{{doc D181}}\n\n{{doc D182}}\n\n{{doc D183}}\n\n{{doc D184}}\n\n{{doc D185}}\n\n{{doc D186}}\n\n{{doc D187}}\n\n{{doc D188}}\n\n{{doc D189}}\n\n{{doc D190}}\n\n{{doc D191}}\n\n{{doc D192}}\n\n{{doc D193}}\n\n{{doc D194}}\n\n{{doc D195}}\n\n{{doc D196}}\n\n{{doc D197}}\n\n{{doc D198}}\n\n{{doc D199}}\n\n{{doc D200}}\n\n{{doc D201}}\n\n{{doc D202}}\n\n{{doc D203}}\n\n{{doc D204}}\n\n{{doc D205}}\n\n{{doc D206}}\n\n{{doc D207}}\n\n{{doc D208}}\n\n{{doc D209}}\n\n{{doc D210}}\n\n{{doc D211}}\n\n{{doc D212}}\n\n{{doc D213}}\n\n{{doc D214}}\n\n{{doc D215}}\n\n{{doc D216}}\n\n{{doc D217}}\n\n{{doc D218}}\n\n{{doc D219}}\n\n{{doc D220}}\n\n{{doc D221}}\n\n{{doc D222}}\n\n{{doc D223}}\n\n{{doc D224}}\n\n{{doc D225}}\n\n{{doc D226}}\n\n{{doc D227}}\n\n{{doc D228}}\n\n{{doc D229}}\n\n{{doc D230}}\n\n{{doc D231}}\n\n{{doc D232}}\n\n{{doc D233}}\n\n{{doc D234}}\n\n{{doc D235}}\n\n{{doc D236}}\n\n{{doc D237}}\n\n{{doc D238}}\n\n{{doc D239}}\n\n{{doc D240}}\n\n{{doc D241}}\n\n{{doc D242}}\n\n{{doc D243}}\n\n{{doc D244}}\n\n{{doc D245}}\n\n{{doc D246}}\n\n{{doc D247}}\n\n{{doc D248}}\n\n{{doc D249}}\n\n{{doc D250}}\n\n{{doc D251}}\n\n{{doc D252}}\n\n{{doc D253}}\n\n{{doc D254}}\n\n{{doc D255}}\n\n{{doc D256}}\n\n{{doc D257}}\n\n{{doc D258}}\n\n{{doc D259}}\n\n{{doc D260}}\n\n{{doc D261}}\n\n{{doc D262}}\n\n{{doc D263}}\n\n{{doc D264}}\n\n{{doc D265}}\n\n{{doc D266}}\n\n{{doc D267}}\n\n{{doc D268}}\n\n{{doc D269}}\n\n{{doc D270}}\n\n{{doc D271}}\n\n{{doc D272}}\n\n{{doc D273}}\n\n{{doc D274}}\n\n{{doc D275}}\n\n{{doc D276}}\n\n{{doc D277}}\n\n{{doc D278}}\n\n{{doc D279}}\n\n{{doc D280}}\n\n{{doc D281}}\n\n{{doc D282}}\n\n{{doc D283}}\n\n{{doc D284}}\n\n{{doc D285}}\n\n{{doc D286}}\n\n{{doc D287}}\n\n{{doc D288}}\n\n{{doc D289}}\n\n{{doc D290}}\n\n{{doc D291}}\n\n{{doc D292}}\n\n{{doc D293}}\n\n{{doc D294}}\n\n{{doc D295}}\n\n{{doc D296}}\n\n{{doc D297}}\n\n{{doc D298}}\n\n{{doc D299}}\n\n{{doc D300}}\n\n{{doc D301}}\n\n{{doc D302}}\n\n{{doc D303}}\n\n{{doc D304}}\n\n{{doc D305}}\n\n{{doc D306}}\n\n{{doc D307}}\n\n{{doc D308}}\n\n{{doc D309}}\n\n{{doc D310}}\n\n{{doc D311}}\n\n{{doc D312}}\n\n{{doc D313}}\n\n{{doc D314}}\n\n{{doc D315}}\n\n{{doc D316}}\n\n{{doc D317}}\n\n{{doc D318}}\n\n{{doc D319}}\n\n{{doc D320}}\n\n{{doc D321}}\n\n{{doc D322}}\n\n{{doc D323}}\n\n{{doc D324}}\n\n{{doc D325}}\n\n{{doc D326}}\n\n{{doc D327}}\n\n{{doc D328}}\n\n{{doc D329}}\n\n{{doc D330}}\n\n{{doc D331}}\n\n{{doc D332}}\n\n{{doc D333}}\n\n{{doc D334}}\n\n{{doc D335}}\n\n{{doc D336}}\n\n{{doc D337}}\n\n{{doc D338}}\n\n{{doc D339}}\n\n{{doc D340}}\n\n{{doc D341}}\n\n{{doc D342}}\n\n{{doc D343}}\n\n{{doc D344}}\n\n{{doc D345}}\n\n{{doc D346}}\n\n{{doc D347}}\n\n{{doc D348}}\n\n{{doc D349}}\n\n{{doc D350}}\n\n{{doc D351}}\n\n{{doc D352}}\n\n{{doc D353}}\n\n{{doc D354}}\n\n{{doc D355}}\n\n{{doc D356}}\n\n{{doc D357}}\n\n{{doc D358}}\n\n{{doc D359}}\n\n{{doc D360}}\n\n{{doc D361}}\n\n{{doc D362}}\n\n{{doc D363}}\n\n{{doc D364}}\n\n{{doc D365}}\n\n{{doc D366}}\n\n{{doc D367}}\n\n{{doc D368}}\n\n{{doc D369}}\n\n{{doc D370}}\n\n{{doc D371}}\n\n{{doc D372}}\n\n{{doc D373}}\n\n{{doc D374}}\n\n{{doc D375}}\n\n{{doc D376}}\n\n{{doc D377}}\n\n{{doc D378}}\n\n{{doc D379}}\n\n{{doc D380}}\n\n{{doc D381}}\n\n{{doc D382}}\n\n{{doc D383}}\n\n{{doc D384}}\n\n{{doc D385}}\n\n{{doc D386}}\n\n{{doc D387}}\n\n{{doc D388}}\n\n{{doc D389}}\n\n{{doc D390}}\n\n{{doc D391}}\n\n{{doc D392}}\n\n{{doc D393}}\n\n{{doc D394}}\n\n{{doc D395}}\n\n{{doc D396}}\n\n{{doc D397}}\n\n{{doc D398}}\n\n{{doc D399}}\n\n{{doc D400}}\n\n{{doc D401}}\n\n{{doc D402}}\n\n{{doc D403}}\n\n{{doc D404}}\n\n{{doc D405}}\n\n{{doc D406}}\n\n{{doc D407}}\n\n{{doc D408}}\n\n{{doc D409}}\n\n{{doc D410}}\n\n{{doc D411}}\n\n{{doc D412}}\n\n{{doc D413}}\n\n{{doc D414}}\n\n{{doc D415}}\n\n{{doc D416}}\n\n{{doc D417}}\n\n{{doc D418}}\n\n{{doc D419}}\n\n{{doc D420}}\n\n{{doc D421}}\n\n{{doc D422}}\n\n{{doc D423}}\n\n{{doc D424}}\n\n{{doc D425}}\n\n{{doc D426}}\n\n{{doc D427}}\n\n{{doc D428}}\n\n{{doc D429}}\n\n{{doc D430}}\n\n{{doc D431}}\n\n{{doc D432}}\n\n{{doc D433}}\n\n{{doc D434}}\n\n{{doc D435}}\n\n{{doc D436}}\n\n{{doc D437}}\n\n{{doc D438}}\n\n{{doc D439}}\n\n{{doc D440}}\n\n{{doc D441}}\n\n{{doc D442}}\n\n{{doc D443}}\n\n{{doc D444}}\n\n{{doc D445}}\n\n{{doc D446}}\n\n{{doc D447}}\n\n{{doc D448}}\n\n{{doc D449}}\n\n{{doc D450}}\n\n{{doc D451}}\n\n{{doc D452}}\n\n{{doc D453}}\n\n{{doc D454}}\n\n{{doc D455}}\n\n{{doc D456}}\n\n{{doc D457}}\n\n{{doc D458}}\n\n{{doc D459}}\n\n{{doc D460}}\n\n{{doc D461}}\n\n{{doc D462}}\n\n{{doc D463}}\n\n{{doc D464}}\n\n{{doc D465}}\n\n{{doc D466}}\n\n{{doc D467}}\n\n{{doc D468}}\n\n{{doc D469}}\n\n{{doc D470}}\n\n{{doc D471}}\n\n{{doc D472}}\n\n{{doc D473}}\n\n{{doc D474}}\n\n{{doc D475}}\n\n{{doc D476}}\n\n{{doc D477}}\n\n{{doc D478}}\n\n{{doc D479}}\n\n{{doc D480}}\n\n{{doc D481}}\n\n{{doc D482}}\n\n{{doc D483}}\n\n{{doc D484}}\n\n{{doc D485}}\n\n{{doc D486}}\n\n{{doc D487}}\n\n{{doc D488}}\n\n{{doc D489}}\n\n{{doc D490}}\n\n{{doc D491}}\n\n{{doc D492}}\n\n{{doc D493}}\n\n{{doc D494}}\n\n{{doc D495}}\n\n{{doc D496}}\n\n{{doc D497}}\n\n{{doc D498}}\n\n{{doc D499}}\n\n{{doc D500}}\n\n{{doc D501}}\n\n{{doc D502}}\n\n{{doc D503}}\n\n{{doc D504}}\n\n{{doc D505}}\n\n{{doc D506}}\n\n{{doc D507}}\n\n{{doc D508}}\n\n{{doc D509}}\n\n{{doc D510}}\n\n{{doc D511}}\n\n{{doc D512}}\n\n{{doc D513}}\n\n{{doc D514}}\n\n{{doc D515}}\n\n{{doc D516}}\n\n{{doc D517}}\n\n{{doc D518}}\n\n{{doc D519}}\n\n{{doc D520}}\n\n{{doc D521}}\n\n{{doc D522}}\n\n{{doc D523}}\n\n{{doc D524}}\n\n{{doc D525}}\n\n{{doc D526}}\n\n{{doc D527}}\n\n{{doc D528}}\n\n{{doc D529}}\n\n{{doc D530}}\n\n{{doc D531}}\n\n{{doc D532}}\n\n{{doc D533}}\n\n{{doc D534}}\n\n{{doc D535}}\n\n{{doc D536}}\n\n{{doc D537}}\n\n{{doc D538}}\n\n{{doc D539}}\n\n{{doc D540}}\n\n{{doc D541}}\n\n{{doc D542}}\n\n{{doc D543}}\n\n{{doc D544}}\n\n{{doc D545}}\n\n{{doc D546}}\n\n{{doc D547}}\n\n{{doc D548}}\n\n{{doc D549}}\n\n{{doc D550}}\n\n{{doc D551}}\n\n{{doc D552}}\n\n{{doc D553}}\n\n{{doc D554}}\n\n{{doc D555}}\n\n{{doc D556}}\n\n{{doc D557}}\n\n{{doc D558}}\n\n{{doc D559}}\n\n{{doc D560}}\n\n{{doc D561}}\n\n{{doc D562}}\n\n{{doc D563}}\n\n{{doc D564}}\n\n{{doc D565}}\n\n{{doc D566}}\n\n{{doc D567}}\n\n{{doc D568}}\n\n{{doc D569}}\n\n{{doc D570}}\n\n{{doc D571}}\n\n{{doc D572}}\n\n{{doc D573}}\n\n{{doc D574}}\n\n{{doc D575}}\n\n{{doc D576}}\n\n{{doc D577}}\n\n{{doc D578}}\n\n{{doc D579}}\n\n{{doc D580}}\n\n{{doc D581}}\n\n{{doc D582}}\n\n{{doc D583}}\n\n{{doc D584}}\n\n{{doc D585}}\n\n{{doc D586}}\n\n{{doc D587}}\n\n{{doc D588}}\n\n{{doc D589}}\n\n{{doc D590}}\n\n{{doc D591}}\n\n{{doc D592}}\n\n{{doc D593}}\n\n{{doc D594}}\n\n{{doc D595}}\n\n{{doc D596}}\n\n{{doc D597}}\n\n{{doc D598}}\n\n{{doc D599}}\n\n{{doc D600}}",
+   "answer": "{\"confirmed\":[\"F1\",\"F2\",\"F4\",\"F5\",\"F6\",\"F7\",\"F9\",\"F12\",\"F14\",\"F15\",\"F16\",\"F18\",\"F19\",\"F23\",\"F24\",\"F26\",\"F27\",\"F28\",\"F29\",\"F30\",\"F32\",\"F33\",\"F35\",\"F36\",\"F37\",\"F38\",\"F44\",\"F49\",\"F53\",\"F57\",\"F59\",\"F62\",\"F63\",\"F64\",\"F65\",\"F66\",\"F67\",\"F69\",\"F72\",\"F75\",\"F76\"],\"rejected\":[{\"id\":\"F3\",\"reason\":\"North door mat is 22: 16 after message 480, plus 6 sets built in message 596.\"},{\"id\":\"F8\",\"reason\":\"South glass jar is 11: 4 after message 460, plus 7 moved in by message 571.\"},{\"id\":\"F10\",\"reason\":\"Shop glass jar is 20: 23 after message 454, plus 6 in message 562, minus 9 in message 588.\"},{\"id\":\"F11\",\"reason\":\"South bar stool is 64: 52 after message 546, plus 12 in message 586.\"},{\"id\":\"F13\",\"reason\":\"Shop bar stool is 4: 16 after message 526, minus 12 in message 586.\"},{\"id\":\"F17\",\"reason\":\"Dock bread bin is 0: message 542 builds 16 tea towel sets and uses all 16.\"},{\"id\":\"F20\",\"reason\":\"Dock fruit bowl is 1: 32 after message 392, minus 20 (421) and 11 (451).\"},{\"id\":\"F21\",\"reason\":\"Shop fruit bowl is 0: message 517 builds 7 sets and uses all 14.\"},{\"id\":\"F22\",\"reason\":\"North plant stand is 36: 18 after message 505, plus 18 in message 581.\"},{\"id\":\"F25\",\"reason\":\"Shop plant stand is 18: 36 after message 523, half moved out in message 581.\"},{\"id\":\"F31\",\"reason\":\"North steel tray is 33: 23 after message 553, plus 10 from South in message 558.\"},{\"id\":\"F34\",\"reason\":\"Shop steel tray is 0: message 431 builds 13 sets and uses all 26.\"},{\"id\":\"F39\",\"reason\":\"South oak shelf is 87: 30 after message 367, plus 57 from Shop in message 440.\"},{\"id\":\"F40\",\"reason\":\"Dock oak shelf is 0: message 573 builds 19 picture frame sets and uses all 38 counted in message 551.\"},{\"id\":\"F41\",\"reason\":\"North wine rack is 0: message 596 builds 6 door mat sets and uses all 12.\"},{\"id\":\"F42\",\"reason\":\"Dock wine rack is 12: 24 after message 552, half moved out in message 556.\"},{\"id\":\"F43\",\"reason\":\"Shop wine rack is 42: 22 after message 401, plus 20 in message 445.\"},{\"id\":\"F45\",\"reason\":\"South soap dish is 10: 36 after message 409, minus 24 (547) and 6 (594), plus 4 (599).\"},{\"id\":\"F46\",\"reason\":\"Dock soap dish is 17: 19 after message 542, minus 2 in message 589.\"},{\"id\":\"F47\",\"reason\":\"Shop soap dish is 5: 3 after message 435, plus 6 (594), minus 4 (599).\"},{\"id\":\"F48\",\"reason\":\"North mirror is 120: 126 after message 566, minus 6 in message 596.\"},{\"id\":\"F50\",\"reason\":\"Shop mirror is 3: message 150 leaves 0, and message 588 adds 3.\"},{\"id\":\"F51\",\"reason\":\"North desk lamp is 12: message 324 leaves 0, and message 482 adds 12.\"},{\"id\":\"F52\",\"reason\":\"South desk lamp is 8: 15 after message 482, half (7) sent out in message 539.\"},{\"id\":\"F54\",\"reason\":\"Shop desk lamp is 29: 5 after message 227, plus 24 in message 498.\"},{\"id\":\"F55\",\"reason\":\"South key box is 2: 23 after message 221, and message 225 uses 21.\"},{\"id\":\"F56\",\"reason\":\"Dock key box is 43: 49 after message 521, minus 30 (530), plus 24 (536).\"},{\"id\":\"F58\",\"reason\":\"North table runner is 21: message 436 leaves 0, and message 567 moves in 21.\"},{\"id\":\"F60\",\"reason\":\"Shop table runner is 3: 1 after message 353, plus 2 sets in message 386.\"},{\"id\":\"F61\",\"reason\":\"North cork board is 32: 2 after message 461, plus 30 in message 580.\"},{\"id\":\"F68\",\"reason\":\"South wicker basket is 59: 45 after message 419, plus 18 (491), minus 4 (514).\"},{\"id\":\"F70\",\"reason\":\"Shop wicker basket is 5: 10 after message 545, half sent out in message 575.\"},{\"id\":\"F71\",\"reason\":\"North bath mat is 7: message 501 leaves 0, and message 587 moves in 7.\"},{\"id\":\"F73\",\"reason\":\"Dock bath mat is 7: 15 after message 552, minus 7 moved (587) and 1 used (589).\"},{\"id\":\"F74\",\"reason\":\"Shop bath mat is 0: message 302 builds 30 sets and uses all 60.\"}],\"added\":[{\"item\":\"door mat\",\"place\":\"North\",\"qty\":22},{\"item\":\"glass jar\",\"place\":\"South\",\"qty\":11},{\"item\":\"glass jar\",\"place\":\"Shop\",\"qty\":20},{\"item\":\"bar stool\",\"place\":\"North\",\"qty\":1},{\"item\":\"bar stool\",\"place\":\"South\",\"qty\":64},{\"item\":\"bar stool\",\"place\":\"Shop\",\"qty\":4},{\"item\":\"coat rack\",\"place\":\"Dock\",\"qty\":2},{\"item\":\"bread bin\",\"place\":\"Shop\",\"qty\":2},{\"item\":\"fruit bowl\",\"place\":\"Dock\",\"qty\":1},{\"item\":\"plant stand\",\"place\":\"North\",\"qty\":36},{\"item\":\"plant stand\",\"place\":\"Shop\",\"qty\":18},{\"item\":\"steel tray\",\"place\":\"North\",\"qty\":33},{\"item\":\"tea towel\",\"place\":\"Dock\",\"qty\":5},{\"item\":\"oak shelf\",\"place\":\"South\",\"qty\":87},{\"item\":\"wine rack\",\"place\":\"Dock\",\"qty\":12},{\"item\":\"wine rack\",\"place\":\"Shop\",\"qty\":42},{\"item\":\"soap dish\",\"place\":\"South\",\"qty\":10},{\"item\":\"soap dish\",\"place\":\"Dock\",\"qty\":17},{\"item\":\"soap dish\",\"place\":\"Shop\",\"qty\":5},{\"item\":\"mirror\",\"place\":\"North\",\"qty\":120},{\"item\":\"mirror\",\"place\":\"Dock\",\"qty\":6},{\"item\":\"mirror\",\"place\":\"Shop\",\"qty\":3},{\"item\":\"desk lamp\",\"place\":\"North\",\"qty\":12},{\"item\":\"desk lamp\",\"place\":\"South\",\"qty\":8},{\"item\":\"desk lamp\",\"place\":\"Shop\",\"qty\":29},{\"item\":\"key box\",\"place\":\"South\",\"qty\":2},{\"item\":\"key box\",\"place\":\"Dock\",\"qty\":43},{\"item\":\"table runner\",\"place\":\"North\",\"qty\":21},{\"item\":\"table runner\",\"place\":\"Shop\",\"qty\":3},{\"item\":\"cork board\",\"place\":\"North\",\"qty\":32},{\"item\":\"wicker basket\",\"place\":\"South\",\"qty\":59},{\"item\":\"wicker basket\",\"place\":\"Shop\",\"qty\":5},{\"item\":\"bath mat\",\"place\":\"North\",\"qty\":7},{\"item\":\"bath mat\",\"place\":\"Dock\",\"qty\":7},{\"item\":\"wall hook\",\"place\":\"North\",\"qty\":16},{\"item\":\"wall hook\",\"place\":\"Shop\",\"qty\":26},{\"item\":\"clay pot\",\"place\":\"South\",\"qty\":16},{\"item\":\"clay pot\",\"place\":\"Dock\",\"qty\":4},{\"item\":\"clay pot\",\"place\":\"Shop\",\"qty\":7},{\"item\":\"picture frame\",\"place\":\"South\",\"qty\":31},{\"item\":\"picture frame\",\"place\":\"Dock\",\"qty\":22}]}"
+  },
+  {
+   "step": "leader: final list",
+   "start": 274.42,
+   "end": 288.91,
+   "cost": 0.055212,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2612,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 7272,
+     "webSearchRequests": 0,
+     "costUSD": 0.055212,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 574,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 7272,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 13651,
+   "system": "Run 1674a5b2.\n{{rules rules_stock.md}}\nYou lead a team of 16 workers and one checker.",
+   "prompt": "Your workers and your checker have finished. Write the final list of final stock for the owner.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\nWorkers' findings:\n{\"id\": \"F1\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"South\", \"qty\": 3}\n{\"id\": \"F2\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": 31}\n{\"id\": \"F3\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"North\", \"qty\": 10}\n{\"id\": \"F4\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"South\", \"qty\": 1}\n{\"id\": \"F5\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 3}\n{\"id\": \"F6\", \"worker\": 2, \"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 21}\n{\"id\": \"F7\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"North\", \"qty\": 4}\n{\"id\": \"F8\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"South\", \"qty\": 16}\n{\"id\": \"F9\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 7}\n{\"id\": \"F10\", \"worker\": 3, \"item\": \"glass jar\", \"place\": \"Shop\", \"qty\": 61}\n{\"id\": \"F11\", \"worker\": 4, \"item\": \"bar stool\", \"place\": \"South\", \"qty\": 62}\n{\"id\": \"F12\", \"worker\": 4, \"item\": \"bar stool\", \"place\": \"Dock\", \"qty\": 4}\n{\"id\": \"F13\", \"worker\": 4, \"item\": \"bar stool\", \"place\": \"Shop\", \"qty\": 1}\n{\"id\": \"F14\", \"worker\": 5, \"item\": \"coat rack\", \"place\": \"South\", \"qty\": 7}\n{\"id\": \"F15\", \"worker\": 6, \"item\": \"bread bin\", \"place\": \"North\", \"qty\": 2}\n{\"id\": \"F16\", \"worker\": 6, \"item\": \"bread bin\", \"place\": \"South\", \"qty\": 2}\n{\"id\": \"F17\", \"worker\": 6, \"item\": \"bread bin\", \"place\": \"Dock\", \"qty\": 16}\n{\"id\": \"F18\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F19\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"South\", \"qty\": 1}\n{\"id\": \"F20\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"Dock\", \"qty\": 20}\n{\"id\": \"F21\", \"worker\": 7, \"item\": \"fruit bowl\", \"place\": \"Shop\", \"qty\": 14}\n{\"id\": \"F22\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"North\", \"qty\": 60}\n{\"id\": \"F23\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"South\", \"qty\": 27}\n{\"id\": \"F24\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"Dock\", \"qty\": 6}\n{\"id\": \"F25\", \"worker\": 8, \"item\": \"plant stand\", \"place\": \"Shop\", \"qty\": 16}\n{\"id\": \"F26\", \"worker\": 9, \"item\": \"clay pot\", \"place\": \"North\", \"qty\": 4, \"status\": \"firm\", \"note\": \"The count of 22 in message 495 resets earlier history, then 14 are picked up and half of the remaining 8 are sent out.\"}\n{\"id\": \"F27\", \"worker\": 9, \"item\": \"book end\", \"place\": \"North\", \"qty\": 40, \"status\": \"firm\", \"note\": \"Set by the count in message 595.\"}\n{\"id\": \"F28\", \"worker\": 9, \"item\": \"book end\", \"place\": \"South\", \"qty\": 9, \"status\": \"firm\", \"note\": \"26 in, 11 out (corrected by message 473), 6 used in message 533.\"}\n{\"id\": \"F29\", \"worker\": 9, \"item\": \"book end\", \"place\": \"Dock\", \"qty\": 11, \"status\": \"firm if the fixed-number builds in messages 502 and 508 happened as logged\", \"depends_on\": [\"door mat in Dock at message 502\", \"bath mat and coat rack in Dock at message 508\"], \"note\": \"The opening counts show none of these parts in Dock, so they must arrive in other messages.\"}\n{\"id\": \"F30\", \"worker\": 9, \"item\": \"book end\", \"place\": \"Shop\", \"qty\": 16, \"status\": \"conditional: kit dependency\", \"depends_on\": [\"wicker basket in Shop at message 485 (at least 4 needed)\"], \"note\": \"Count of 8 at message 465, all used by 4 plant stand sets, then 16 arrive (message 572 as corrected by 591). Message 137 builds wicker baskets in Shop, so at least 4 is likely.\"}\n{\"id\": \"F31\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"North\", \"qty\": 28}\n{\"id\": \"F32\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"South\", \"qty\": 19}\n{\"id\": \"F33\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 4}\n{\"id\": \"F34\", \"worker\": 10, \"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 1}\n{\"id\": \"F35\", \"worker\": 10, \"item\": \"tea towel\", \"place\": \"North\", \"qty\": 21}\n{\"id\": \"F36\", \"worker\": 10, \"item\": \"tea towel\", \"place\": \"South\", \"qty\": 4}\n{\"id\": \"F37\", \"worker\": 10, \"item\": \"tea towel\", \"place\": \"Shop\", \"qty\": 3}\n{\"id\": \"F38\", \"worker\": 11, \"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 22}\n{\"id\": \"F39\", \"worker\": 11, \"item\": \"oak shelf\", \"place\": \"South\", \"qty\": 85}\n{\"id\": \"F40\", \"worker\": 11, \"item\": \"oak shelf\", \"place\": \"Dock\", \"qty\": 38}\n{\"id\": \"F41\", \"worker\": 11, \"item\": \"wine rack\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F42\", \"worker\": 11, \"item\": \"wine rack\", \"place\": \"Dock\", \"qty\": 21}\n{\"id\": \"F43\", \"worker\": 11, \"item\": \"wine rack\", \"place\": \"Shop\", \"qty\": 47}\n{\"id\": \"F44\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F45\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"South\", \"qty\": 16}\n{\"id\": \"F46\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"Dock\", \"qty\": 25}\n{\"id\": \"F47\", \"worker\": 12, \"item\": \"soap dish\", \"place\": \"Shop\", \"qty\": 11}\n{\"id\": \"F48\", \"worker\": 12, \"item\": \"mirror\", \"place\": \"North\", \"qty\": 110}\n{\"id\": \"F49\", \"worker\": 12, \"item\": \"mirror\", \"place\": \"South\", \"qty\": 3}\n{\"id\": \"F50\", \"worker\": 12, \"item\": \"mirror\", \"place\": \"Shop\", \"qty\": 21}\n{\"id\": \"F51\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 13}\n{\"id\": \"F52\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 16}\n{\"id\": \"F53\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 5}\n{\"id\": \"F54\", \"worker\": 13, \"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 27}\n{\"id\": \"F55\", \"worker\": 13, \"item\": \"key box\", \"place\": \"South\", \"qty\": 8}\n{\"id\": \"F56\", \"worker\": 13, \"item\": \"key box\", \"place\": \"Dock\", \"qty\": 73}\n{\"id\": \"F57\", \"worker\": 13, \"item\": \"key box\", \"place\": \"Shop\", \"qty\": 54}\n{\"id\": \"F58\", \"worker\": 14, \"item\": \"table runner\", \"place\": \"North\", \"qty\": 34}\n{\"id\": \"F59\", \"worker\": 14, \"item\": \"table runner\", \"place\": \"South\", \"qty\": 51}\n{\"id\": \"F60\", \"worker\": 14, \"item\": \"table runner\", \"place\": \"Shop\", \"qty\": 2}\n{\"id\": \"F61\", \"worker\": 14, \"item\": \"cork board\", \"place\": \"North\", \"qty\": 30}\n{\"id\": \"F62\", \"worker\": 14, \"item\": \"cork board\", \"place\": \"Shop\", \"qty\": 1}\n{\"id\": \"F63\", \"worker\": 15, \"item\": \"candle\", \"place\": \"North\", \"qty\": 13}\n{\"id\": \"F64\", \"worker\": 15, \"item\": \"candle\", \"place\": \"South\", \"qty\": 37}\n{\"id\": \"F65\", \"worker\": 15, \"item\": \"candle\", \"place\": \"Dock\", \"qty\": 3}\n{\"id\": \"F66\", \"worker\": 15, \"item\": \"candle\", \"place\": \"Shop\", \"qty\": 3}\n{\"id\": \"F67\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"North\", \"qty\": 4}\n{\"id\": \"F68\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"South\", \"qty\": 44}\n{\"id\": \"F69\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"Dock\", \"qty\": 1}\n{\"id\": \"F70\", \"worker\": 15, \"item\": \"wicker basket\", \"place\": \"Shop\", \"qty\": 4}\n{\"id\": \"F71\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"North\", \"qty\": 63, \"note\": \"provisional, see flags for messages 212 and 501\"}\n{\"id\": \"F72\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"South\", \"qty\": 2, \"note\": \"provisional\"}\n{\"id\": \"F73\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"Dock\", \"qty\": 18, \"note\": \"provisional, see flag for message 504\"}\n{\"id\": \"F74\", \"worker\": 16, \"item\": \"bath mat\", \"place\": \"Shop\", \"qty\": 1, \"note\": \"provisional, see flags for messages 52 and 302\"}\n{\"id\": \"F75\", \"worker\": 16, \"item\": \"picture frame\", \"place\": \"North\", \"qty\": 2}\n{\"id\": \"F76\", \"worker\": 16, \"item\": \"picture frame\", \"place\": \"Shop\", \"qty\": 22, \"note\": \"provisional, assumes message 354 had at least 10 door mat in Shop\"}\n\n\nChecker's report:\n{\"confirmed\": [\"F1\", \"F2\", \"F4\", \"F5\", \"F6\", \"F7\", \"F9\", \"F12\", \"F14\", \"F15\", \"F16\", \"F18\", \"F19\", \"F23\", \"F24\", \"F26\", \"F27\", \"F28\", \"F29\", \"F30\", \"F32\", \"F33\", \"F35\", \"F36\", \"F37\", \"F38\", \"F44\", \"F49\", \"F53\", \"F57\", \"F59\", \"F62\", \"F63\", \"F64\", \"F65\", \"F66\", \"F67\", \"F69\", \"F72\", \"F75\", \"F76\"], \"rejected\": [{\"id\": \"F3\", \"reason\": \"North door mat is 22: 16 after message 480, plus 6 sets built in message 596.\"}, {\"id\": \"F8\", \"reason\": \"South glass jar is 11: 4 after message 460, plus 7 moved in by message 571.\"}, {\"id\": \"F10\", \"reason\": \"Shop glass jar is 20: 23 after message 454, plus 6 in message 562, minus 9 in message 588.\"}, {\"id\": \"F11\", \"reason\": \"South bar stool is 64: 52 after message 546, plus 12 in message 586.\"}, {\"id\": \"F13\", \"reason\": \"Shop bar stool is 4: 16 after message 526, minus 12 in message 586.\"}, {\"id\": \"F17\", \"reason\": \"Dock bread bin is 0: message 542 builds 16 tea towel sets and uses all 16.\"}, {\"id\": \"F20\", \"reason\": \"Dock fruit bowl is 1: 32 after message 392, minus 20 (421) and 11 (451).\"}, {\"id\": \"F21\", \"reason\": \"Shop fruit bowl is 0: message 517 builds 7 sets and uses all 14.\"}, {\"id\": \"F22\", \"reason\": \"North plant stand is 36: 18 after message 505, plus 18 in message 581.\"}, {\"id\": \"F25\", \"reason\": \"Shop plant stand is 18: 36 after message 523, half moved out in message 581.\"}, {\"id\": \"F31\", \"reason\": \"North steel tray is 33: 23 after message 553, plus 10 from South in message 558.\"}, {\"id\": \"F34\", \"reason\": \"Shop steel tray is 0: message 431 builds 13 sets and uses all 26.\"}, {\"id\": \"F39\", \"reason\": \"South oak shelf is 87: 30 after message 367, plus 57 from Shop in message 440.\"}, {\"id\": \"F40\", \"reason\": \"Dock oak shelf is 0: message 573 builds 19 picture frame sets and uses all 38 counted in message 551.\"}, {\"id\": \"F41\", \"reason\": \"North wine rack is 0: message 596 builds 6 door mat sets and uses all 12.\"}, {\"id\": \"F42\", \"reason\": \"Dock wine rack is 12: 24 after message 552, half moved out in message 556.\"}, {\"id\": \"F43\", \"reason\": \"Shop wine rack is 42: 22 after message 401, plus 20 in message 445.\"}, {\"id\": \"F45\", \"reason\": \"South soap dish is 10: 36 after message 409, minus 24 (547) and 6 (594), plus 4 (599).\"}, {\"id\": \"F46\", \"reason\": \"Dock soap dish is 17: 19 after message 542, minus 2 in message 589.\"}, {\"id\": \"F47\", \"reason\": \"Shop soap dish is 5: 3 after message 435, plus 6 (594), minus 4 (599).\"}, {\"id\": \"F48\", \"reason\": \"North mirror is 120: 126 after message 566, minus 6 in message 596.\"}, {\"id\": \"F50\", \"reason\": \"Shop mirror is 3: message 150 leaves 0, and message 588 adds 3.\"}, {\"id\": \"F51\", \"reason\": \"North desk lamp is 12: message 324 leaves 0, and message 482 adds 12.\"}, {\"id\": \"F52\", \"reason\": \"South desk lamp is 8: 15 after message 482, half (7) sent out in message 539.\"}, {\"id\": \"F54\", \"reason\": \"Shop desk lamp is 29: 5 after message 227, plus 24 in message 498.\"}, {\"id\": \"F55\", \"reason\": \"South key box is 2: 23 after message 221, and message 225 uses 21.\"}, {\"id\": \"F56\", \"reason\": \"Dock key box is 43: 49 after message 521, minus 30 (530), plus 24 (536).\"}, {\"id\": \"F58\", \"reason\": \"North table runner is 21: message 436 leaves 0, and message 567 moves in 21.\"}, {\"id\": \"F60\", \"reason\": \"Shop table runner is 3: 1 after message 353, plus 2 sets in message 386.\"}, {\"id\": \"F61\", \"reason\": \"North cork board is 32: 2 after message 461, plus 30 in message 580.\"}, {\"id\": \"F68\", \"reason\": \"South wicker basket is 59: 45 after message 419, plus 18 (491), minus 4 (514).\"}, {\"id\": \"F70\", \"reason\": \"Shop wicker basket is 5: 10 after message 545, half sent out in message 575.\"}, {\"id\": \"F71\", \"reason\": \"North bath mat is 7: message 501 leaves 0, and message 587 moves in 7.\"}, {\"id\": \"F73\", \"reason\": \"Dock bath mat is 7: 15 after message 552, minus 7 moved (587) and 1 used (589).\"}, {\"id\": \"F74\", \"reason\": \"Shop bath mat is 0: message 302 builds 30 sets and uses all 60.\"}], \"added\": [{\"item\": \"door mat\", \"place\": \"North\", \"qty\": 22}, {\"item\": \"glass jar\", \"place\": \"South\", \"qty\": 11}, {\"item\": \"glass jar\", \"place\": \"Shop\", \"qty\": 20}, {\"item\": \"bar stool\", \"place\": \"North\", \"qty\": 1}, {\"item\": \"bar stool\", \"place\": \"South\", \"qty\": 64}, {\"item\": \"bar stool\", \"place\": \"Shop\", \"qty\": 4}, {\"item\": \"coat rack\", \"place\": \"Dock\", \"qty\": 2}, {\"item\": \"bread bin\", \"place\": \"Shop\", \"qty\": 2}, {\"item\": \"fruit bowl\", \"place\": \"Dock\", \"qty\": 1}, {\"item\": \"plant stand\", \"place\": \"North\", \"qty\": 36}, {\"item\": \"plant stand\", \"place\": \"Shop\", \"qty\": 18}, {\"item\": \"steel tray\", \"place\": \"North\", \"qty\": 33}, {\"item\": \"tea towel\", \"place\": \"Dock\", \"qty\": 5}, {\"item\": \"oak shelf\", \"place\": \"South\", \"qty\": 87}, {\"item\": \"wine rack\", \"place\": \"Dock\", \"qty\": 12}, {\"item\": \"wine rack\", \"place\": \"Shop\", \"qty\": 42}, {\"item\": \"soap dish\", \"place\": \"South\", \"qty\": 10}, {\"item\": \"soap dish\", \"place\": \"Dock\", \"qty\": 17}, {\"item\": \"soap dish\", \"place\": \"Shop\", \"qty\": 5}, {\"item\": \"mirror\", \"place\": \"North\", \"qty\": 120}, {\"item\": \"mirror\", \"place\": \"Dock\", \"qty\": 6}, {\"item\": \"mirror\", \"place\": \"Shop\", \"qty\": 3}, {\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 12}, {\"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 8}, {\"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 29}, {\"item\": \"key box\", \"place\": \"South\", \"qty\": 2}, {\"item\": \"key box\", \"place\": \"Dock\", \"qty\": 43}, {\"item\": \"table runner\", \"place\": \"North\", \"qty\": 21}, {\"item\": \"table runner\", \"place\": \"Shop\", \"qty\": 3}, {\"item\": \"cork board\", \"place\": \"North\", \"qty\": 32}, {\"item\": \"wicker basket\", \"place\": \"South\", \"qty\": 59}, {\"item\": \"wicker basket\", \"place\": \"Shop\", \"qty\": 5}, {\"item\": \"bath mat\", \"place\": \"North\", \"qty\": 7}, {\"item\": \"bath mat\", \"place\": \"Dock\", \"qty\": 7}, {\"item\": \"wall hook\", \"place\": \"North\", \"qty\": 16}, {\"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 26}, {\"item\": \"clay pot\", \"place\": \"South\", \"qty\": 16}, {\"item\": \"clay pot\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"clay pot\", \"place\": \"Shop\", \"qty\": 7}, {\"item\": \"picture frame\", \"place\": \"South\", \"qty\": 31}, {\"item\": \"picture frame\", \"place\": \"Dock\", \"qty\": 22}]}",
+   "answer": "{\"findings\": [\n{\"item\": \"wall hook\", \"place\": \"North\", \"qty\": 16},\n{\"item\": \"wall hook\", \"place\": \"South\", \"qty\": 3},\n{\"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": 31},\n{\"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 26},\n{\"item\": \"door mat\", \"place\": \"North\", \"qty\": 22},\n{\"item\": \"door mat\", \"place\": \"South\", \"qty\": 1},\n{\"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 3},\n{\"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 21},\n{\"item\": \"glass jar\", \"place\": \"North\", \"qty\": 4},\n{\"item\": \"glass jar\", \"place\": \"South\", \"qty\": 11},\n{\"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 7},\n{\"item\": \"glass jar\", \"place\": \"Shop\", \"qty\": 20},\n{\"item\": \"bar stool\", \"place\": \"North\", \"qty\": 1},\n{\"item\": \"bar stool\", \"place\": \"South\", \"qty\": 64},\n{\"item\": \"bar stool\", \"place\": \"Dock\", \"qty\": 4},\n{\"item\": \"bar stool\", \"place\": \"Shop\", \"qty\": 4},\n{\"item\": \"coat rack\", \"place\": \"South\", \"qty\": 7},\n{\"item\": \"coat rack\", \"place\": \"Dock\", \"qty\": 2},\n{\"item\": \"bread bin\", \"place\": \"North\", \"qty\": 2},\n{\"item\": \"bread bin\", \"place\": \"South\", \"qty\": 2},\n{\"item\": \"bread bin\", \"place\": \"Shop\", \"qty\": 2},\n{\"item\": \"fruit bowl\", \"place\": \"North\", \"qty\": 1},\n{\"item\": \"fruit bowl\", \"place\": \"South\", \"qty\": 1},\n{\"item\": \"fruit bowl\", \"place\": \"Dock\", \"qty\": 1},\n{\"item\": \"plant stand\", \"place\": \"North\", \"qty\": 36},\n{\"item\": \"plant stand\", \"place\": \"South\", \"qty\": 27},\n{\"item\": \"plant stand\", \"place\": \"Dock\", \"qty\": 6},\n{\"item\": \"plant stand\", \"place\": \"Shop\", \"qty\": 18},\n{\"item\": \"clay pot\", \"place\": \"North\", \"qty\": 4},\n{\"item\": \"clay pot\", \"place\": \"South\", \"qty\": 16},\n{\"item\": \"clay pot\", \"place\": \"Dock\", \"qty\": 4},\n{\"item\": \"clay pot\", \"place\": \"Shop\", \"qty\": 7},\n{\"item\": \"book end\", \"place\": \"North\", \"qty\": 40},\n{\"item\": \"book end\", \"place\": \"South\", \"qty\": 9},\n{\"item\": \"book end\", \"place\": \"Dock\", \"qty\": 11},\n{\"item\": \"book end\", \"place\": \"Shop\", \"qty\": 16},\n{\"item\": \"steel tray\", \"place\": \"North\", \"qty\": 33},\n{\"item\": \"steel tray\", \"place\": \"South\", \"qty\": 19},\n{\"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 4},\n{\"item\": \"tea towel\", \"place\": \"North\", \"qty\": 21},\n{\"item\": \"tea towel\", \"place\": \"South\", \"qty\": 4},\n{\"item\": \"tea towel\", \"place\": \"Dock\", \"qty\": 5},\n{\"item\": \"tea towel\", \"place\": \"Shop\", \"qty\": 3},\n{\"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 22},\n{\"item\": \"oak shelf\", \"place\": \"South\", \"qty\": 87},\n{\"item\": \"wine rack\", \"place\": \"Dock\", \"qty\": 12},\n{\"item\": \"wine rack\", \"place\": \"Shop\", \"qty\": 42},\n{\"item\": \"soap dish\", \"place\": \"North\", \"qty\": 1},\n{\"item\": \"soap dish\", \"place\": \"South\", \"qty\": 10},\n{\"item\": \"soap dish\", \"place\": \"Dock\", \"qty\": 17},\n{\"item\": \"soap dish\", \"place\": \"Shop\", \"qty\": 5},\n{\"item\": \"mirror\", \"place\": \"North\", \"qty\": 120},\n{\"item\": \"mirror\", \"place\": \"South\", \"qty\": 3},\n{\"item\": \"mirror\", \"place\": \"Dock\", \"qty\": 6},\n{\"item\": \"mirror\", \"place\": \"Shop\", \"qty\": 3},\n{\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 12},\n{\"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 8},\n{\"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 5},\n{\"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 29},\n{\"item\": \"key box\", \"place\": \"South\", \"qty\": 2},\n{\"item\": \"key box\", \"place\": \"Dock\", \"qty\": 43},\n{\"item\": \"key box\", \"place\": \"Shop\", \"qty\": 54},\n{\"item\": \"table runner\", \"place\": \"North\", \"qty\": 21},\n{\"item\": \"table runner\", \"place\": \"South\", \"qty\": 51},\n{\"item\": \"table runner\", \"place\": \"Shop\", \"qty\": 3},\n{\"item\": \"cork board\", \"place\": \"North\", \"qty\": 32},\n{\"item\": \"cork board\", \"place\": \"Shop\", \"qty\": 1},\n{\"item\": \"candle\", \"place\": \"North\", \"qty\": 13},\n{\"item\": \"candle\", \"place\": \"South\", \"qty\": 37},\n{\"item\": \"candle\", \"place\": \"Dock\", \"qty\": 3},\n{\"item\": \"candle\", \"place\": \"Shop\", \"qty\": 3},\n{\"item\": \"wicker basket\", \"place\": \"North\", \"qty\": 4},\n{\"item\": \"wicker basket\", \"place\": \"South\", \"qty\": 59},\n{\"item\": \"wicker basket\", \"place\": \"Dock\", \"qty\": 1},\n{\"item\": \"wicker basket\", \"place\": \"Shop\", \"qty\": 5},\n{\"item\": \"bath mat\", \"place\": \"North\", \"qty\": 7},\n{\"item\": \"bath mat\", \"place\": \"South\", \"qty\": 2},\n{\"item\": \"bath mat\", \"place\": \"Dock\", \"qty\": 7},\n{\"item\": \"picture frame\", \"place\": \"North\", \"qty\": 2},\n{\"item\": \"picture frame\", \"place\": \"South\", \"qty\": 31},\n{\"item\": \"picture frame\", \"place\": \"Dock\", \"qty\": 22},\n{\"item\": \"picture frame\", \"place\": \"Shop\", \"qty\": 22}\n]}"
+  }
+ ],
+ "relay": {
+  "workers": 16,
+  "shares": [
+   [
+    "D000",
+    "D008",
+    "D023",
+    "D025",
+    "D051",
+    "D059",
+    "D064",
+    "D078",
+    "D088",
+    "D130",
+    "D140",
+    "D144",
+    "D189",
+    "D202",
+    "D217",
+    "D225",
+    "D234",
+    "D235",
+    "D251",
+    "D286",
+    "D293",
+    "D299",
+    "D324",
+    "D329",
+    "D353",
+    "D355",
+    "D356",
+    "D357",
+    "D358",
+    "D361",
+    "D363",
+    "D386",
+    "D387",
+    "D396",
+    "D422",
+    "D423",
+    "D448",
+    "D472",
+    "D501",
+    "D541",
+    "D549",
+    "D550",
+    "D552",
+    "D562",
+    "D564",
+    "D569",
+    "D576",
+    "D593",
+    "D600"
+   ],
+   [
+    "D000",
+    "D037",
+    "D069",
+    "D077",
+    "D102",
+    "D107",
+    "D148",
+    "D153",
+    "D157",
+    "D158",
+    "D187",
+    "D198",
+    "D201",
+    "D205",
+    "D206",
+    "D210",
+    "D223",
+    "D224",
+    "D248",
+    "D249",
+    "D255",
+    "D264",
+    "D306",
+    "D310",
+    "D312",
+    "D354",
+    "D384",
+    "D393",
+    "D418",
+    "D431",
+    "D453",
+    "D463",
+    "D467",
+    "D471",
+    "D474",
+    "D480",
+    "D502",
+    "D504",
+    "D517",
+    "D523",
+    "D527",
+    "D529",
+    "D530",
+    "D537",
+    "D574",
+    "D596",
+    "D598"
+   ],
+   [
+    "D000",
+    "D011",
+    "D051",
+    "D063",
+    "D072",
+    "D075",
+    "D089",
+    "D116",
+    "D132",
+    "D133",
+    "D194",
+    "D219",
+    "D245",
+    "D247",
+    "D290",
+    "D291",
+    "D292",
+    "D296",
+    "D315",
+    "D316",
+    "D341",
+    "D343",
+    "D346",
+    "D354",
+    "D356",
+    "D358",
+    "D365",
+    "D366",
+    "D370",
+    "D379",
+    "D414",
+    "D424",
+    "D426",
+    "D438",
+    "D454",
+    "D460",
+    "D476",
+    "D501",
+    "D524",
+    "D562",
+    "D571",
+    "D588",
+    "D597"
+   ],
+   [
+    "D000",
+    "D001",
+    "D005",
+    "D019",
+    "D026",
+    "D036",
+    "D066",
+    "D092",
+    "D111",
+    "D153",
+    "D166",
+    "D169",
+    "D174",
+    "D178",
+    "D196",
+    "D199",
+    "D204",
+    "D269",
+    "D302",
+    "D334",
+    "D338",
+    "D349",
+    "D361",
+    "D364",
+    "D383",
+    "D405",
+    "D408",
+    "D413",
+    "D434",
+    "D437",
+    "D446",
+    "D461",
+    "D474",
+    "D483",
+    "D509",
+    "D514",
+    "D517",
+    "D520",
+    "D526",
+    "D538",
+    "D546",
+    "D586"
+   ],
+   [
+    "D000",
+    "D003",
+    "D012",
+    "D013",
+    "D018",
+    "D056",
+    "D057",
+    "D060",
+    "D064",
+    "D070",
+    "D078",
+    "D084",
+    "D092",
+    "D110",
+    "D114",
+    "D126",
+    "D131",
+    "D144",
+    "D147",
+    "D184",
+    "D195",
+    "D198",
+    "D228",
+    "D288",
+    "D289",
+    "D290",
+    "D300",
+    "D318",
+    "D322",
+    "D326",
+    "D332",
+    "D341",
+    "D353",
+    "D367",
+    "D390",
+    "D406",
+    "D484",
+    "D506",
+    "D508",
+    "D518",
+    "D555"
+   ],
+   [
+    "D000",
+    "D006",
+    "D009",
+    "D015",
+    "D017",
+    "D019",
+    "D027",
+    "D052",
+    "D116",
+    "D118",
+    "D128",
+    "D139",
+    "D142",
+    "D143",
+    "D152",
+    "D183",
+    "D190",
+    "D198",
+    "D212",
+    "D285",
+    "D290",
+    "D303",
+    "D320",
+    "D328",
+    "D335",
+    "D377",
+    "D395",
+    "D411",
+    "D420",
+    "D431",
+    "D477",
+    "D493",
+    "D503",
+    "D511",
+    "D518",
+    "D519",
+    "D535",
+    "D542",
+    "D559",
+    "D577"
+   ],
+   [
+    "D000",
+    "D009",
+    "D015",
+    "D038",
+    "D042",
+    "D047",
+    "D048",
+    "D107",
+    "D121",
+    "D122",
+    "D144",
+    "D146",
+    "D171",
+    "D180",
+    "D186",
+    "D193",
+    "D197",
+    "D210",
+    "D215",
+    "D228",
+    "D234",
+    "D251",
+    "D270",
+    "D281",
+    "D284",
+    "D293",
+    "D344",
+    "D347",
+    "D392",
+    "D397",
+    "D421",
+    "D433",
+    "D436",
+    "D447",
+    "D451",
+    "D459",
+    "D461",
+    "D464",
+    "D491",
+    "D517"
+   ],
+   [
+    "D000",
+    "D054",
+    "D080",
+    "D153",
+    "D172",
+    "D179",
+    "D194",
+    "D207",
+    "D218",
+    "D237",
+    "D246",
+    "D250",
+    "D261",
+    "D271",
+    "D277",
+    "D321",
+    "D326",
+    "D334",
+    "D345",
+    "D352",
+    "D360",
+    "D398",
+    "D429",
+    "D443",
+    "D444",
+    "D478",
+    "D485",
+    "D503",
+    "D505",
+    "D510",
+    "D518",
+    "D523",
+    "D537",
+    "D543",
+    "D548",
+    "D560",
+    "D568",
+    "D581",
+    "D590"
+   ],
+   [
+    "D000",
+    "D007",
+    "D028",
+    "D032",
+    "D034",
+    "D066",
+    "D078",
+    "D094",
+    "D117",
+    "D127",
+    "D137",
+    "D164",
+    "D182",
+    "D203",
+    "D207",
+    "D212",
+    "D226",
+    "D244",
+    "D246",
+    "D250",
+    "D251",
+    "D254",
+    "D257",
+    "D265",
+    "D287",
+    "D293",
+    "D297",
+    "D298",
+    "D302",
+    "D317",
+    "D323",
+    "D338",
+    "D358",
+    "D359",
+    "D380",
+    "D386",
+    "D391",
+    "D442",
+    "D449",
+    "D458",
+    "D465",
+    "D473",
+    "D479",
+    "D485",
+    "D486",
+    "D495",
+    "D496",
+    "D499",
+    "D502",
+    "D508",
+    "D530",
+    "D533",
+    "D557",
+    "D572",
+    "D573",
+    "D579",
+    "D584",
+    "D591",
+    "D595"
+   ],
+   [
+    "D000",
+    "D001",
+    "D010",
+    "D040",
+    "D043",
+    "D055",
+    "D061",
+    "D071",
+    "D076",
+    "D091",
+    "D103",
+    "D126",
+    "D140",
+    "D147",
+    "D152",
+    "D168",
+    "D203",
+    "D211",
+    "D213",
+    "D214",
+    "D220",
+    "D222",
+    "D225",
+    "D232",
+    "D235",
+    "D240",
+    "D267",
+    "D273",
+    "D275",
+    "D295",
+    "D304",
+    "D313",
+    "D330",
+    "D338",
+    "D339",
+    "D351",
+    "D356",
+    "D361",
+    "D371",
+    "D378",
+    "D379",
+    "D384",
+    "D389",
+    "D404",
+    "D418",
+    "D422",
+    "D431",
+    "D452",
+    "D468",
+    "D487",
+    "D503",
+    "D523",
+    "D533",
+    "D542",
+    "D550",
+    "D553",
+    "D554",
+    "D558",
+    "D578",
+    "D584",
+    "D585"
+   ],
+   [
+    "D000",
+    "D011",
+    "D033",
+    "D039",
+    "D044",
+    "D046",
+    "D052",
+    "D058",
+    "D062",
+    "D082",
+    "D083",
+    "D090",
+    "D099",
+    "D115",
+    "D118",
+    "D125",
+    "D134",
+    "D136",
+    "D145",
+    "D156",
+    "D176",
+    "D206",
+    "D216",
+    "D223",
+    "D231",
+    "D234",
+    "D235",
+    "D241",
+    "D242",
+    "D258",
+    "D259",
+    "D260",
+    "D261",
+    "D266",
+    "D272",
+    "D282",
+    "D283",
+    "D286",
+    "D309",
+    "D336",
+    "D340",
+    "D341",
+    "D367",
+    "D384",
+    "D401",
+    "D405",
+    "D412",
+    "D436",
+    "D440",
+    "D445",
+    "D462",
+    "D502",
+    "D515",
+    "D522",
+    "D550",
+    "D551",
+    "D552",
+    "D556",
+    "D565",
+    "D566",
+    "D573",
+    "D596"
+   ],
+   [
+    "D000",
+    "D002",
+    "D008",
+    "D015",
+    "D024",
+    "D026",
+    "D045",
+    "D051",
+    "D069",
+    "D098",
+    "D108",
+    "D112",
+    "D113",
+    "D116",
+    "D118",
+    "D126",
+    "D127",
+    "D140",
+    "D143",
+    "D149",
+    "D150",
+    "D161",
+    "D165",
+    "D167",
+    "D181",
+    "D218",
+    "D224",
+    "D228",
+    "D247",
+    "D253",
+    "D279",
+    "D319",
+    "D348",
+    "D350",
+    "D360",
+    "D376",
+    "D379",
+    "D392",
+    "D402",
+    "D409",
+    "D411",
+    "D422",
+    "D425",
+    "D432",
+    "D435",
+    "D450",
+    "D455",
+    "D474",
+    "D492",
+    "D516",
+    "D532",
+    "D542",
+    "D547",
+    "D563",
+    "D566",
+    "D588",
+    "D589",
+    "D594",
+    "D596",
+    "D599"
+   ],
+   [
+    "D000",
+    "D004",
+    "D008",
+    "D014",
+    "D016",
+    "D022",
+    "D025",
+    "D029",
+    "D030",
+    "D064",
+    "D068",
+    "D073",
+    "D079",
+    "D092",
+    "D096",
+    "D103",
+    "D107",
+    "D109",
+    "D117",
+    "D120",
+    "D127",
+    "D129",
+    "D135",
+    "D143",
+    "D152",
+    "D154",
+    "D162",
+    "D209",
+    "D210",
+    "D218",
+    "D221",
+    "D223",
+    "D225",
+    "D227",
+    "D229",
+    "D238",
+    "D257",
+    "D261",
+    "D276",
+    "D278",
+    "D294",
+    "D324",
+    "D337",
+    "D428",
+    "D456",
+    "D482",
+    "D498",
+    "D513",
+    "D521",
+    "D530",
+    "D536",
+    "D539",
+    "D544",
+    "D566",
+    "D583",
+    "D588"
+   ],
+   [
+    "D000",
+    "D001",
+    "D020",
+    "D026",
+    "D031",
+    "D041",
+    "D065",
+    "D066",
+    "D069",
+    "D085",
+    "D087",
+    "D097",
+    "D104",
+    "D106",
+    "D114",
+    "D117",
+    "D119",
+    "D123",
+    "D124",
+    "D138",
+    "D151",
+    "D170",
+    "D177",
+    "D182",
+    "D188",
+    "D191",
+    "D192",
+    "D200",
+    "D243",
+    "D246",
+    "D252",
+    "D254",
+    "D263",
+    "D274",
+    "D301",
+    "D307",
+    "D311",
+    "D314",
+    "D326",
+    "D327",
+    "D331",
+    "D347",
+    "D353",
+    "D360",
+    "D381",
+    "D385",
+    "D386",
+    "D392",
+    "D394",
+    "D436",
+    "D439",
+    "D457",
+    "D461",
+    "D494",
+    "D504",
+    "D528",
+    "D537",
+    "D540",
+    "D557",
+    "D562",
+    "D567",
+    "D580",
+    "D592"
+   ],
+   [
+    "D000",
+    "D009",
+    "D021",
+    "D025",
+    "D035",
+    "D049",
+    "D050",
+    "D053",
+    "D074",
+    "D105",
+    "D114",
+    "D137",
+    "D141",
+    "D147",
+    "D159",
+    "D182",
+    "D185",
+    "D194",
+    "D203",
+    "D208",
+    "D236",
+    "D239",
+    "D256",
+    "D257",
+    "D262",
+    "D268",
+    "D273",
+    "D286",
+    "D305",
+    "D308",
+    "D325",
+    "D333",
+    "D342",
+    "D347",
+    "D362",
+    "D368",
+    "D372",
+    "D375",
+    "D382",
+    "D403",
+    "D407",
+    "D410",
+    "D415",
+    "D419",
+    "D427",
+    "D441",
+    "D475",
+    "D477",
+    "D481",
+    "D485",
+    "D489",
+    "D491",
+    "D509",
+    "D512",
+    "D514",
+    "D525",
+    "D534",
+    "D545",
+    "D561",
+    "D575"
+   ],
+   [
+    "D000",
+    "D019",
+    "D052",
+    "D067",
+    "D081",
+    "D086",
+    "D093",
+    "D095",
+    "D100",
+    "D101",
+    "D150",
+    "D155",
+    "D160",
+    "D163",
+    "D173",
+    "D175",
+    "D206",
+    "D212",
+    "D224",
+    "D230",
+    "D233",
+    "D247",
+    "D250",
+    "D273",
+    "D280",
+    "D302",
+    "D334",
+    "D354",
+    "D367",
+    "D369",
+    "D373",
+    "D374",
+    "D388",
+    "D399",
+    "D400",
+    "D405",
+    "D411",
+    "D416",
+    "D417",
+    "D430",
+    "D466",
+    "D469",
+    "D470",
+    "D477",
+    "D488",
+    "D490",
+    "D491",
+    "D497",
+    "D500",
+    "D501",
+    "D504",
+    "D507",
+    "D508",
+    "D509",
+    "D514",
+    "D531",
+    "D533",
+    "D552",
+    "D557",
+    "D570",
+    "D573",
+    "D582",
+    "D587",
+    "D589"
+   ]
+  ],
+  "listed": [
+   {
+    "id": "F1",
+    "worker": 1,
+    "item": "wall hook",
+    "place": "South",
+    "qty": 3
+   },
+   {
+    "id": "F2",
+    "worker": 1,
+    "item": "wall hook",
+    "place": "Dock",
+    "qty": 31
+   },
+   {
+    "id": "F3",
+    "worker": 2,
+    "item": "door mat",
+    "place": "North",
+    "qty": 10
+   },
+   {
+    "id": "F4",
+    "worker": 2,
+    "item": "door mat",
+    "place": "South",
+    "qty": 1
+   },
+   {
+    "id": "F5",
+    "worker": 2,
+    "item": "door mat",
+    "place": "Dock",
+    "qty": 3
+   },
+   {
+    "id": "F6",
+    "worker": 2,
+    "item": "door mat",
+    "place": "Shop",
+    "qty": 21
+   },
+   {
+    "id": "F7",
+    "worker": 3,
+    "item": "glass jar",
+    "place": "North",
+    "qty": 4
+   },
+   {
+    "id": "F8",
+    "worker": 3,
+    "item": "glass jar",
+    "place": "South",
+    "qty": 16
+   },
+   {
+    "id": "F9",
+    "worker": 3,
+    "item": "glass jar",
+    "place": "Dock",
+    "qty": 7
+   },
+   {
+    "id": "F10",
+    "worker": 3,
+    "item": "glass jar",
+    "place": "Shop",
+    "qty": 61
+   },
+   {
+    "id": "F11",
+    "worker": 4,
+    "item": "bar stool",
+    "place": "South",
+    "qty": 62
+   },
+   {
+    "id": "F12",
+    "worker": 4,
+    "item": "bar stool",
+    "place": "Dock",
+    "qty": 4
+   },
+   {
+    "id": "F13",
+    "worker": 4,
+    "item": "bar stool",
+    "place": "Shop",
+    "qty": 1
+   },
+   {
+    "id": "F14",
+    "worker": 5,
+    "item": "coat rack",
+    "place": "South",
+    "qty": 7
+   },
+   {
+    "id": "F15",
+    "worker": 6,
+    "item": "bread bin",
+    "place": "North",
+    "qty": 2
+   },
+   {
+    "id": "F16",
+    "worker": 6,
+    "item": "bread bin",
+    "place": "South",
+    "qty": 2
+   },
+   {
+    "id": "F17",
+    "worker": 6,
+    "item": "bread bin",
+    "place": "Dock",
+    "qty": 16
+   },
+   {
+    "id": "F18",
+    "worker": 7,
+    "item": "fruit bowl",
+    "place": "North",
+    "qty": 1
+   },
+   {
+    "id": "F19",
+    "worker": 7,
+    "item": "fruit bowl",
+    "place": "South",
+    "qty": 1
+   },
+   {
+    "id": "F20",
+    "worker": 7,
+    "item": "fruit bowl",
+    "place": "Dock",
+    "qty": 20
+   },
+   {
+    "id": "F21",
+    "worker": 7,
+    "item": "fruit bowl",
+    "place": "Shop",
+    "qty": 14
+   },
+   {
+    "id": "F22",
+    "worker": 8,
+    "item": "plant stand",
+    "place": "North",
+    "qty": 60
+   },
+   {
+    "id": "F23",
+    "worker": 8,
+    "item": "plant stand",
+    "place": "South",
+    "qty": 27
+   },
+   {
+    "id": "F24",
+    "worker": 8,
+    "item": "plant stand",
+    "place": "Dock",
+    "qty": 6
+   },
+   {
+    "id": "F25",
+    "worker": 8,
+    "item": "plant stand",
+    "place": "Shop",
+    "qty": 16
+   },
+   {
+    "id": "F26",
+    "worker": 9,
+    "item": "clay pot",
+    "place": "North",
+    "qty": 4,
+    "status": "firm",
+    "note": "The count of 22 in message 495 resets earlier history, then 14 are picked up and half of the remaining 8 are sent out."
+   },
+   {
+    "id": "F27",
+    "worker": 9,
+    "item": "book end",
+    "place": "North",
+    "qty": 40,
+    "status": "firm",
+    "note": "Set by the count in message 595."
+   },
+   {
+    "id": "F28",
+    "worker": 9,
+    "item": "book end",
+    "place": "South",
+    "qty": 9,
+    "status": "firm",
+    "note": "26 in, 11 out (corrected by message 473), 6 used in message 533."
+   },
+   {
+    "id": "F29",
+    "worker": 9,
+    "item": "book end",
+    "place": "Dock",
+    "qty": 11,
+    "status": "firm if the fixed-number builds in messages 502 and 508 happened as logged",
+    "depends_on": [
+     "door mat in Dock at message 502",
+     "bath mat and coat rack in Dock at message 508"
+    ],
+    "note": "The opening counts show none of these parts in Dock, so they must arrive in other messages."
+   },
+   {
+    "id": "F30",
+    "worker": 9,
+    "item": "book end",
+    "place": "Shop",
+    "qty": 16,
+    "status": "conditional: kit dependency",
+    "depends_on": [
+     "wicker basket in Shop at message 485 (at least 4 needed)"
+    ],
+    "note": "Count of 8 at message 465, all used by 4 plant stand sets, then 16 arrive (message 572 as corrected by 591). Message 137 builds wicker baskets in Shop, so at least 4 is likely."
+   },
+   {
+    "id": "F31",
+    "worker": 10,
+    "item": "steel tray",
+    "place": "North",
+    "qty": 28
+   },
+   {
+    "id": "F32",
+    "worker": 10,
+    "item": "steel tray",
+    "place": "South",
+    "qty": 19
+   },
+   {
+    "id": "F33",
+    "worker": 10,
+    "item": "steel tray",
+    "place": "Dock",
+    "qty": 4
+   },
+   {
+    "id": "F34",
+    "worker": 10,
+    "item": "steel tray",
+    "place": "Shop",
+    "qty": 1
+   },
+   {
+    "id": "F35",
+    "worker": 10,
+    "item": "tea towel",
+    "place": "North",
+    "qty": 21
+   },
+   {
+    "id": "F36",
+    "worker": 10,
+    "item": "tea towel",
+    "place": "South",
+    "qty": 4
+   },
+   {
+    "id": "F37",
+    "worker": 10,
+    "item": "tea towel",
+    "place": "Shop",
+    "qty": 3
+   },
+   {
+    "id": "F38",
+    "worker": 11,
+    "item": "oak shelf",
+    "place": "North",
+    "qty": 22
+   },
+   {
+    "id": "F39",
+    "worker": 11,
+    "item": "oak shelf",
+    "place": "South",
+    "qty": 85
+   },
+   {
+    "id": "F40",
+    "worker": 11,
+    "item": "oak shelf",
+    "place": "Dock",
+    "qty": 38
+   },
+   {
+    "id": "F41",
+    "worker": 11,
+    "item": "wine rack",
+    "place": "North",
+    "qty": 1
+   },
+   {
+    "id": "F42",
+    "worker": 11,
+    "item": "wine rack",
+    "place": "Dock",
+    "qty": 21
+   },
+   {
+    "id": "F43",
+    "worker": 11,
+    "item": "wine rack",
+    "place": "Shop",
+    "qty": 47
+   },
+   {
+    "id": "F44",
+    "worker": 12,
+    "item": "soap dish",
+    "place": "North",
+    "qty": 1
+   },
+   {
+    "id": "F45",
+    "worker": 12,
+    "item": "soap dish",
+    "place": "South",
+    "qty": 16
+   },
+   {
+    "id": "F46",
+    "worker": 12,
+    "item": "soap dish",
+    "place": "Dock",
+    "qty": 25
+   },
+   {
+    "id": "F47",
+    "worker": 12,
+    "item": "soap dish",
+    "place": "Shop",
+    "qty": 11
+   },
+   {
+    "id": "F48",
+    "worker": 12,
+    "item": "mirror",
+    "place": "North",
+    "qty": 110
+   },
+   {
+    "id": "F49",
+    "worker": 12,
+    "item": "mirror",
+    "place": "South",
+    "qty": 3
+   },
+   {
+    "id": "F50",
+    "worker": 12,
+    "item": "mirror",
+    "place": "Shop",
+    "qty": 21
+   },
+   {
+    "id": "F51",
+    "worker": 13,
+    "item": "desk lamp",
+    "place": "North",
+    "qty": 13
+   },
+   {
+    "id": "F52",
+    "worker": 13,
+    "item": "desk lamp",
+    "place": "South",
+    "qty": 16
+   },
+   {
+    "id": "F53",
+    "worker": 13,
+    "item": "desk lamp",
+    "place": "Dock",
+    "qty": 5
+   },
+   {
+    "id": "F54",
+    "worker": 13,
+    "item": "desk lamp",
+    "place": "Shop",
+    "qty": 27
+   },
+   {
+    "id": "F55",
+    "worker": 13,
+    "item": "key box",
+    "place": "South",
+    "qty": 8
+   },
+   {
+    "id": "F56",
+    "worker": 13,
+    "item": "key box",
+    "place": "Dock",
+    "qty": 73
+   },
+   {
+    "id": "F57",
+    "worker": 13,
+    "item": "key box",
+    "place": "Shop",
+    "qty": 54
+   },
+   {
+    "id": "F58",
+    "worker": 14,
+    "item": "table runner",
+    "place": "North",
+    "qty": 34
+   },
+   {
+    "id": "F59",
+    "worker": 14,
+    "item": "table runner",
+    "place": "South",
+    "qty": 51
+   },
+   {
+    "id": "F60",
+    "worker": 14,
+    "item": "table runner",
+    "place": "Shop",
+    "qty": 2
+   },
+   {
+    "id": "F61",
+    "worker": 14,
+    "item": "cork board",
+    "place": "North",
+    "qty": 30
+   },
+   {
+    "id": "F62",
+    "worker": 14,
+    "item": "cork board",
+    "place": "Shop",
+    "qty": 1
+   },
+   {
+    "id": "F63",
+    "worker": 15,
+    "item": "candle",
+    "place": "North",
+    "qty": 13
+   },
+   {
+    "id": "F64",
+    "worker": 15,
+    "item": "candle",
+    "place": "South",
+    "qty": 37
+   },
+   {
+    "id": "F65",
+    "worker": 15,
+    "item": "candle",
+    "place": "Dock",
+    "qty": 3
+   },
+   {
+    "id": "F66",
+    "worker": 15,
+    "item": "candle",
+    "place": "Shop",
+    "qty": 3
+   },
+   {
+    "id": "F67",
+    "worker": 15,
+    "item": "wicker basket",
+    "place": "North",
+    "qty": 4
+   },
+   {
+    "id": "F68",
+    "worker": 15,
+    "item": "wicker basket",
+    "place": "South",
+    "qty": 44
+   },
+   {
+    "id": "F69",
+    "worker": 15,
+    "item": "wicker basket",
+    "place": "Dock",
+    "qty": 1
+   },
+   {
+    "id": "F70",
+    "worker": 15,
+    "item": "wicker basket",
+    "place": "Shop",
+    "qty": 4
+   },
+   {
+    "id": "F71",
+    "worker": 16,
+    "item": "bath mat",
+    "place": "North",
+    "qty": 63,
+    "note": "provisional, see flags for messages 212 and 501"
+   },
+   {
+    "id": "F72",
+    "worker": 16,
+    "item": "bath mat",
+    "place": "South",
+    "qty": 2,
+    "note": "provisional"
+   },
+   {
+    "id": "F73",
+    "worker": 16,
+    "item": "bath mat",
+    "place": "Dock",
+    "qty": 18,
+    "note": "provisional, see flag for message 504"
+   },
+   {
+    "id": "F74",
+    "worker": 16,
+    "item": "bath mat",
+    "place": "Shop",
+    "qty": 1,
+    "note": "provisional, see flags for messages 52 and 302"
+   },
+   {
+    "id": "F75",
+    "worker": 16,
+    "item": "picture frame",
+    "place": "North",
+    "qty": 2
+   },
+   {
+    "id": "F76",
+    "worker": 16,
+    "item": "picture frame",
+    "place": "Shop",
+    "qty": 22,
+    "note": "provisional, assumes message 354 had at least 10 door mat in Shop"
+   }
+  ],
+  "silent": [],
+  "rejected": [
+   {
+    "id": "F3",
+    "reason": "North door mat is 22: 16 after message 480, plus 6 sets built in message 596."
+   },
+   {
+    "id": "F8",
+    "reason": "South glass jar is 11: 4 after message 460, plus 7 moved in by message 571."
+   },
+   {
+    "id": "F10",
+    "reason": "Shop glass jar is 20: 23 after message 454, plus 6 in message 562, minus 9 in message 588."
+   },
+   {
+    "id": "F11",
+    "reason": "South bar stool is 64: 52 after message 546, plus 12 in message 586."
+   },
+   {
+    "id": "F13",
+    "reason": "Shop bar stool is 4: 16 after message 526, minus 12 in message 586."
+   },
+   {
+    "id": "F17",
+    "reason": "Dock bread bin is 0: message 542 builds 16 tea towel sets and uses all 16."
+   },
+   {
+    "id": "F20",
+    "reason": "Dock fruit bowl is 1: 32 after message 392, minus 20 (421) and 11 (451)."
+   },
+   {
+    "id": "F21",
+    "reason": "Shop fruit bowl is 0: message 517 builds 7 sets and uses all 14."
+   },
+   {
+    "id": "F22",
+    "reason": "North plant stand is 36: 18 after message 505, plus 18 in message 581."
+   },
+   {
+    "id": "F25",
+    "reason": "Shop plant stand is 18: 36 after message 523, half moved out in message 581."
+   },
+   {
+    "id": "F31",
+    "reason": "North steel tray is 33: 23 after message 553, plus 10 from South in message 558."
+   },
+   {
+    "id": "F34",
+    "reason": "Shop steel tray is 0: message 431 builds 13 sets and uses all 26."
+   },
+   {
+    "id": "F39",
+    "reason": "South oak shelf is 87: 30 after message 367, plus 57 from Shop in message 440."
+   },
+   {
+    "id": "F40",
+    "reason": "Dock oak shelf is 0: message 573 builds 19 picture frame sets and uses all 38 counted in message 551."
+   },
+   {
+    "id": "F41",
+    "reason": "North wine rack is 0: message 596 builds 6 door mat sets and uses all 12."
+   },
+   {
+    "id": "F42",
+    "reason": "Dock wine rack is 12: 24 after message 552, half moved out in message 556."
+   },
+   {
+    "id": "F43",
+    "reason": "Shop wine rack is 42: 22 after message 401, plus 20 in message 445."
+   },
+   {
+    "id": "F45",
+    "reason": "South soap dish is 10: 36 after message 409, minus 24 (547) and 6 (594), plus 4 (599)."
+   },
+   {
+    "id": "F46",
+    "reason": "Dock soap dish is 17: 19 after message 542, minus 2 in message 589."
+   },
+   {
+    "id": "F47",
+    "reason": "Shop soap dish is 5: 3 after message 435, plus 6 (594), minus 4 (599)."
+   },
+   {
+    "id": "F48",
+    "reason": "North mirror is 120: 126 after message 566, minus 6 in message 596."
+   },
+   {
+    "id": "F50",
+    "reason": "Shop mirror is 3: message 150 leaves 0, and message 588 adds 3."
+   },
+   {
+    "id": "F51",
+    "reason": "North desk lamp is 12: message 324 leaves 0, and message 482 adds 12."
+   },
+   {
+    "id": "F52",
+    "reason": "South desk lamp is 8: 15 after message 482, half (7) sent out in message 539."
+   },
+   {
+    "id": "F54",
+    "reason": "Shop desk lamp is 29: 5 after message 227, plus 24 in message 498."
+   },
+   {
+    "id": "F55",
+    "reason": "South key box is 2: 23 after message 221, and message 225 uses 21."
+   },
+   {
+    "id": "F56",
+    "reason": "Dock key box is 43: 49 after message 521, minus 30 (530), plus 24 (536)."
+   },
+   {
+    "id": "F58",
+    "reason": "North table runner is 21: message 436 leaves 0, and message 567 moves in 21."
+   },
+   {
+    "id": "F60",
+    "reason": "Shop table runner is 3: 1 after message 353, plus 2 sets in message 386."
+   },
+   {
+    "id": "F61",
+    "reason": "North cork board is 32: 2 after message 461, plus 30 in message 580."
+   },
+   {
+    "id": "F68",
+    "reason": "South wicker basket is 59: 45 after message 419, plus 18 (491), minus 4 (514)."
+   },
+   {
+    "id": "F70",
+    "reason": "Shop wicker basket is 5: 10 after message 545, half sent out in message 575."
+   },
+   {
+    "id": "F71",
+    "reason": "North bath mat is 7: message 501 leaves 0, and message 587 moves in 7."
+   },
+   {
+    "id": "F73",
+    "reason": "Dock bath mat is 7: 15 after message 552, minus 7 moved (587) and 1 used (589)."
+   },
+   {
+    "id": "F74",
+    "reason": "Shop bath mat is 0: message 302 builds 30 sets and uses all 60."
+   }
+  ],
+  "added": [
+   {
+    "item": "door mat",
+    "place": "North",
+    "qty": 22
+   },
+   {
+    "item": "glass jar",
+    "place": "South",
+    "qty": 11
+   },
+   {
+    "item": "glass jar",
+    "place": "Shop",
+    "qty": 20
+   },
+   {
+    "item": "bar stool",
+    "place": "North",
+    "qty": 1
+   },
+   {
+    "item": "bar stool",
+    "place": "South",
+    "qty": 64
+   },
+   {
+    "item": "bar stool",
+    "place": "Shop",
+    "qty": 4
+   },
+   {
+    "item": "coat rack",
+    "place": "Dock",
+    "qty": 2
+   },
+   {
+    "item": "bread bin",
+    "place": "Shop",
+    "qty": 2
+   },
+   {
+    "item": "fruit bowl",
+    "place": "Dock",
+    "qty": 1
+   },
+   {
+    "item": "plant stand",
+    "place": "North",
+    "qty": 36
+   },
+   {
+    "item": "plant stand",
+    "place": "Shop",
+    "qty": 18
+   },
+   {
+    "item": "steel tray",
+    "place": "North",
+    "qty": 33
+   },
+   {
+    "item": "tea towel",
+    "place": "Dock",
+    "qty": 5
+   },
+   {
+    "item": "oak shelf",
+    "place": "South",
+    "qty": 87
+   },
+   {
+    "item": "wine rack",
+    "place": "Dock",
+    "qty": 12
+   },
+   {
+    "item": "wine rack",
+    "place": "Shop",
+    "qty": 42
+   },
+   {
+    "item": "soap dish",
+    "place": "South",
+    "qty": 10
+   },
+   {
+    "item": "soap dish",
+    "place": "Dock",
+    "qty": 17
+   },
+   {
+    "item": "soap dish",
+    "place": "Shop",
+    "qty": 5
+   },
+   {
+    "item": "mirror",
+    "place": "North",
+    "qty": 120
+   },
+   {
+    "item": "mirror",
+    "place": "Dock",
+    "qty": 6
+   },
+   {
+    "item": "mirror",
+    "place": "Shop",
+    "qty": 3
+   },
+   {
+    "item": "desk lamp",
+    "place": "North",
+    "qty": 12
+   },
+   {
+    "item": "desk lamp",
+    "place": "South",
+    "qty": 8
+   },
+   {
+    "item": "desk lamp",
+    "place": "Shop",
+    "qty": 29
+   },
+   {
+    "item": "key box",
+    "place": "South",
+    "qty": 2
+   },
+   {
+    "item": "key box",
+    "place": "Dock",
+    "qty": 43
+   },
+   {
+    "item": "table runner",
+    "place": "North",
+    "qty": 21
+   },
+   {
+    "item": "table runner",
+    "place": "Shop",
+    "qty": 3
+   },
+   {
+    "item": "cork board",
+    "place": "North",
+    "qty": 32
+   },
+   {
+    "item": "wicker basket",
+    "place": "South",
+    "qty": 59
+   },
+   {
+    "item": "wicker basket",
+    "place": "Shop",
+    "qty": 5
+   },
+   {
+    "item": "bath mat",
+    "place": "North",
+    "qty": 7
+   },
+   {
+    "item": "bath mat",
+    "place": "Dock",
+    "qty": 7
+   },
+   {
+    "item": "wall hook",
+    "place": "North",
+    "qty": 16
+   },
+   {
+    "item": "wall hook",
+    "place": "Shop",
+    "qty": 26
+   },
+   {
+    "item": "clay pot",
+    "place": "South",
+    "qty": 16
+   },
+   {
+    "item": "clay pot",
+    "place": "Dock",
+    "qty": 4
+   },
+   {
+    "item": "clay pot",
+    "place": "Shop",
+    "qty": 7
+   },
+   {
+    "item": "picture frame",
+    "place": "South",
+    "qty": 31
+   },
+   {
+    "item": "picture frame",
+    "place": "Dock",
+    "qty": 22
+   }
+  ]
+ },
+ "unassigned": [],
+ "lost_between_agents": [],
+ "stopped": false,
+ "hand": {
+  "workers_right": 41,
+  "workers_wrong": 35,
+  "checker_right": 81
+ }
+}

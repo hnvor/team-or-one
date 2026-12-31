@@ -1,0 +1,176 @@
+{
+ "run": "e8f86a2c",
+ "batch": "M9A",
+ "size": 9,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 8,
+ "started": "2026-12-25T10:55:01+00:00",
+ "seconds": 28.73,
+ "cost": 1.827031,
+ "failed": false,
+ "score": {
+  "planted": 36,
+  "found": 36,
+  "false_alarms": 0,
+  "wrong": []
+ },
+ "findings": [
+  {
+   "project": "Lantern Hotel",
+   "owner": "Yusuf",
+   "due": "2027-07-16",
+   "budget": 79000,
+   "moves": 4
+  },
+  {
+   "project": "Harbour Library",
+   "owner": "Leila",
+   "due": "2027-05-23",
+   "budget": 160000,
+   "moves": 4
+  },
+  {
+   "project": "Tannery Lofts",
+   "owner": "Nils",
+   "due": "2027-06-10",
+   "budget": 203000,
+   "moves": 3
+  },
+  {
+   "project": "Granary Market",
+   "owner": "Henrik",
+   "due": "2027-03-08",
+   "budget": 239000,
+   "moves": 5
+  },
+  {
+   "project": "Riverside Studios",
+   "owner": "Marek",
+   "due": "2027-11-18",
+   "budget": 204000,
+   "moves": 4
+  },
+  {
+   "project": "Hilltop Museum",
+   "owner": "Marek",
+   "due": "2027-03-05",
+   "budget": 326000,
+   "moves": 5
+  },
+  {
+   "project": "Pinewood Lodge",
+   "owner": "Oskar",
+   "due": "2027-08-29",
+   "budget": 133000,
+   "moves": 4
+  },
+  {
+   "project": "Quarry Theatre",
+   "owner": "Freya",
+   "due": "2027-04-18",
+   "budget": 175000,
+   "moves": 4
+  },
+  {
+   "project": "Maple Nursery",
+   "owner": "Henrik",
+   "due": "2027-03-11",
+   "budget": 183000,
+   "moves": 4
+  }
+ ],
+ "calls": [
+  {
+   "step": "all projects",
+   "start": 0.0,
+   "end": 28.73,
+   "cost": 1.8270313,
+   "turns": 12,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 1889,
+     "outputTokens": 4685,
+     "cacheReadInputTokens": 13273,
+     "cacheCreationInputTokens": 443769,
+     "webSearchRequests": 0,
+     "costUSD": 1.8270313,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1991,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 443769,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 27624,
+   "tools": [
+    {
+     "at": 1.2,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.3,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/lantern-hotel.txt\"}"
+    },
+    {
+     "at": 2.7,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/granary-market.txt\"}"
+    },
+    {
+     "at": 3.0,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/harbour-library.txt\"}"
+    },
+    {
+     "at": 3.4,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/hilltop-museum.txt\"}"
+    },
+    {
+     "at": 3.8,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/maple-nursery.txt\"}"
+    },
+    {
+     "at": 4.2,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/pinewood-lodge.txt\"}"
+    },
+    {
+     "at": 4.6,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/quarry-theatre.txt\"}"
+    },
+    {
+     "at": 5.0,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/riverside-studios.txt\"}"
+    },
+    {
+     "at": 5.4,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/tannery-lofts.txt\"}"
+    },
+    {
+     "at": 13.7,
+     "tool": "memory compacted",
+     "input": ""
+    }
+   ],
+   "denied": 0,
+   "system": "Run e8f86a2c.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of every project in projects/, 9 in all: Lantern Hotel, Harbour Library, Tannery Lofts, Granary Market, Riverside Studios, Hilltop Museum, Pinewood Lodge, Quarry Theatre, Maple Nursery.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Lantern Hotel\", \"owner\": \"Yusuf\", \"due\": \"2027-07-16\", \"budget\": 79000, \"moves\": 4}, {\"project\": \"Harbour Library\", \"owner\": \"Leila\", \"due\": \"2027-05-23\", \"budget\": 160000, \"moves\": 4}, {\"project\": \"Tannery Lofts\", \"owner\": \"Nils\", \"due\": \"2027-06-10\", \"budget\": 203000, \"moves\": 3}, {\"project\": \"Granary Market\", \"owner\": \"Henrik\", \"due\": \"2027-03-08\", \"budget\": 239000, \"moves\": 5}, {\"project\": \"Riverside Studios\", \"owner\": \"Marek\", \"due\": \"2027-11-18\", \"budget\": 204000, \"moves\": 4}, {\"project\": \"Hilltop Museum\", \"owner\": \"Marek\", \"due\": \"2027-03-05\", \"budget\": 326000, \"moves\": 5}, {\"project\": \"Pinewood Lodge\", \"owner\": \"Oskar\", \"due\": \"2027-08-29\", \"budget\": 133000, \"moves\": 4}, {\"project\": \"Quarry Theatre\", \"owner\": \"Freya\", \"due\": \"2027-04-18\", \"budget\": 175000, \"moves\": 4}, {\"project\": \"Maple Nursery\", \"owner\": \"Henrik\", \"due\": \"2027-03-11\", \"budget\": 183000, \"moves\": 4}]}"
+  }
+ ],
+ "stopped": false
+}

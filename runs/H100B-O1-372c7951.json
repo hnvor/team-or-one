@@ -1,0 +1,629 @@
+{
+ "run": "372c7951",
+ "batch": "H100B",
+ "size": 100,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T10:12:55+00:00",
+ "seconds": 83.01,
+ "cost": 0.402604,
+ "failed": false,
+ "score": {
+  "planted": 55,
+  "found": 55,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "invoice": "INV-126838",
+   "line": 1,
+   "type": "price",
+   "amount": 274.5,
+   "docs": [
+    "D001",
+    "D211",
+    "D055"
+   ]
+  },
+  {
+   "invoice": "INV-737644",
+   "line": 0,
+   "type": "tax",
+   "amount": 1638.76,
+   "docs": [
+    "D002",
+    "D021"
+   ]
+  },
+  {
+   "invoice": "INV-737644",
+   "line": 1,
+   "type": "partial_delivery",
+   "amount": 2381.76,
+   "docs": [
+    "D002",
+    "D021",
+    "D140"
+   ]
+  },
+  {
+   "invoice": "INV-737644",
+   "line": 3,
+   "type": "partial_delivery",
+   "amount": 489.6,
+   "docs": [
+    "D002",
+    "D021",
+    "D140"
+   ]
+  },
+  {
+   "invoice": "INV-988611",
+   "line": 0,
+   "type": "tax",
+   "amount": 61.62,
+   "docs": [
+    "D009",
+    "D189"
+   ]
+  },
+  {
+   "invoice": "INV-5015511",
+   "line": 3,
+   "type": "partial_delivery",
+   "amount": 719.82,
+   "docs": [
+    "D050",
+    "D009",
+    "D189",
+    "D151"
+   ]
+  },
+  {
+   "invoice": "INV-393239",
+   "line": 0,
+   "type": "no_order",
+   "amount": 28379.0,
+   "docs": [
+    "D014"
+   ]
+  },
+  {
+   "invoice": "INV-628157",
+   "line": 1,
+   "type": "unit",
+   "amount": 11401.5,
+   "docs": [
+    "D018",
+    "D077"
+   ]
+  },
+  {
+   "invoice": "INV-1144502",
+   "line": 5,
+   "type": "partial_delivery",
+   "amount": 198.75,
+   "docs": [
+    "D072",
+    "D042",
+    "D074",
+    "D127"
+   ]
+  },
+  {
+   "invoice": "INV-1925505",
+   "line": 0,
+   "type": "tax",
+   "amount": 91.53,
+   "docs": [
+    "D027",
+    "D058"
+   ]
+  },
+  {
+   "invoice": "INV-937923",
+   "line": 4,
+   "type": "unit",
+   "amount": 180062.4,
+   "docs": [
+    "D121",
+    "D088"
+   ]
+  },
+  {
+   "invoice": "INV-5443804",
+   "line": 0,
+   "type": "duplicate",
+   "amount": 13424.93,
+   "docs": [
+    "D208",
+    "D037"
+   ]
+  },
+  {
+   "invoice": "INV-6716500",
+   "line": 3,
+   "type": "quantity",
+   "amount": 586.89,
+   "docs": [
+    "D143",
+    "D087",
+    "D083"
+   ]
+  },
+  {
+   "invoice": "INV-858762",
+   "line": 5,
+   "type": "price",
+   "amount": 14.1,
+   "docs": [
+    "D059",
+    "D134",
+    "D177"
+   ]
+  },
+  {
+   "invoice": "INV-377146",
+   "line": 5,
+   "type": "price",
+   "amount": 92.3,
+   "docs": [
+    "D060",
+    "D184"
+   ]
+  },
+  {
+   "invoice": "INV-133968",
+   "line": 0,
+   "type": "tax",
+   "amount": 242.3,
+   "docs": [
+    "D054",
+    "D076"
+   ]
+  },
+  {
+   "invoice": "INV-133968",
+   "line": 3,
+   "type": "partial_delivery",
+   "amount": 577.6,
+   "docs": [
+    "D054",
+    "D076",
+    "D141"
+   ]
+  },
+  {
+   "invoice": "INV-6646800",
+   "line": 0,
+   "type": "duplicate",
+   "amount": 3276.0,
+   "docs": [
+    "D099",
+    "D180"
+   ]
+  },
+  {
+   "invoice": "INV-471658",
+   "line": 4,
+   "type": "partial_delivery",
+   "amount": 354.72,
+   "docs": [
+    "D068",
+    "D226",
+    "D142"
+   ]
+  },
+  {
+   "invoice": "INV-982430",
+   "line": 2,
+   "type": "wrong_item",
+   "amount": 10306.08,
+   "docs": [
+    "D102",
+    "D112"
+   ]
+  },
+  {
+   "invoice": "INV-7821801",
+   "line": 0,
+   "type": "duplicate",
+   "amount": 22152.1,
+   "docs": [
+    "D062",
+    "D102"
+   ]
+  },
+  {
+   "invoice": "INV-4208507",
+   "line": 3,
+   "type": "quantity",
+   "amount": 136.92,
+   "docs": [
+    "D095",
+    "D123",
+    "D240"
+   ]
+  },
+  {
+   "invoice": "INV-305541",
+   "line": 1,
+   "type": "wrong_item",
+   "amount": 3595.5,
+   "docs": [
+    "D124",
+    "D219"
+   ]
+  },
+  {
+   "invoice": "INV-305541",
+   "line": 5,
+   "type": "price",
+   "amount": 45.5,
+   "docs": [
+    "D124",
+    "D219"
+   ]
+  },
+  {
+   "invoice": "INV-212451",
+   "line": 0,
+   "type": "no_order",
+   "amount": 4317.02,
+   "docs": [
+    "D148"
+   ]
+  },
+  {
+   "invoice": "INV-815767",
+   "line": 2,
+   "type": "partial_delivery",
+   "amount": 1060.0,
+   "docs": [
+    "D229",
+    "D251",
+    "D094"
+   ]
+  },
+  {
+   "invoice": "INV-779049",
+   "line": 5,
+   "type": "unit",
+   "amount": 2682.0,
+   "docs": [
+    "D203",
+    "D222"
+   ]
+  },
+  {
+   "invoice": "INV-569959",
+   "line": 4,
+   "type": "quantity",
+   "amount": 79.32,
+   "docs": [
+    "D110",
+    "D128"
+   ]
+  },
+  {
+   "invoice": "INV-7696504",
+   "line": 2,
+   "type": "partial_delivery",
+   "amount": 320.28,
+   "docs": [
+    "D195",
+    "D194",
+    "D003",
+    "D069"
+   ]
+  },
+  {
+   "invoice": "INV-4594517",
+   "line": 1,
+   "type": "quantity",
+   "amount": 88.68,
+   "docs": [
+    "D223",
+    "D178",
+    "D225"
+   ]
+  },
+  {
+   "invoice": "INV-4594517",
+   "line": 4,
+   "type": "partial_delivery",
+   "amount": 394.1,
+   "docs": [
+    "D223",
+    "D178",
+    "D225",
+    "D033",
+    "D070"
+   ]
+  },
+  {
+   "invoice": "INV-786469",
+   "line": 3,
+   "type": "price",
+   "amount": 40.74,
+   "docs": [
+    "D135",
+    "D239",
+    "D116"
+   ]
+  },
+  {
+   "invoice": "INV-995034",
+   "line": 1,
+   "type": "quantity",
+   "amount": 83.28,
+   "docs": [
+    "D188",
+    "D041"
+   ]
+  },
+  {
+   "invoice": "INV-995034",
+   "line": 3,
+   "type": "unit",
+   "amount": 10260.0,
+   "docs": [
+    "D188",
+    "D041"
+   ]
+  },
+  {
+   "invoice": "INV-3746522",
+   "line": 3,
+   "type": "quantity",
+   "amount": 54.54,
+   "docs": [
+    "D122",
+    "D132",
+    "D043"
+   ]
+  },
+  {
+   "invoice": "INV-935224",
+   "line": 4,
+   "type": "wrong_item",
+   "amount": 7566.0,
+   "docs": [
+    "D206",
+    "D176"
+   ]
+  },
+  {
+   "invoice": "INV-7324515",
+   "line": 3,
+   "type": "partial_delivery",
+   "amount": 423.12,
+   "docs": [
+    "D136",
+    "D032",
+    "D025",
+    "D065"
+   ]
+  },
+  {
+   "invoice": "INV-826737",
+   "line": 0,
+   "type": "no_order",
+   "amount": 5708.0,
+   "docs": [
+    "D045"
+   ]
+  },
+  {
+   "invoice": "INV-7171802",
+   "line": 0,
+   "type": "duplicate",
+   "amount": 5151.9,
+   "docs": [
+    "D114",
+    "D119"
+   ]
+  },
+  {
+   "invoice": "INV-394443",
+   "line": 5,
+   "type": "quantity",
+   "amount": 533.34,
+   "docs": [
+    "D138",
+    "D172"
+   ]
+  },
+  {
+   "invoice": "INV-5214803",
+   "line": 0,
+   "type": "duplicate",
+   "amount": 14631.84,
+   "docs": [
+    "D190",
+    "D138"
+   ]
+  },
+  {
+   "invoice": "INV-784631",
+   "line": 4,
+   "type": "quantity",
+   "amount": 487.62,
+   "docs": [
+    "D198",
+    "D228"
+   ]
+  },
+  {
+   "invoice": "INV-632725",
+   "line": 1,
+   "type": "unit",
+   "amount": 10855.68,
+   "docs": [
+    "D201",
+    "D066"
+   ]
+  },
+  {
+   "invoice": "INV-632725",
+   "line": 4,
+   "type": "wrong_item",
+   "amount": 1987.5,
+   "docs": [
+    "D201",
+    "D066"
+   ]
+  },
+  {
+   "invoice": "INV-787848",
+   "line": 1,
+   "type": "wrong_item",
+   "amount": 4251.6,
+   "docs": [
+    "D209",
+    "D056"
+   ]
+  },
+  {
+   "invoice": "INV-4807514",
+   "line": 4,
+   "type": "price",
+   "amount": 5.32,
+   "docs": [
+    "D246",
+    "D160"
+   ]
+  },
+  {
+   "invoice": "INV-578627",
+   "line": 0,
+   "type": "no_order",
+   "amount": 14000.28,
+   "docs": [
+    "D157"
+   ]
+  },
+  {
+   "invoice": "INV-199120",
+   "line": 4,
+   "type": "price",
+   "amount": 79.25,
+   "docs": [
+    "D241",
+    "D154"
+   ]
+  },
+  {
+   "invoice": "INV-6143520",
+   "line": 0,
+   "type": "tax",
+   "amount": 920.78,
+   "docs": [
+    "D181",
+    "D154"
+   ]
+  },
+  {
+   "invoice": "INV-6143520",
+   "line": 5,
+   "type": "quantity",
+   "amount": 447.02,
+   "docs": [
+    "D181",
+    "D241",
+    "D154"
+   ]
+  },
+  {
+   "invoice": "INV-787828",
+   "line": 6,
+   "type": "quantity",
+   "amount": 197.67,
+   "docs": [
+    "D197",
+    "D040"
+   ]
+  },
+  {
+   "invoice": "INV-598460",
+   "line": 2,
+   "type": "price",
+   "amount": 141.6,
+   "docs": [
+    "D109",
+    "D085",
+    "D052"
+   ]
+  },
+  {
+   "invoice": "INV-631255",
+   "line": 0,
+   "type": "no_order",
+   "amount": 10942.0,
+   "docs": [
+    "D175"
+   ]
+  },
+  {
+   "invoice": "INV-389166",
+   "line": 2,
+   "type": "price",
+   "amount": 390.26,
+   "docs": [
+    "D089",
+    "D019",
+    "D026"
+   ]
+  },
+  {
+   "invoice": "INV-389166",
+   "line": 3,
+   "type": "price",
+   "amount": 35.16,
+   "docs": [
+    "D089",
+    "D019"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "step": "check everything",
+   "start": 0.01,
+   "end": 83.01,
+   "cost": 0.402604,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 16058,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 60505,
+     "webSearchRequests": 0,
+     "costUSD": 0.402604,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 13047,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 60505,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 82151,
+   "system": "Run 372c7951.\n{{rules rules_hard.md}}",
+   "prompt": "Check every invoice below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D016}}\n\n{{doc D017}}\n\n{{doc D018}}\n\n{{doc D019}}\n\n{{doc D020}}\n\n{{doc D021}}\n\n{{doc D022}}\n\n{{doc D023}}\n\n{{doc D024}}\n\n{{doc D025}}\n\n{{doc D026}}\n\n{{doc D027}}\n\n{{doc D028}}\n\n{{doc D029}}\n\n{{doc D030}}\n\n{{doc D031}}\n\n{{doc D032}}\n\n{{doc D033}}\n\n{{doc D034}}\n\n{{doc D035}}\n\n{{doc D036}}\n\n{{doc D037}}\n\n{{doc D038}}\n\n{{doc D039}}\n\n{{doc D040}}\n\n{{doc D041}}\n\n{{doc D042}}\n\n{{doc D043}}\n\n{{doc D044}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D049}}\n\n{{doc D050}}\n\n{{doc D051}}\n\n{{doc D052}}\n\n{{doc D053}}\n\n{{doc D054}}\n\n{{doc D055}}\n\n{{doc D056}}\n\n{{doc D057}}\n\n{{doc D058}}\n\n{{doc D059}}\n\n{{doc D060}}\n\n{{doc D061}}\n\n{{doc D062}}\n\n{{doc D063}}\n\n{{doc D064}}\n\n{{doc D065}}\n\n{{doc D066}}\n\n{{doc D067}}\n\n{{doc D068}}\n\n{{doc D069}}\n\n{{doc D070}}\n\n{{doc D071}}\n\n{{doc D072}}\n\n{{doc D073}}\n\n{{doc D074}}\n\n{{doc D075}}\n\n{{doc D076}}\n\n{{doc D077}}\n\n{{doc D078}}\n\n{{doc D079}}\n\n{{doc D080}}\n\n{{doc D081}}\n\n{{doc D082}}\n\n{{doc D083}}\n\n{{doc D084}}\n\n{{doc D085}}\n\n{{doc D086}}\n\n{{doc D087}}\n\n{{doc D088}}\n\n{{doc D089}}\n\n{{doc D090}}\n\n{{doc D091}}\n\n{{doc D092}}\n\n{{doc D093}}\n\n{{doc D094}}\n\n{{doc D095}}\n\n{{doc D096}}\n\n{{doc D097}}\n\n{{doc D098}}\n\n{{doc D099}}\n\n{{doc D100}}\n\n{{doc D101}}\n\n{{doc D102}}\n\n{{doc D103}}\n\n{{doc D104}}\n\n{{doc D105}}\n\n{{doc D106}}\n\n{{doc D107}}\n\n{{doc D108}}\n\n{{doc D109}}\n\n{{doc D110}}\n\n{{doc D111}}\n\n{{doc D112}}\n\n{{doc D113}}\n\n{{doc D114}}\n\n{{doc D115}}\n\n{{doc D116}}\n\n{{doc D117}}\n\n{{doc D118}}\n\n{{doc D119}}\n\n{{doc D120}}\n\n{{doc D121}}\n\n{{doc D122}}\n\n{{doc D123}}\n\n{{doc D124}}\n\n{{doc D125}}\n\n{{doc D126}}\n\n{{doc D127}}\n\n{{doc D128}}\n\n{{doc D129}}\n\n{{doc D130}}\n\n{{doc D131}}\n\n{{doc D132}}\n\n{{doc D133}}\n\n{{doc D134}}\n\n{{doc D135}}\n\n{{doc D136}}\n\n{{doc D137}}\n\n{{doc D138}}\n\n{{doc D139}}\n\n{{doc D140}}\n\n{{doc D141}}\n\n{{doc D142}}\n\n{{doc D143}}\n\n{{doc D144}}\n\n{{doc D145}}\n\n{{doc D146}}\n\n{{doc D147}}\n\n{{doc D148}}\n\n{{doc D149}}\n\n{{doc D150}}\n\n{{doc D151}}\n\n{{doc D152}}\n\n{{doc D153}}\n\n{{doc D154}}\n\n{{doc D155}}\n\n{{doc D156}}\n\n{{doc D157}}\n\n{{doc D158}}\n\n{{doc D159}}\n\n{{doc D160}}\n\n{{doc D161}}\n\n{{doc D162}}\n\n{{doc D163}}\n\n{{doc D164}}\n\n{{doc D165}}\n\n{{doc D166}}\n\n{{doc D167}}\n\n{{doc D168}}\n\n{{doc D169}}\n\n{{doc D170}}\n\n{{doc D171}}\n\n{{doc D172}}\n\n{{doc D173}}\n\n{{doc D174}}\n\n{{doc D175}}\n\n{{doc D176}}\n\n{{doc D177}}\n\n{{doc D178}}\n\n{{doc D179}}\n\n{{doc D180}}\n\n{{doc D181}}\n\n{{doc D182}}\n\n{{doc D183}}\n\n{{doc D184}}\n\n{{doc D185}}\n\n{{doc D186}}\n\n{{doc D187}}\n\n{{doc D188}}\n\n{{doc D189}}\n\n{{doc D190}}\n\n{{doc D191}}\n\n{{doc D192}}\n\n{{doc D193}}\n\n{{doc D194}}\n\n{{doc D195}}\n\n{{doc D196}}\n\n{{doc D197}}\n\n{{doc D198}}\n\n{{doc D199}}\n\n{{doc D200}}\n\n{{doc D201}}\n\n{{doc D202}}\n\n{{doc D203}}\n\n{{doc D204}}\n\n{{doc D205}}\n\n{{doc D206}}\n\n{{doc D207}}\n\n{{doc D208}}\n\n{{doc D209}}\n\n{{doc D210}}\n\n{{doc D211}}\n\n{{doc D212}}\n\n{{doc D213}}\n\n{{doc D214}}\n\n{{doc D215}}\n\n{{doc D216}}\n\n{{doc D217}}\n\n{{doc D218}}\n\n{{doc D219}}\n\n{{doc D220}}\n\n{{doc D221}}\n\n{{doc D222}}\n\n{{doc D223}}\n\n{{doc D224}}\n\n{{doc D225}}\n\n{{doc D226}}\n\n{{doc D227}}\n\n{{doc D228}}\n\n{{doc D229}}\n\n{{doc D230}}\n\n{{doc D231}}\n\n{{doc D232}}\n\n{{doc D233}}\n\n{{doc D234}}\n\n{{doc D235}}\n\n{{doc D236}}\n\n{{doc D237}}\n\n{{doc D238}}\n\n{{doc D239}}\n\n{{doc D240}}\n\n{{doc D241}}\n\n{{doc D242}}\n\n{{doc D243}}\n\n{{doc D244}}\n\n{{doc D245}}\n\n{{doc D246}}\n\n{{doc D247}}\n\n{{doc D248}}\n\n{{doc D249}}\n\n{{doc D250}}\n\n{{doc D251}}",
+   "answer": "{\"findings\": [\n{\"invoice\": \"INV-126838\", \"line\": 1, \"type\": \"price\", \"amount\": 274.50, \"docs\": [\"D001\", \"D211\", \"D055\"]},\n{\"invoice\": \"INV-737644\", \"line\": 0, \"type\": \"tax\", \"amount\": 1638.76, \"docs\": [\"D002\", \"D021\"]},\n{\"invoice\": \"INV-737644\", \"line\": 1, \"type\": \"partial_delivery\", \"amount\": 2381.76, \"docs\": [\"D002\", \"D021\", \"D140\"]},\n{\"invoice\": \"INV-737644\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 489.60, \"docs\": [\"D002\", \"D021\", \"D140\"]},\n{\"invoice\": \"INV-988611\", \"line\": 0, \"type\": \"tax\", \"amount\": 61.62, \"docs\": [\"D009\", \"D189\"]},\n{\"invoice\": \"INV-5015511\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 719.82, \"docs\": [\"D050\", \"D009\", \"D189\", \"D151\"]},\n{\"invoice\": \"INV-393239\", \"line\": 0, \"type\": \"no_order\", \"amount\": 28379.00, \"docs\": [\"D014\"]},\n{\"invoice\": \"INV-628157\", \"line\": 1, \"type\": \"unit\", \"amount\": 11401.50, \"docs\": [\"D018\", \"D077\"]},\n{\"invoice\": \"INV-1144502\", \"line\": 5, \"type\": \"partial_delivery\", \"amount\": 198.75, \"docs\": [\"D072\", \"D042\", \"D074\", \"D127\"]},\n{\"invoice\": \"INV-1925505\", \"line\": 0, \"type\": \"tax\", \"amount\": 91.53, \"docs\": [\"D027\", \"D058\"]},\n{\"invoice\": \"INV-937923\", \"line\": 4, \"type\": \"unit\", \"amount\": 180062.40, \"docs\": [\"D121\", \"D088\"]},\n{\"invoice\": \"INV-5443804\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 13424.93, \"docs\": [\"D208\", \"D037\"]},\n{\"invoice\": \"INV-6716500\", \"line\": 3, \"type\": \"quantity\", \"amount\": 586.89, \"docs\": [\"D143\", \"D087\", \"D083\"]},\n{\"invoice\": \"INV-858762\", \"line\": 5, \"type\": \"price\", \"amount\": 14.10, \"docs\": [\"D059\", \"D134\", \"D177\"]},\n{\"invoice\": \"INV-377146\", \"line\": 5, \"type\": \"price\", \"amount\": 92.30, \"docs\": [\"D060\", \"D184\"]},\n{\"invoice\": \"INV-133968\", \"line\": 0, \"type\": \"tax\", \"amount\": 242.30, \"docs\": [\"D054\", \"D076\"]},\n{\"invoice\": \"INV-133968\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 577.60, \"docs\": [\"D054\", \"D076\", \"D141\"]},\n{\"invoice\": \"INV-6646800\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 3276.00, \"docs\": [\"D099\", \"D180\"]},\n{\"invoice\": \"INV-471658\", \"line\": 4, \"type\": \"partial_delivery\", \"amount\": 354.72, \"docs\": [\"D068\", \"D226\", \"D142\"]},\n{\"invoice\": \"INV-982430\", \"line\": 2, \"type\": \"wrong_item\", \"amount\": 10306.08, \"docs\": [\"D102\", \"D112\"]},\n{\"invoice\": \"INV-7821801\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 22152.10, \"docs\": [\"D062\", \"D102\"]},\n{\"invoice\": \"INV-4208507\", \"line\": 3, \"type\": \"quantity\", \"amount\": 136.92, \"docs\": [\"D095\", \"D123\", \"D240\"]},\n{\"invoice\": \"INV-305541\", \"line\": 1, \"type\": \"wrong_item\", \"amount\": 3595.50, \"docs\": [\"D124\", \"D219\"]},\n{\"invoice\": \"INV-305541\", \"line\": 5, \"type\": \"price\", \"amount\": 45.50, \"docs\": [\"D124\", \"D219\"]},\n{\"invoice\": \"INV-212451\", \"line\": 0, \"type\": \"no_order\", \"amount\": 4317.02, \"docs\": [\"D148\"]},\n{\"invoice\": \"INV-815767\", \"line\": 2, \"type\": \"partial_delivery\", \"amount\": 1060.00, \"docs\": [\"D229\", \"D251\", \"D094\"]},\n{\"invoice\": \"INV-779049\", \"line\": 5, \"type\": \"unit\", \"amount\": 2682.00, \"docs\": [\"D203\", \"D222\"]},\n{\"invoice\": \"INV-569959\", \"line\": 4, \"type\": \"quantity\", \"amount\": 79.32, \"docs\": [\"D110\", \"D128\"]},\n{\"invoice\": \"INV-7696504\", \"line\": 2, \"type\": \"partial_delivery\", \"amount\": 320.28, \"docs\": [\"D195\", \"D194\", \"D003\", \"D069\"]},\n{\"invoice\": \"INV-4594517\", \"line\": 1, \"type\": \"quantity\", \"amount\": 88.68, \"docs\": [\"D223\", \"D178\", \"D225\"]},\n{\"invoice\": \"INV-4594517\", \"line\": 4, \"type\": \"partial_delivery\", \"amount\": 394.10, \"docs\": [\"D223\", \"D178\", \"D225\", \"D033\", \"D070\"]},\n{\"invoice\": \"INV-786469\", \"line\": 3, \"type\": \"price\", \"amount\": 40.74, \"docs\": [\"D135\", \"D239\", \"D116\"]},\n{\"invoice\": \"INV-995034\", \"line\": 1, \"type\": \"quantity\", \"amount\": 83.28, \"docs\": [\"D188\", \"D041\"]},\n{\"invoice\": \"INV-995034\", \"line\": 3, \"type\": \"unit\", \"amount\": 10260.00, \"docs\": [\"D188\", \"D041\"]},\n{\"invoice\": \"INV-3746522\", \"line\": 3, \"type\": \"quantity\", \"amount\": 54.54, \"docs\": [\"D122\", \"D132\", \"D043\"]},\n{\"invoice\": \"INV-935224\", \"line\": 4, \"type\": \"wrong_item\", \"amount\": 7566.00, \"docs\": [\"D206\", \"D176\"]},\n{\"invoice\": \"INV-7324515\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 423.12, \"docs\": [\"D136\", \"D032\", \"D025\", \"D065\"]},\n{\"invoice\": \"INV-826737\", \"line\": 0, \"type\": \"no_order\", \"amount\": 5708.00, \"docs\": [\"D045\"]},\n{\"invoice\": \"INV-7171802\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 5151.90, \"docs\": [\"D114\", \"D119\"]},\n{\"invoice\": \"INV-394443\", \"line\": 5, \"type\": \"quantity\", \"amount\": 533.34, \"docs\": [\"D138\", \"D172\"]},\n{\"invoice\": \"INV-5214803\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 14631.84, \"docs\": [\"D190\", \"D138\"]},\n{\"invoice\": \"INV-784631\", \"line\": 4, \"type\": \"quantity\", \"amount\": 487.62, \"docs\": [\"D198\", \"D228\"]},\n{\"invoice\": \"INV-632725\", \"line\": 1, \"type\": \"unit\", \"amount\": 10855.68, \"docs\": [\"D201\", \"D066\"]},\n{\"invoice\": \"INV-632725\", \"line\": 4, \"type\": \"wrong_item\", \"amount\": 1987.50, \"docs\": [\"D201\", \"D066\"]},\n{\"invoice\": \"INV-787848\", \"line\": 1, \"type\": \"wrong_item\", \"amount\": 4251.60, \"docs\": [\"D209\", \"D056\"]},\n{\"invoice\": \"INV-4807514\", \"line\": 4, \"type\": \"price\", \"amount\": 5.32, \"docs\": [\"D246\", \"D160\"]},\n{\"invoice\": \"INV-578627\", \"line\": 0, \"type\": \"no_order\", \"amount\": 14000.28, \"docs\": [\"D157\"]},\n{\"invoice\": \"INV-199120\", \"line\": 4, \"type\": \"price\", \"amount\": 79.25, \"docs\": [\"D241\", \"D154\"]},\n{\"invoice\": \"INV-6143520\", \"line\": 0, \"type\": \"tax\", \"amount\": 920.78, \"docs\": [\"D181\", \"D154\"]},\n{\"invoice\": \"INV-6143520\", \"line\": 5, \"type\": \"quantity\", \"amount\": 447.02, \"docs\": [\"D181\", \"D241\", \"D154\"]},\n{\"invoice\": \"INV-787828\", \"line\": 6, \"type\": \"quantity\", \"amount\": 197.67, \"docs\": [\"D197\", \"D040\"]},\n{\"invoice\": \"INV-598460\", \"line\": 2, \"type\": \"price\", \"amount\": 141.60, \"docs\": [\"D109\", \"D085\", \"D052\"]},\n{\"invoice\": \"INV-631255\", \"line\": 0, \"type\": \"no_order\", \"amount\": 10942.00, \"docs\": [\"D175\"]},\n{\"invoice\": \"INV-389166\", \"line\": 2, \"type\": \"price\", \"amount\": 390.26, \"docs\": [\"D089\", \"D019\", \"D026\"]},\n{\"invoice\": \"INV-389166\", \"line\": 3, \"type\": \"price\", \"amount\": 35.16, \"docs\": [\"D089\", \"D019\"]}\n]}"
+  }
+ ],
+ "stopped": false
+}

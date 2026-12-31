@@ -1,0 +1,353 @@
+{
+ "run": "1b1851f3",
+ "batch": "S200A",
+ "size": 200,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T10:02:00+00:00",
+ "seconds": 32.61,
+ "cost": 0.10193,
+ "failed": false,
+ "score": {
+  "planted": 59,
+  "found": 59,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "item": "desk lamp",
+   "place": "North",
+   "qty": 1
+  },
+  {
+   "item": "glass jar",
+   "place": "North",
+   "qty": 62
+  },
+  {
+   "item": "clay pot",
+   "place": "North",
+   "qty": 30
+  },
+  {
+   "item": "bar stool",
+   "place": "North",
+   "qty": 2
+  },
+  {
+   "item": "coat rack",
+   "place": "North",
+   "qty": 2
+  },
+  {
+   "item": "bath mat",
+   "place": "North",
+   "qty": 1
+  },
+  {
+   "item": "oak shelf",
+   "place": "North",
+   "qty": 6
+  },
+  {
+   "item": "table runner",
+   "place": "North",
+   "qty": 10
+  },
+  {
+   "item": "wall hook",
+   "place": "North",
+   "qty": 3
+  },
+  {
+   "item": "candle",
+   "place": "North",
+   "qty": 5
+  },
+  {
+   "item": "tea towel",
+   "place": "North",
+   "qty": 23
+  },
+  {
+   "item": "book end",
+   "place": "North",
+   "qty": 33
+  },
+  {
+   "item": "wine rack",
+   "place": "North",
+   "qty": 9
+  },
+  {
+   "item": "soap dish",
+   "place": "North",
+   "qty": 49
+  },
+  {
+   "item": "steel tray",
+   "place": "North",
+   "qty": 13
+  },
+  {
+   "item": "desk lamp",
+   "place": "South",
+   "qty": 1
+  },
+  {
+   "item": "clay pot",
+   "place": "South",
+   "qty": 103
+  },
+  {
+   "item": "picture frame",
+   "place": "South",
+   "qty": 116
+  },
+  {
+   "item": "bread bin",
+   "place": "South",
+   "qty": 41
+  },
+  {
+   "item": "soap dish",
+   "place": "South",
+   "qty": 24
+  },
+  {
+   "item": "book end",
+   "place": "South",
+   "qty": 5
+  },
+  {
+   "item": "coat rack",
+   "place": "South",
+   "qty": 5
+  },
+  {
+   "item": "wicker basket",
+   "place": "South",
+   "qty": 77
+  },
+  {
+   "item": "bar stool",
+   "place": "South",
+   "qty": 19
+  },
+  {
+   "item": "table runner",
+   "place": "South",
+   "qty": 36
+  },
+  {
+   "item": "tea towel",
+   "place": "South",
+   "qty": 12
+  },
+  {
+   "item": "oak shelf",
+   "place": "South",
+   "qty": 2
+  },
+  {
+   "item": "oak shelf",
+   "place": "Dock",
+   "qty": 63
+  },
+  {
+   "item": "wall hook",
+   "place": "Dock",
+   "qty": 66
+  },
+  {
+   "item": "door mat",
+   "place": "Dock",
+   "qty": 78
+  },
+  {
+   "item": "steel tray",
+   "place": "Dock",
+   "qty": 5
+  },
+  {
+   "item": "tea towel",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "wicker basket",
+   "place": "Dock",
+   "qty": 1
+  },
+  {
+   "item": "picture frame",
+   "place": "Dock",
+   "qty": 6
+  },
+  {
+   "item": "bar stool",
+   "place": "Dock",
+   "qty": 42
+  },
+  {
+   "item": "bread bin",
+   "place": "Dock",
+   "qty": 43
+  },
+  {
+   "item": "soap dish",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "table runner",
+   "place": "Dock",
+   "qty": 10
+  },
+  {
+   "item": "candle",
+   "place": "Dock",
+   "qty": 18
+  },
+  {
+   "item": "book end",
+   "place": "Dock",
+   "qty": 31
+  },
+  {
+   "item": "wine rack",
+   "place": "Dock",
+   "qty": 1
+  },
+  {
+   "item": "bath mat",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "glass jar",
+   "place": "Dock",
+   "qty": 14
+  },
+  {
+   "item": "mirror",
+   "place": "Dock",
+   "qty": 5
+  },
+  {
+   "item": "desk lamp",
+   "place": "Dock",
+   "qty": 7
+  },
+  {
+   "item": "oak shelf",
+   "place": "Shop",
+   "qty": 33
+  },
+  {
+   "item": "wall hook",
+   "place": "Shop",
+   "qty": 41
+  },
+  {
+   "item": "steel tray",
+   "place": "Shop",
+   "qty": 12
+  },
+  {
+   "item": "glass jar",
+   "place": "Shop",
+   "qty": 1
+  },
+  {
+   "item": "tea towel",
+   "place": "Shop",
+   "qty": 63
+  },
+  {
+   "item": "table runner",
+   "place": "Shop",
+   "qty": 23
+  },
+  {
+   "item": "wine rack",
+   "place": "Shop",
+   "qty": 2
+  },
+  {
+   "item": "mirror",
+   "place": "Shop",
+   "qty": 127
+  },
+  {
+   "item": "bath mat",
+   "place": "Shop",
+   "qty": 12
+  },
+  {
+   "item": "clay pot",
+   "place": "Shop",
+   "qty": 5
+  },
+  {
+   "item": "bread bin",
+   "place": "Shop",
+   "qty": 12
+  },
+  {
+   "item": "bar stool",
+   "place": "Shop",
+   "qty": 21
+  },
+  {
+   "item": "desk lamp",
+   "place": "Shop",
+   "qty": 19
+  },
+  {
+   "item": "wicker basket",
+   "place": "Shop",
+   "qty": 67
+  }
+ ],
+ "calls": [
+  {
+   "step": "check everything",
+   "start": 0.0,
+   "end": 32.61,
+   "cost": 0.10192999999999999,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 6175,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 10044,
+     "webSearchRequests": 0,
+     "costUSD": 0.10192999999999999,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 4692,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 10044,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 31876,
+   "system": "Run 1b1851f3.\n{{rules rules_stock.md}}",
+   "prompt": "Work out the final stock from the documents below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D016}}\n\n{{doc D017}}\n\n{{doc D018}}\n\n{{doc D019}}\n\n{{doc D020}}\n\n{{doc D021}}\n\n{{doc D022}}\n\n{{doc D023}}\n\n{{doc D024}}\n\n{{doc D025}}\n\n{{doc D026}}\n\n{{doc D027}}\n\n{{doc D028}}\n\n{{doc D029}}\n\n{{doc D030}}\n\n{{doc D031}}\n\n{{doc D032}}\n\n{{doc D033}}\n\n{{doc D034}}\n\n{{doc D035}}\n\n{{doc D036}}\n\n{{doc D037}}\n\n{{doc D038}}\n\n{{doc D039}}\n\n{{doc D040}}\n\n{{doc D041}}\n\n{{doc D042}}\n\n{{doc D043}}\n\n{{doc D044}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D049}}\n\n{{doc D050}}\n\n{{doc D051}}\n\n{{doc D052}}\n\n{{doc D053}}\n\n{{doc D054}}\n\n{{doc D055}}\n\n{{doc D056}}\n\n{{doc D057}}\n\n{{doc D058}}\n\n{{doc D059}}\n\n{{doc D060}}\n\n{{doc D061}}\n\n{{doc D062}}\n\n{{doc D063}}\n\n{{doc D064}}\n\n{{doc D065}}\n\n{{doc D066}}\n\n{{doc D067}}\n\n{{doc D068}}\n\n{{doc D069}}\n\n{{doc D070}}\n\n{{doc D071}}\n\n{{doc D072}}\n\n{{doc D073}}\n\n{{doc D074}}\n\n{{doc D075}}\n\n{{doc D076}}\n\n{{doc D077}}\n\n{{doc D078}}\n\n{{doc D079}}\n\n{{doc D080}}\n\n{{doc D081}}\n\n{{doc D082}}\n\n{{doc D083}}\n\n{{doc D084}}\n\n{{doc D085}}\n\n{{doc D086}}\n\n{{doc D087}}\n\n{{doc D088}}\n\n{{doc D089}}\n\n{{doc D090}}\n\n{{doc D091}}\n\n{{doc D092}}\n\n{{doc D093}}\n\n{{doc D094}}\n\n{{doc D095}}\n\n{{doc D096}}\n\n{{doc D097}}\n\n{{doc D098}}\n\n{{doc D099}}\n\n{{doc D100}}\n\n{{doc D101}}\n\n{{doc D102}}\n\n{{doc D103}}\n\n{{doc D104}}\n\n{{doc D105}}\n\n{{doc D106}}\n\n{{doc D107}}\n\n{{doc D108}}\n\n{{doc D109}}\n\n{{doc D110}}\n\n{{doc D111}}\n\n{{doc D112}}\n\n{{doc D113}}\n\n{{doc D114}}\n\n{{doc D115}}\n\n{{doc D116}}\n\n{{doc D117}}\n\n{{doc D118}}\n\n{{doc D119}}\n\n{{doc D120}}\n\n{{doc D121}}\n\n{{doc D122}}\n\n{{doc D123}}\n\n{{doc D124}}\n\n{{doc D125}}\n\n{{doc D126}}\n\n{{doc D127}}\n\n{{doc D128}}\n\n{{doc D129}}\n\n{{doc D130}}\n\n{{doc D131}}\n\n{{doc D132}}\n\n{{doc D133}}\n\n{{doc D134}}\n\n{{doc D135}}\n\n{{doc D136}}\n\n{{doc D137}}\n\n{{doc D138}}\n\n{{doc D139}}\n\n{{doc D140}}\n\n{{doc D141}}\n\n{{doc D142}}\n\n{{doc D143}}\n\n{{doc D144}}\n\n{{doc D145}}\n\n{{doc D146}}\n\n{{doc D147}}\n\n{{doc D148}}\n\n{{doc D149}}\n\n{{doc D150}}\n\n{{doc D151}}\n\n{{doc D152}}\n\n{{doc D153}}\n\n{{doc D154}}\n\n{{doc D155}}\n\n{{doc D156}}\n\n{{doc D157}}\n\n{{doc D158}}\n\n{{doc D159}}\n\n{{doc D160}}\n\n{{doc D161}}\n\n{{doc D162}}\n\n{{doc D163}}\n\n{{doc D164}}\n\n{{doc D165}}\n\n{{doc D166}}\n\n{{doc D167}}\n\n{{doc D168}}\n\n{{doc D169}}\n\n{{doc D170}}\n\n{{doc D171}}\n\n{{doc D172}}\n\n{{doc D173}}\n\n{{doc D174}}\n\n{{doc D175}}\n\n{{doc D176}}\n\n{{doc D177}}\n\n{{doc D178}}\n\n{{doc D179}}\n\n{{doc D180}}\n\n{{doc D181}}\n\n{{doc D182}}\n\n{{doc D183}}\n\n{{doc D184}}\n\n{{doc D185}}\n\n{{doc D186}}\n\n{{doc D187}}\n\n{{doc D188}}\n\n{{doc D189}}\n\n{{doc D190}}\n\n{{doc D191}}\n\n{{doc D192}}\n\n{{doc D193}}\n\n{{doc D194}}\n\n{{doc D195}}\n\n{{doc D196}}\n\n{{doc D197}}\n\n{{doc D198}}\n\n{{doc D199}}\n\n{{doc D200}}",
+   "answer": "{\"findings\": [{\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 1}, {\"item\": \"glass jar\", \"place\": \"North\", \"qty\": 62}, {\"item\": \"clay pot\", \"place\": \"North\", \"qty\": 30}, {\"item\": \"bar stool\", \"place\": \"North\", \"qty\": 2}, {\"item\": \"coat rack\", \"place\": \"North\", \"qty\": 2}, {\"item\": \"bath mat\", \"place\": \"North\", \"qty\": 1}, {\"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 6}, {\"item\": \"table runner\", \"place\": \"North\", \"qty\": 10}, {\"item\": \"wall hook\", \"place\": \"North\", \"qty\": 3}, {\"item\": \"candle\", \"place\": \"North\", \"qty\": 5}, {\"item\": \"tea towel\", \"place\": \"North\", \"qty\": 23}, {\"item\": \"book end\", \"place\": \"North\", \"qty\": 33}, {\"item\": \"wine rack\", \"place\": \"North\", \"qty\": 9}, {\"item\": \"soap dish\", \"place\": \"North\", \"qty\": 49}, {\"item\": \"steel tray\", \"place\": \"North\", \"qty\": 13}, {\"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 1}, {\"item\": \"clay pot\", \"place\": \"South\", \"qty\": 103}, {\"item\": \"picture frame\", \"place\": \"South\", \"qty\": 116}, {\"item\": \"bread bin\", \"place\": \"South\", \"qty\": 41}, {\"item\": \"soap dish\", \"place\": \"South\", \"qty\": 24}, {\"item\": \"book end\", \"place\": \"South\", \"qty\": 5}, {\"item\": \"coat rack\", \"place\": \"South\", \"qty\": 5}, {\"item\": \"wicker basket\", \"place\": \"South\", \"qty\": 77}, {\"item\": \"bar stool\", \"place\": \"South\", \"qty\": 19}, {\"item\": \"table runner\", \"place\": \"South\", \"qty\": 36}, {\"item\": \"tea towel\", \"place\": \"South\", \"qty\": 12}, {\"item\": \"oak shelf\", \"place\": \"South\", \"qty\": 2}, {\"item\": \"oak shelf\", \"place\": \"Dock\", \"qty\": 63}, {\"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": 66}, {\"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 78}, {\"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 5}, {\"item\": \"tea towel\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"wicker basket\", \"place\": \"Dock\", \"qty\": 1}, {\"item\": \"picture frame\", \"place\": \"Dock\", \"qty\": 6}, {\"item\": \"bar stool\", \"place\": \"Dock\", \"qty\": 42}, {\"item\": \"bread bin\", \"place\": \"Dock\", \"qty\": 43}, {\"item\": \"soap dish\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"table runner\", \"place\": \"Dock\", \"qty\": 10}, {\"item\": \"candle\", \"place\": \"Dock\", \"qty\": 18}, {\"item\": \"book end\", \"place\": \"Dock\", \"qty\": 31}, {\"item\": \"wine rack\", \"place\": \"Dock\", \"qty\": 1}, {\"item\": \"bath mat\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 14}, {\"item\": \"mirror\", \"place\": \"Dock\", \"qty\": 5}, {\"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 7}, {\"item\": \"oak shelf\", \"place\": \"Shop\", \"qty\": 33}, {\"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 41}, {\"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 12}, {\"item\": \"glass jar\", \"place\": \"Shop\", \"qty\": 1}, {\"item\": \"tea towel\", \"place\": \"Shop\", \"qty\": 63}, {\"item\": \"table runner\", \"place\": \"Shop\", \"qty\": 23}, {\"item\": \"wine rack\", \"place\": \"Shop\", \"qty\": 2}, {\"item\": \"mirror\", \"place\": \"Shop\", \"qty\": 127}, {\"item\": \"bath mat\", \"place\": \"Shop\", \"qty\": 12}, {\"item\": \"clay pot\", \"place\": \"Shop\", \"qty\": 5}, {\"item\": \"bread bin\", \"place\": \"Shop\", \"qty\": 12}, {\"item\": \"bar stool\", \"place\": \"Shop\", \"qty\": 21}, {\"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 19}, {\"item\": \"wicker basket\", \"place\": \"Shop\", \"qty\": 67}]}"
+  }
+ ],
+ "stopped": false
+}

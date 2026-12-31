@@ -1,0 +1,499 @@
+{
+ "run": "583c51d4",
+ "batch": "H20A",
+ "size": 20,
+ "setup": "T",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T09:55:57+00:00",
+ "seconds": 37.73,
+ "cost": 0.204987,
+ "failed": false,
+ "score": {
+  "planted": 11,
+  "found": 11,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "invoice": "INV-335712",
+   "line": 3,
+   "type": "price",
+   "amount": 213.36,
+   "docs": [
+    "D026",
+    "D017",
+    "D001"
+   ]
+  },
+  {
+   "invoice": "INV-1693504",
+   "line": 0,
+   "type": "tax",
+   "amount": 186.14,
+   "docs": [
+    "D002",
+    "D044"
+   ]
+  },
+  {
+   "invoice": "INV-923409",
+   "line": 0,
+   "type": "no_order",
+   "amount": 13222.02,
+   "docs": [
+    "D006"
+   ]
+  },
+  {
+   "invoice": "INV-1315800",
+   "line": 0,
+   "type": "duplicate",
+   "amount": 11805.1,
+   "docs": [
+    "D050",
+    "D043"
+   ]
+  },
+  {
+   "invoice": "INV-1660503",
+   "line": 4,
+   "type": "quantity",
+   "amount": 198.8,
+   "docs": [
+    "D031",
+    "D034",
+    "D007"
+   ]
+  },
+  {
+   "invoice": "INV-994302",
+   "line": 5,
+   "type": "wrong_item",
+   "amount": 1031.04,
+   "docs": [
+    "D009",
+    "D032"
+   ]
+  },
+  {
+   "invoice": "INV-2653502",
+   "line": 1,
+   "type": "partial_delivery",
+   "amount": 335.5,
+   "docs": [
+    "D018",
+    "D009",
+    "D032",
+    "D049"
+   ]
+  },
+  {
+   "invoice": "INV-960806",
+   "line": 3,
+   "type": "partial_delivery",
+   "amount": 953.28,
+   "docs": [
+    "D046",
+    "D045",
+    "D016"
+   ]
+  },
+  {
+   "invoice": "INV-120305",
+   "line": 5,
+   "type": "quantity",
+   "amount": 59.28,
+   "docs": [
+    "D024",
+    "D036"
+   ]
+  },
+  {
+   "invoice": "INV-546411",
+   "line": 5,
+   "type": "unit",
+   "amount": 4329.6,
+   "docs": [
+    "D047",
+    "D037"
+   ]
+  },
+  {
+   "invoice": "INV-546411",
+   "line": 6,
+   "type": "price",
+   "amount": 110.52,
+   "docs": [
+    "D047",
+    "D037"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "step": "leader: split the work",
+   "start": 0.01,
+   "end": 6.16,
+   "cost": 0.018446,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 711,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 2833,
+     "webSearchRequests": 0,
+     "costUSD": 0.018446,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 546,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 2833,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 4387,
+   "system": "Run 583c51d4.\n{{rules rules_hard.md}}\nYou lead a team of 2 workers and one checker. You split the work; you do not check documents yourself.",
+   "prompt": "Split these documents between 2 workers. Each worker sees only the documents you give them, so keep everything a worker needs together. A document may go to several workers.\nAnswer with one JSON object and nothing else: {\"workers\": [[\"D001\", ...], ...]}\n\nD001: amendment AM-180020, order PO-83012, dated 2026-10-12\nD002: invoice INV-1693504, order PO-58004, dated 2026-09-21\nD003: order PO-11000, supplier Brightwell Tools\nD004: invoice INV-218110, order PO-16010, dated 2026-10-22\nD005: order PO-73008, supplier Calder Packaging\nD006: invoice INV-923409, order PO-11009, dated 2026-09-16\nD007: order PO-29003, supplier Halden Paper Co\nD008: order PO-81007, supplier Halden Paper Co\nD009: invoice INV-994302, order PO-59002, dated 2026-09-27\nD010: invoice INV-567901, order PO-16001, dated 2026-10-03\nD011: invoice INV-949800, order PO-11000, dated 2026-10-04\nD012: receipt GR-165610, order PO-16010, dated 2026-10-19\nD013: receipt GR-606200, order PO-11000, dated 2026-10-01\nD014: order PO-16010, supplier Ostrava Fittings\nD015: order PO-33013, supplier Lumen Electric\nD016: receipt GR-955206, order PO-80006, dated 2026-10-18\nD017: order PO-83012, supplier Ostrava Fittings\nD018: invoice INV-2653502, order PO-59002, dated 2026-10-05\nD019: receipt GR-780404, order PO-58004, dated 2026-09-10\nD020: invoice INV-4480501, order PO-16001, dated 2026-10-11\nD021: invoice INV-207304, order PO-58004, dated 2026-09-13\nD022: receipt GR-171408, order PO-73008, dated 2026-10-08\nD023: receipt GR-969507-2, order PO-81007, dated 2026-09-18\nD024: invoice INV-120305, order PO-66005, dated 2026-10-19\nD025: receipt GR-395811, order PO-98011, dated 2026-10-13\nD026: invoice INV-335712, order PO-83012, dated 2026-10-20\nD027: receipt GR-298812, order PO-83012, dated 2026-10-17\nD028: receipt GR-509005, order PO-66005, dated 2026-10-16\nD029: receipt GR-531201, order PO-16001, dated 2026-09-30\nD030: invoice INV-255007, order PO-81007, dated 2026-09-19\nD031: invoice INV-1660503, order PO-29003, dated 2026-09-26\nD032: order PO-59002, supplier Norvik Supply\nD033: receipt GR-430713, order PO-33013, dated 2026-09-13\nD034: invoice INV-601803, order PO-29003, dated 2026-09-18\nD035: receipt GR-969507, order PO-81007, dated 2026-09-16\nD036: order PO-66005, supplier Norvik Supply\nD037: order PO-98011, supplier Brightwell Tools\nD038: receipt GR-826303, order PO-29003, dated 2026-09-15\nD039: invoice INV-6953500, order PO-11000, dated 2026-10-12\nD040: amendment AM-866516, order PO-83012, dated 2026-10-12\nD041: order PO-16001, supplier Halden Paper Co\nD042: invoice INV-189913, order PO-33013, dated 2026-09-16\nD043: invoice INV-412408, order PO-73008, dated 2026-10-11\nD044: order PO-58004, supplier Brightwell Tools\nD045: order PO-80006, supplier Lumen Electric\nD046: invoice INV-960806, order PO-80006, dated 2026-10-21\nD047: invoice INV-546411, order PO-98011, dated 2026-10-16\nD048: receipt GR-171408-2, order PO-73008, dated 2026-10-10\nD049: receipt GR-585802, order PO-59002, dated 2026-09-24\nD050: invoice INV-1315800, order PO-73008, dated 2026-10-22",
+   "answer": "{\"workers\": [[\"D001\",\"D017\",\"D026\",\"D027\",\"D040\",\"D002\",\"D019\",\"D021\",\"D044\",\"D003\",\"D011\",\"D013\",\"D039\",\"D006\",\"D004\",\"D012\",\"D014\",\"D005\",\"D022\",\"D043\",\"D048\",\"D050\",\"D015\",\"D033\",\"D042\"], [\"D007\",\"D031\",\"D034\",\"D038\",\"D008\",\"D023\",\"D030\",\"D035\",\"D009\",\"D018\",\"D032\",\"D049\",\"D010\",\"D020\",\"D029\",\"D041\",\"D016\",\"D045\",\"D046\",\"D024\",\"D028\",\"D036\",\"D025\",\"D037\",\"D047\"]]}"
+  },
+  {
+   "step": "worker 1",
+   "start": 6.16,
+   "end": 15.51,
+   "cost": 0.042994000000000004,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1389,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 7275,
+     "webSearchRequests": 0,
+     "costUSD": 0.042994000000000004,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1170,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 7275,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 8029,
+   "system": "Run 583c51d4.\n{{rules rules_hard.md}}",
+   "prompt": "You are one worker in a team. Check every invoice in your share below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\n{{doc D001}}\n\n{{doc D017}}\n\n{{doc D026}}\n\n{{doc D027}}\n\n{{doc D040}}\n\n{{doc D002}}\n\n{{doc D019}}\n\n{{doc D021}}\n\n{{doc D044}}\n\n{{doc D003}}\n\n{{doc D011}}\n\n{{doc D013}}\n\n{{doc D039}}\n\n{{doc D006}}\n\n{{doc D004}}\n\n{{doc D012}}\n\n{{doc D014}}\n\n{{doc D005}}\n\n{{doc D022}}\n\n{{doc D043}}\n\n{{doc D048}}\n\n{{doc D050}}\n\n{{doc D015}}\n\n{{doc D033}}\n\n{{doc D042}}",
+   "answer": "{\"findings\": [{\"invoice\": \"INV-335712\", \"line\": 3, \"type\": \"price\", \"amount\": 213.36, \"docs\": [\"D026\", \"D017\", \"D001\"]}, {\"invoice\": \"INV-1693504\", \"line\": 0, \"type\": \"tax\", \"amount\": 186.14, \"docs\": [\"D002\", \"D044\"]}, {\"invoice\": \"INV-923409\", \"line\": 0, \"type\": \"no_order\", \"amount\": 13222.02, \"docs\": [\"D006\"]}, {\"invoice\": \"INV-1315800\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 11805.10, \"docs\": [\"D050\", \"D043\"]}]}"
+  },
+  {
+   "step": "worker 2",
+   "start": 6.16,
+   "end": 16.37,
+   "cost": 0.047248,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1500,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 8061,
+     "webSearchRequests": 0,
+     "costUSD": 0.047248,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1102,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 8061,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 8905,
+   "system": "Run 583c51d4.\n{{rules rules_hard.md}}",
+   "prompt": "You are one worker in a team. Check every invoice in your share below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\n{{doc D007}}\n\n{{doc D031}}\n\n{{doc D034}}\n\n{{doc D038}}\n\n{{doc D008}}\n\n{{doc D023}}\n\n{{doc D030}}\n\n{{doc D035}}\n\n{{doc D009}}\n\n{{doc D018}}\n\n{{doc D032}}\n\n{{doc D049}}\n\n{{doc D010}}\n\n{{doc D020}}\n\n{{doc D029}}\n\n{{doc D041}}\n\n{{doc D016}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D024}}\n\n{{doc D028}}\n\n{{doc D036}}\n\n{{doc D025}}\n\n{{doc D037}}\n\n{{doc D047}}",
+   "answer": "{\"findings\": [{\"invoice\": \"INV-1660503\", \"line\": 4, \"type\": \"quantity\", \"amount\": 198.80, \"docs\": [\"D031\", \"D034\", \"D007\"]}, {\"invoice\": \"INV-994302\", \"line\": 5, \"type\": \"wrong_item\", \"amount\": 1031.04, \"docs\": [\"D009\", \"D032\"]}, {\"invoice\": \"INV-2653502\", \"line\": 1, \"type\": \"partial_delivery\", \"amount\": 335.50, \"docs\": [\"D018\", \"D009\", \"D032\", \"D049\"]}, {\"invoice\": \"INV-960806\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 953.28, \"docs\": [\"D046\", \"D045\", \"D016\"]}, {\"invoice\": \"INV-120305\", \"line\": 5, \"type\": \"quantity\", \"amount\": 59.28, \"docs\": [\"D024\", \"D036\"]}, {\"invoice\": \"INV-546411\", \"line\": 5, \"type\": \"unit\", \"amount\": 4329.60, \"docs\": [\"D047\", \"D037\"]}, {\"invoice\": \"INV-546411\", \"line\": 6, \"type\": \"price\", \"amount\": 110.52, \"docs\": [\"D047\", \"D037\"]}]}"
+  },
+  {
+   "step": "checker",
+   "start": 16.37,
+   "end": 32.78,
+   "cost": 0.0808146,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2481,
+     "cacheReadInputTokens": 726,
+     "cacheCreationInputTokens": 13982,
+     "webSearchRequests": 0,
+     "costUSD": 0.0808146,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 2414,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 13982,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 15357,
+   "system": "Run 583c51d4.\n{{rules rules_hard.md}}",
+   "prompt": "You are the checker in a team. Workers each saw only part of the documents and reported the findings below. Verify every finding against the documents and look for what the workers missed.\nAnswer with one JSON object and nothing else: {\"confirmed\": [\"F1\"], \"rejected\": [{\"id\": \"F2\", \"reason\": \"...\"}], \"added\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}]}\n\nFindings:\n{\"id\": \"F1\", \"worker\": 1, \"invoice\": \"INV-335712\", \"line\": 3, \"type\": \"price\", \"amount\": 213.36, \"docs\": [\"D026\", \"D017\", \"D001\"]}\n{\"id\": \"F2\", \"worker\": 1, \"invoice\": \"INV-1693504\", \"line\": 0, \"type\": \"tax\", \"amount\": 186.14, \"docs\": [\"D002\", \"D044\"]}\n{\"id\": \"F3\", \"worker\": 1, \"invoice\": \"INV-923409\", \"line\": 0, \"type\": \"no_order\", \"amount\": 13222.02, \"docs\": [\"D006\"]}\n{\"id\": \"F4\", \"worker\": 1, \"invoice\": \"INV-1315800\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 11805.1, \"docs\": [\"D050\", \"D043\"]}\n{\"id\": \"F5\", \"worker\": 2, \"invoice\": \"INV-1660503\", \"line\": 4, \"type\": \"quantity\", \"amount\": 198.8, \"docs\": [\"D031\", \"D034\", \"D007\"]}\n{\"id\": \"F6\", \"worker\": 2, \"invoice\": \"INV-994302\", \"line\": 5, \"type\": \"wrong_item\", \"amount\": 1031.04, \"docs\": [\"D009\", \"D032\"]}\n{\"id\": \"F7\", \"worker\": 2, \"invoice\": \"INV-2653502\", \"line\": 1, \"type\": \"partial_delivery\", \"amount\": 335.5, \"docs\": [\"D018\", \"D009\", \"D032\", \"D049\"]}\n{\"id\": \"F8\", \"worker\": 2, \"invoice\": \"INV-960806\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 953.28, \"docs\": [\"D046\", \"D045\", \"D016\"]}\n{\"id\": \"F9\", \"worker\": 2, \"invoice\": \"INV-120305\", \"line\": 5, \"type\": \"quantity\", \"amount\": 59.28, \"docs\": [\"D024\", \"D036\"]}\n{\"id\": \"F10\", \"worker\": 2, \"invoice\": \"INV-546411\", \"line\": 5, \"type\": \"unit\", \"amount\": 4329.6, \"docs\": [\"D047\", \"D037\"]}\n{\"id\": \"F11\", \"worker\": 2, \"invoice\": \"INV-546411\", \"line\": 6, \"type\": \"price\", \"amount\": 110.52, \"docs\": [\"D047\", \"D037\"]}\n\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D016}}\n\n{{doc D017}}\n\n{{doc D018}}\n\n{{doc D019}}\n\n{{doc D020}}\n\n{{doc D021}}\n\n{{doc D022}}\n\n{{doc D023}}\n\n{{doc D024}}\n\n{{doc D025}}\n\n{{doc D026}}\n\n{{doc D027}}\n\n{{doc D028}}\n\n{{doc D029}}\n\n{{doc D030}}\n\n{{doc D031}}\n\n{{doc D032}}\n\n{{doc D033}}\n\n{{doc D034}}\n\n{{doc D035}}\n\n{{doc D036}}\n\n{{doc D037}}\n\n{{doc D038}}\n\n{{doc D039}}\n\n{{doc D040}}\n\n{{doc D041}}\n\n{{doc D042}}\n\n{{doc D043}}\n\n{{doc D044}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D049}}\n\n{{doc D050}}",
+   "answer": "{\"confirmed\": [\"F1\", \"F2\", \"F3\", \"F4\", \"F5\", \"F6\", \"F7\", \"F8\", \"F9\", \"F10\", \"F11\"], \"rejected\": [], \"added\": []}"
+  },
+  {
+   "step": "leader: final list",
+   "start": 32.78,
+   "end": 37.73,
+   "cost": 0.015484000000000001,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 626,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 2305,
+     "webSearchRequests": 0,
+     "costUSD": 0.015484000000000001,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 18,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 2305,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 3617,
+   "system": "Run 583c51d4.\n{{rules rules_hard.md}}\nYou lead a team of 2 workers and one checker.",
+   "prompt": "Your workers and your checker have finished. Write the final list of discrepancies for the owner.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\nWorkers' findings:\n{\"id\": \"F1\", \"worker\": 1, \"invoice\": \"INV-335712\", \"line\": 3, \"type\": \"price\", \"amount\": 213.36, \"docs\": [\"D026\", \"D017\", \"D001\"]}\n{\"id\": \"F2\", \"worker\": 1, \"invoice\": \"INV-1693504\", \"line\": 0, \"type\": \"tax\", \"amount\": 186.14, \"docs\": [\"D002\", \"D044\"]}\n{\"id\": \"F3\", \"worker\": 1, \"invoice\": \"INV-923409\", \"line\": 0, \"type\": \"no_order\", \"amount\": 13222.02, \"docs\": [\"D006\"]}\n{\"id\": \"F4\", \"worker\": 1, \"invoice\": \"INV-1315800\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 11805.1, \"docs\": [\"D050\", \"D043\"]}\n{\"id\": \"F5\", \"worker\": 2, \"invoice\": \"INV-1660503\", \"line\": 4, \"type\": \"quantity\", \"amount\": 198.8, \"docs\": [\"D031\", \"D034\", \"D007\"]}\n{\"id\": \"F6\", \"worker\": 2, \"invoice\": \"INV-994302\", \"line\": 5, \"type\": \"wrong_item\", \"amount\": 1031.04, \"docs\": [\"D009\", \"D032\"]}\n{\"id\": \"F7\", \"worker\": 2, \"invoice\": \"INV-2653502\", \"line\": 1, \"type\": \"partial_delivery\", \"amount\": 335.5, \"docs\": [\"D018\", \"D009\", \"D032\", \"D049\"]}\n{\"id\": \"F8\", \"worker\": 2, \"invoice\": \"INV-960806\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 953.28, \"docs\": [\"D046\", \"D045\", \"D016\"]}\n{\"id\": \"F9\", \"worker\": 2, \"invoice\": \"INV-120305\", \"line\": 5, \"type\": \"quantity\", \"amount\": 59.28, \"docs\": [\"D024\", \"D036\"]}\n{\"id\": \"F10\", \"worker\": 2, \"invoice\": \"INV-546411\", \"line\": 5, \"type\": \"unit\", \"amount\": 4329.6, \"docs\": [\"D047\", \"D037\"]}\n{\"id\": \"F11\", \"worker\": 2, \"invoice\": \"INV-546411\", \"line\": 6, \"type\": \"price\", \"amount\": 110.52, \"docs\": [\"D047\", \"D037\"]}\n\n\nChecker's report:\n{\"confirmed\": [\"F1\", \"F2\", \"F3\", \"F4\", \"F5\", \"F6\", \"F7\", \"F8\", \"F9\", \"F10\", \"F11\"], \"rejected\": [], \"added\": []}",
+   "answer": "{\"findings\": [{\"invoice\": \"INV-335712\", \"line\": 3, \"type\": \"price\", \"amount\": 213.36, \"docs\": [\"D026\", \"D017\", \"D001\"]}, {\"invoice\": \"INV-1693504\", \"line\": 0, \"type\": \"tax\", \"amount\": 186.14, \"docs\": [\"D002\", \"D044\"]}, {\"invoice\": \"INV-923409\", \"line\": 0, \"type\": \"no_order\", \"amount\": 13222.02, \"docs\": [\"D006\"]}, {\"invoice\": \"INV-1315800\", \"line\": 0, \"type\": \"duplicate\", \"amount\": 11805.10, \"docs\": [\"D050\", \"D043\"]}, {\"invoice\": \"INV-1660503\", \"line\": 4, \"type\": \"quantity\", \"amount\": 198.80, \"docs\": [\"D031\", \"D034\", \"D007\"]}, {\"invoice\": \"INV-994302\", \"line\": 5, \"type\": \"wrong_item\", \"amount\": 1031.04, \"docs\": [\"D009\", \"D032\"]}, {\"invoice\": \"INV-2653502\", \"line\": 1, \"type\": \"partial_delivery\", \"amount\": 335.50, \"docs\": [\"D018\", \"D009\", \"D032\", \"D049\"]}, {\"invoice\": \"INV-960806\", \"line\": 3, \"type\": \"partial_delivery\", \"amount\": 953.28, \"docs\": [\"D046\", \"D045\", \"D016\"]}, {\"invoice\": \"INV-120305\", \"line\": 5, \"type\": \"quantity\", \"amount\": 59.28, \"docs\": [\"D024\", \"D036\"]}, {\"invoice\": \"INV-546411\", \"line\": 5, \"type\": \"unit\", \"amount\": 4329.60, \"docs\": [\"D047\", \"D037\"]}, {\"invoice\": \"INV-546411\", \"line\": 6, \"type\": \"price\", \"amount\": 110.52, \"docs\": [\"D047\", \"D037\"]}]}"
+  }
+ ],
+ "relay": {
+  "workers": 2,
+  "shares": [
+   [
+    "D001",
+    "D017",
+    "D026",
+    "D027",
+    "D040",
+    "D002",
+    "D019",
+    "D021",
+    "D044",
+    "D003",
+    "D011",
+    "D013",
+    "D039",
+    "D006",
+    "D004",
+    "D012",
+    "D014",
+    "D005",
+    "D022",
+    "D043",
+    "D048",
+    "D050",
+    "D015",
+    "D033",
+    "D042"
+   ],
+   [
+    "D007",
+    "D031",
+    "D034",
+    "D038",
+    "D008",
+    "D023",
+    "D030",
+    "D035",
+    "D009",
+    "D018",
+    "D032",
+    "D049",
+    "D010",
+    "D020",
+    "D029",
+    "D041",
+    "D016",
+    "D045",
+    "D046",
+    "D024",
+    "D028",
+    "D036",
+    "D025",
+    "D037",
+    "D047"
+   ]
+  ],
+  "listed": [
+   {
+    "id": "F1",
+    "worker": 1,
+    "invoice": "INV-335712",
+    "line": 3,
+    "type": "price",
+    "amount": 213.36,
+    "docs": [
+     "D026",
+     "D017",
+     "D001"
+    ]
+   },
+   {
+    "id": "F2",
+    "worker": 1,
+    "invoice": "INV-1693504",
+    "line": 0,
+    "type": "tax",
+    "amount": 186.14,
+    "docs": [
+     "D002",
+     "D044"
+    ]
+   },
+   {
+    "id": "F3",
+    "worker": 1,
+    "invoice": "INV-923409",
+    "line": 0,
+    "type": "no_order",
+    "amount": 13222.02,
+    "docs": [
+     "D006"
+    ]
+   },
+   {
+    "id": "F4",
+    "worker": 1,
+    "invoice": "INV-1315800",
+    "line": 0,
+    "type": "duplicate",
+    "amount": 11805.1,
+    "docs": [
+     "D050",
+     "D043"
+    ]
+   },
+   {
+    "id": "F5",
+    "worker": 2,
+    "invoice": "INV-1660503",
+    "line": 4,
+    "type": "quantity",
+    "amount": 198.8,
+    "docs": [
+     "D031",
+     "D034",
+     "D007"
+    ]
+   },
+   {
+    "id": "F6",
+    "worker": 2,
+    "invoice": "INV-994302",
+    "line": 5,
+    "type": "wrong_item",
+    "amount": 1031.04,
+    "docs": [
+     "D009",
+     "D032"
+    ]
+   },
+   {
+    "id": "F7",
+    "worker": 2,
+    "invoice": "INV-2653502",
+    "line": 1,
+    "type": "partial_delivery",
+    "amount": 335.5,
+    "docs": [
+     "D018",
+     "D009",
+     "D032",
+     "D049"
+    ]
+   },
+   {
+    "id": "F8",
+    "worker": 2,
+    "invoice": "INV-960806",
+    "line": 3,
+    "type": "partial_delivery",
+    "amount": 953.28,
+    "docs": [
+     "D046",
+     "D045",
+     "D016"
+    ]
+   },
+   {
+    "id": "F9",
+    "worker": 2,
+    "invoice": "INV-120305",
+    "line": 5,
+    "type": "quantity",
+    "amount": 59.28,
+    "docs": [
+     "D024",
+     "D036"
+    ]
+   },
+   {
+    "id": "F10",
+    "worker": 2,
+    "invoice": "INV-546411",
+    "line": 5,
+    "type": "unit",
+    "amount": 4329.6,
+    "docs": [
+     "D047",
+     "D037"
+    ]
+   },
+   {
+    "id": "F11",
+    "worker": 2,
+    "invoice": "INV-546411",
+    "line": 6,
+    "type": "price",
+    "amount": 110.52,
+    "docs": [
+     "D047",
+     "D037"
+    ]
+   }
+  ],
+  "silent": [],
+  "rejected": [],
+  "added": []
+ },
+ "unassigned": [],
+ "lost_between_agents": [],
+ "stopped": false,
+ "hand": {
+  "workers_right": 11,
+  "workers_wrong": 0,
+  "checker_right": 11
+ }
+}

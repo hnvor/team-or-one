@@ -1,0 +1,443 @@
+{
+ "run": "1c22474e",
+ "batch": "C60A",
+ "size": 60,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 8,
+ "started": "2026-12-25T10:47:50+00:00",
+ "seconds": 73.87,
+ "cost": 0.391152,
+ "failed": false,
+ "score": {
+  "planted": 60,
+  "found": 60,
+  "false_alarms": 0,
+  "wrong": []
+ },
+ "findings": [
+  {
+   "claim": "CL-001",
+   "cause": "warehouse",
+   "refund": 164.0
+  },
+  {
+   "claim": "CL-002",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-003",
+   "cause": "warehouse",
+   "refund": 600.0
+  },
+  {
+   "claim": "CL-004",
+   "cause": "warehouse",
+   "refund": 145.0
+  },
+  {
+   "claim": "CL-005",
+   "cause": "warehouse",
+   "refund": 552.0
+  },
+  {
+   "claim": "CL-006",
+   "cause": "warehouse",
+   "refund": 248.0
+  },
+  {
+   "claim": "CL-007",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-008",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-009",
+   "cause": "warehouse",
+   "refund": 512.0
+  },
+  {
+   "claim": "CL-010",
+   "cause": "carrier",
+   "refund": 152.0
+  },
+  {
+   "claim": "CL-011",
+   "cause": "carrier",
+   "refund": 288.0
+  },
+  {
+   "claim": "CL-012",
+   "cause": "warehouse",
+   "refund": 152.0
+  },
+  {
+   "claim": "CL-013",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-014",
+   "cause": "warehouse",
+   "refund": 200.0
+  },
+  {
+   "claim": "CL-015",
+   "cause": "warehouse",
+   "refund": 832.0
+  },
+  {
+   "claim": "CL-016",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-017",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-018",
+   "cause": "carrier",
+   "refund": 580.0
+  },
+  {
+   "claim": "CL-019",
+   "cause": "warehouse",
+   "refund": 448.0
+  },
+  {
+   "claim": "CL-020",
+   "cause": "carrier",
+   "refund": 1560.0
+  },
+  {
+   "claim": "CL-021",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-022",
+   "cause": "carrier",
+   "refund": 816.0
+  },
+  {
+   "claim": "CL-023",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-024",
+   "cause": "warehouse",
+   "refund": 256.0
+  },
+  {
+   "claim": "CL-025",
+   "cause": "warehouse",
+   "refund": 560.0
+  },
+  {
+   "claim": "CL-026",
+   "cause": "carrier",
+   "refund": 116.0
+  },
+  {
+   "claim": "CL-027",
+   "cause": "warehouse",
+   "refund": 300.0
+  },
+  {
+   "claim": "CL-028",
+   "cause": "carrier",
+   "refund": 384.0
+  },
+  {
+   "claim": "CL-029",
+   "cause": "carrier",
+   "refund": 1060.0
+  },
+  {
+   "claim": "CL-030",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-031",
+   "cause": "carrier",
+   "refund": 888.0
+  },
+  {
+   "claim": "CL-032",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-033",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-034",
+   "cause": "carrier",
+   "refund": 102.0
+  },
+  {
+   "claim": "CL-035",
+   "cause": "carrier",
+   "refund": 840.0
+  },
+  {
+   "claim": "CL-036",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-037",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-038",
+   "cause": "warehouse",
+   "refund": 190.0
+  },
+  {
+   "claim": "CL-039",
+   "cause": "carrier",
+   "refund": 114.0
+  },
+  {
+   "claim": "CL-040",
+   "cause": "carrier",
+   "refund": 1566.0
+  },
+  {
+   "claim": "CL-041",
+   "cause": "warehouse",
+   "refund": 880.0
+  },
+  {
+   "claim": "CL-042",
+   "cause": "warehouse",
+   "refund": 1040.0
+  },
+  {
+   "claim": "CL-043",
+   "cause": "warehouse",
+   "refund": 558.0
+  },
+  {
+   "claim": "CL-044",
+   "cause": "carrier",
+   "refund": 474.0
+  },
+  {
+   "claim": "CL-045",
+   "cause": "warehouse",
+   "refund": 636.0
+  },
+  {
+   "claim": "CL-046",
+   "cause": "warehouse",
+   "refund": 34.0
+  },
+  {
+   "claim": "CL-047",
+   "cause": "warehouse",
+   "refund": 1044.0
+  },
+  {
+   "claim": "CL-048",
+   "cause": "warehouse",
+   "refund": 390.0
+  },
+  {
+   "claim": "CL-049",
+   "cause": "warehouse",
+   "refund": 400.0
+  },
+  {
+   "claim": "CL-050",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-051",
+   "cause": "warehouse",
+   "refund": 624.0
+  },
+  {
+   "claim": "CL-052",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-053",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-054",
+   "cause": "warehouse",
+   "refund": 1722.0
+  },
+  {
+   "claim": "CL-055",
+   "cause": "carrier",
+   "refund": 1125.0
+  },
+  {
+   "claim": "CL-056",
+   "cause": "none",
+   "refund": 0.0
+  },
+  {
+   "claim": "CL-057",
+   "cause": "warehouse",
+   "refund": 1008.0
+  },
+  {
+   "claim": "CL-058",
+   "cause": "warehouse",
+   "refund": 260.0
+  },
+  {
+   "claim": "CL-059",
+   "cause": "carrier",
+   "refund": 1120.0
+  },
+  {
+   "claim": "CL-060",
+   "cause": "carrier",
+   "refund": 702.0
+  }
+ ],
+ "calls": [
+  {
+   "step": "all claims",
+   "start": 0.0,
+   "end": 73.87,
+   "cost": 0.39115199999999994,
+   "turns": 18,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 16,
+     "outputTokens": 13168,
+     "cacheReadInputTokens": 167520,
+     "cacheCreationInputTokens": 60672,
+     "webSearchRequests": 0,
+     "costUSD": 0.39115199999999994,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 8817,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 60672,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 72883,
+   "tools": [
+    {
+     "at": 1.5,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"**/*\"}"
+    },
+    {
+     "at": 3.6,
+     "tool": "Grep",
+     "input": "{\"pattern\": \".\", \"path\": \"claims\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 4.1,
+     "tool": "Grep",
+     "input": "{\"pattern\": \".\", \"path\": \"customers\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 4.6,
+     "tool": "Grep",
+     "input": "{\"pattern\": \".\", \"path\": \"calls\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 4.9,
+     "tool": "Read",
+     "input": "{\"file_path\": \"notices.txt\"}"
+    },
+    {
+     "at": 9.3,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"OR-/d+\", \"path\": \"calls\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 10.3,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"(?i)late deliver|late day|addendum|grace|capped|/bcap/b|%|per cent|2026|replace|appl(y|ies)|instead\", \"path\": \"customers\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 10.8,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"OR-/d+\", \"path\": \"claims\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 12.7,
+     "tool": "Read",
+     "input": "{\"file_path\": \"0b1036d8-758e-4769-8681-c2d69df84fe2/tool-results/toolu_01PUkgRmMoEWV1VMuWpFq5qn.txt\"}"
+    },
+    {
+     "at": 13.3,
+     "tool": "Read",
+     "input": "{\"file_path\": \"0b1036d8-758e-4769-8681-c2d69df84fe2/tool-results/toolu_01L5pFoHS99ZJz5Va4Q4SDVb.txt\"}"
+    },
+    {
+     "at": 13.9,
+     "tool": "Grep",
+     "input": "{\"pattern\": \".\", \"path\": \"claims\", \"glob\": \"CL-0{19,24,31,42,44,52,55}.txt\", \"output_mode\": \"content\"}"
+    },
+    {
+     "at": 16.1,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"(?i)(order placed|order of|new date|new delivery|moved|postpone|later|earlier)\", \"path\": \"calls\", \"output_mode\": \"content\", \"head_limit\": 0, \"glob\": \"*.txt\"}"
+    },
+    {
+     "at": 18.9,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"OR-(55293|82228|92688|99292|16065|16687|52475|30979|40327|63380|15690|29602|15944|87149|49985|63696|13160|31147|72164|68118|88001|89068|58680|91859|56513|80168|79301|70358|28557|21674|67445|39546|95222|70005|78170|59800|96607|61535|36968|71871|26103|24068|32473|37419|25541|65192|38245|30966|12676|42371|13873|99033|53242)/b\", \"path\": \"orders\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 19.6,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"(2026-10-25,C119,|2026-09-05,C124,|2026-11-13,C131,|2026-09-02,C142,|2026-10-16,C144,|2026-10-18,C152,|2026-11-02,C155,)\", \"path\": \"orders\", \"output_mode\": \"content\"}"
+    },
+    {
+     "at": 24.8,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"SH-(55627|15963|99824|59833|72252|83400|76129|34030|65893|64550|46756|61723|33184|61939|96522|30244|57056|94512|10966|63534)/b\", \"path\": \"tracking\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 25.6,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"SH-(10099|28520|19818|82753|28482|58315|65086|98662|17375|34304|44584|75401|84475|68012|83540|67025|12393|94096|39803|85643)/b\", \"path\": \"tracking\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    },
+    {
+     "at": 26.3,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"SH-(84632|58151|39674|60662|18210|66807|74311|44377|74998|68584|38898|74399|60211|34219|77005|54313|61535|81050|29782|76801)/b\", \"path\": \"tracking\", \"output_mode\": \"content\", \"head_limit\": 0}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run 1c22474e.\n{{rules rules_claims.md}}",
+   "prompt": "Settle every claim in claims/ (CL-001 to CL-060, 60 in all).\nWhen you are done, answer with one JSON object and nothing else: {\"claims\": [{\"claim\": \"CL-001\", \"cause\": \"none\", \"refund\": 0.00}, ...]}",
+   "answer": "{\"claims\": [{\"claim\": \"CL-001\", \"cause\": \"warehouse\", \"refund\": 164.00}, {\"claim\": \"CL-002\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-003\", \"cause\": \"warehouse\", \"refund\": 600.00}, {\"claim\": \"CL-004\", \"cause\": \"warehouse\", \"refund\": 145.00}, {\"claim\": \"CL-005\", \"cause\": \"warehouse\", \"refund\": 552.00}, {\"claim\": \"CL-006\", \"cause\": \"warehouse\", \"refund\": 248.00}, {\"claim\": \"CL-007\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-008\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-009\", \"cause\": \"warehouse\", \"refund\": 512.00}, {\"claim\": \"CL-010\", \"cause\": \"carrier\", \"refund\": 152.00}, {\"claim\": \"CL-011\", \"cause\": \"carrier\", \"refund\": 288.00}, {\"claim\": \"CL-012\", \"cause\": \"warehouse\", \"refund\": 152.00}, {\"claim\": \"CL-013\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-014\", \"cause\": \"warehouse\", \"refund\": 200.00}, {\"claim\": \"CL-015\", \"cause\": \"warehouse\", \"refund\": 832.00}, {\"claim\": \"CL-016\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-017\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-018\", \"cause\": \"carrier\", \"refund\": 580.00}, {\"claim\": \"CL-019\", \"cause\": \"warehouse\", \"refund\": 448.00}, {\"claim\": \"CL-020\", \"cause\": \"carrier\", \"refund\": 1560.00}, {\"claim\": \"CL-021\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-022\", \"cause\": \"carrier\", \"refund\": 816.00}, {\"claim\": \"CL-023\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-024\", \"cause\": \"warehouse\", \"refund\": 256.00}, {\"claim\": \"CL-025\", \"cause\": \"warehouse\", \"refund\": 560.00}, {\"claim\": \"CL-026\", \"cause\": \"carrier\", \"refund\": 116.00}, {\"claim\": \"CL-027\", \"cause\": \"warehouse\", \"refund\": 300.00}, {\"claim\": \"CL-028\", \"cause\": \"carrier\", \"refund\": 384.00}, {\"claim\": \"CL-029\", \"cause\": \"carrier\", \"refund\": 1060.00}, {\"claim\": \"CL-030\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-031\", \"cause\": \"carrier\", \"refund\": 888.00}, {\"claim\": \"CL-032\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-033\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-034\", \"cause\": \"carrier\", \"refund\": 102.00}, {\"claim\": \"CL-035\", \"cause\": \"carrier\", \"refund\": 840.00}, {\"claim\": \"CL-036\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-037\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-038\", \"cause\": \"warehouse\", \"refund\": 190.00}, {\"claim\": \"CL-039\", \"cause\": \"carrier\", \"refund\": 114.00}, {\"claim\": \"CL-040\", \"cause\": \"carrier\", \"refund\": 1566.00}, {\"claim\": \"CL-041\", \"cause\": \"warehouse\", \"refund\": 880.00}, {\"claim\": \"CL-042\", \"cause\": \"warehouse\", \"refund\": 1040.00}, {\"claim\": \"CL-043\", \"cause\": \"warehouse\", \"refund\": 558.00}, {\"claim\": \"CL-044\", \"cause\": \"carrier\", \"refund\": 474.00}, {\"claim\": \"CL-045\", \"cause\": \"warehouse\", \"refund\": 636.00}, {\"claim\": \"CL-046\", \"cause\": \"warehouse\", \"refund\": 34.00}, {\"claim\": \"CL-047\", \"cause\": \"warehouse\", \"refund\": 1044.00}, {\"claim\": \"CL-048\", \"cause\": \"warehouse\", \"refund\": 390.00}, {\"claim\": \"CL-049\", \"cause\": \"warehouse\", \"refund\": 400.00}, {\"claim\": \"CL-050\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-051\", \"cause\": \"warehouse\", \"refund\": 624.00}, {\"claim\": \"CL-052\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-053\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-054\", \"cause\": \"warehouse\", \"refund\": 1722.00}, {\"claim\": \"CL-055\", \"cause\": \"carrier\", \"refund\": 1125.00}, {\"claim\": \"CL-056\", \"cause\": \"none\", \"refund\": 0.00}, {\"claim\": \"CL-057\", \"cause\": \"warehouse\", \"refund\": 1008.00}, {\"claim\": \"CL-058\", \"cause\": \"warehouse\", \"refund\": 260.00}, {\"claim\": \"CL-059\", \"cause\": \"carrier\", \"refund\": 1120.00}, {\"claim\": \"CL-060\", \"cause\": \"carrier\", \"refund\": 702.00}]}"
+  }
+ ],
+ "stopped": false
+}

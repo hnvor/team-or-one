@@ -1,0 +1,507 @@
+{
+ "run": "f2dff6a8",
+ "batch": "S50A",
+ "size": 50,
+ "setup": "T",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T09:59:33+00:00",
+ "seconds": 44.28,
+ "cost": 0.134576,
+ "failed": false,
+ "score": {
+  "planted": 19,
+  "found": 19,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "item": "door mat",
+   "place": "North",
+   "qty": 28
+  },
+  {
+   "item": "door mat",
+   "place": "South",
+   "qty": 4
+  },
+  {
+   "item": "door mat",
+   "place": "Dock",
+   "qty": 15
+  },
+  {
+   "item": "door mat",
+   "place": "Shop",
+   "qty": 5
+  },
+  {
+   "item": "wall hook",
+   "place": "South",
+   "qty": 1
+  },
+  {
+   "item": "wall hook",
+   "place": "Dock",
+   "qty": 49
+  },
+  {
+   "item": "wall hook",
+   "place": "Shop",
+   "qty": 14
+  },
+  {
+   "item": "desk lamp",
+   "place": "North",
+   "qty": 5
+  },
+  {
+   "item": "desk lamp",
+   "place": "South",
+   "qty": 4
+  },
+  {
+   "item": "desk lamp",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "desk lamp",
+   "place": "Shop",
+   "qty": 20
+  },
+  {
+   "item": "steel tray",
+   "place": "North",
+   "qty": 7
+  },
+  {
+   "item": "steel tray",
+   "place": "Dock",
+   "qty": 1
+  },
+  {
+   "item": "steel tray",
+   "place": "Shop",
+   "qty": 93
+  },
+  {
+   "item": "glass jar",
+   "place": "North",
+   "qty": 9
+  },
+  {
+   "item": "glass jar",
+   "place": "South",
+   "qty": 39
+  },
+  {
+   "item": "glass jar",
+   "place": "Dock",
+   "qty": 36
+  },
+  {
+   "item": "oak shelf",
+   "place": "North",
+   "qty": 1
+  },
+  {
+   "item": "oak shelf",
+   "place": "Shop",
+   "qty": 24
+  }
+ ],
+ "calls": [
+  {
+   "step": "leader: split the work",
+   "start": 0.01,
+   "end": 11.57,
+   "cost": 0.023936,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1596,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 1993,
+     "webSearchRequests": 0,
+     "costUSD": 0.023936,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1060,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 1993,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 10455,
+   "system": "Run f2dff6a8.\n{{rules rules_stock.md}}\nYou lead a team of 2 workers and one checker. You split the work; you do not check documents yourself.",
+   "prompt": "Split these documents between 2 workers. Each worker sees only the documents you give them, so keep everything a worker needs together. A document may go to several workers.\nYou may give each worker a short note on what to cover.\nAnswer with one JSON object and nothing else: {\"workers\": [[\"D001\", ...], ...], \"notes\": [\"note for worker 1\", ...]}\n\nD000: opening count, all items\nD001: message 1, desk lamp, door mat, wall hook, Dock\nD002: message 2, wall hook, Shop\nD003: message 3, door mat, desk lamp, wall hook, Shop\nD004: message 4, door mat, North\nD005: message 5, steel tray, South\nD006: message 6, glass jar, North to South\nD007: message 7, steel tray, Shop\nD008: message 8, door mat, Shop\nD009: message 9, steel tray, glass jar, oak shelf, Shop\nD010: message 10, steel tray, South\nD011: message 11, oak shelf, Dock to North\nD012: message 12, oak shelf, South\nD013: message 13, glass jar, North\nD014: message 14, steel tray, oak shelf, wall hook, Shop\nD015: message 15, desk lamp, glass jar, oak shelf, North\nD016: message 16, door mat, South\nD017: message 17, steel tray, South\nD018: message 18, wall hook, Dock to North\nD019: message 19, steel tray, North\nD020: message 20, glass jar, oak shelf, steel tray, North\nD021: message 21, door mat, Shop\nD022: message 22, steel tray, South\nD023: message 23, door mat, Shop\nD024: message 24, door mat, desk lamp, wall hook, North\nD025: message 25, door mat, Dock\nD026: message 26, steel tray, Dock\nD027: message 27, door mat, Shop to North\nD028: message 28, desk lamp, Dock\nD029: message 29, changes message 6\nD030: message 30, door mat, North\nD031: message 31, wall hook, North to Shop\nD032: message 32, oak shelf, Shop\nD033: message 33, wall hook, South to Dock\nD034: message 34, door mat, South\nD035: message 35, steel tray, North to South\nD036: message 36, glass jar, Dock\nD037: message 37, wall hook, Dock\nD038: message 38, steel tray, North\nD039: message 39, wall hook, Dock\nD040: message 40, steel tray, South\nD041: message 41, steel tray, door mat, glass jar, Dock\nD042: message 42, oak shelf, South to Shop\nD043: message 43, door mat, steel tray, wall hook, Dock\nD044: message 44, desk lamp, South to Shop\nD045: message 45, desk lamp, Shop\nD046: message 46, wall hook, desk lamp, steel tray, Dock\nD047: message 47, door mat, South\nD048: message 48, desk lamp, Dock\nD049: message 49, glass jar, South\nD050: message 50, desk lamp, South",
+   "answer": "{\"workers\": [[\"D000\",\"D001\",\"D002\",\"D003\",\"D004\",\"D008\",\"D014\",\"D015\",\"D016\",\"D018\",\"D021\",\"D023\",\"D024\",\"D025\",\"D027\",\"D028\",\"D030\",\"D031\",\"D033\",\"D034\",\"D037\",\"D039\",\"D041\",\"D043\",\"D044\",\"D045\",\"D046\",\"D047\",\"D048\",\"D050\"], [\"D000\",\"D005\",\"D006\",\"D007\",\"D009\",\"D010\",\"D011\",\"D012\",\"D013\",\"D014\",\"D015\",\"D017\",\"D019\",\"D020\",\"D022\",\"D026\",\"D029\",\"D032\",\"D035\",\"D036\",\"D038\",\"D040\",\"D041\",\"D042\",\"D043\",\"D046\",\"D049\"]], \"notes\": [\"Track desk lamp, door mat and wall hook in all four places (North, South, Dock, Shop). Replay your messages in number order and report final non-zero stock for these three items only. D014, D015, D041, D043 and D046 also mention other items, which the other worker tracks. Apply only the effects on your three items. If any effect on your items depends on the stock of another item (for example a kit limited by parts, or a correction), say so explicitly, giving the message number and what you need.\", \"Track steel tray, glass jar and oak shelf in all four places (North, South, Dock, Shop). Replay your messages in number order and report final non-zero stock for these three items only. Message 29 changes message 6: replay as if message 6 had been right the first time, or had never been sent if it is cancelled. D014, D015, D041, D043 and D046 also mention other items, which the other worker tracks. Apply only the effects on your three items. If any effect on your items depends on the stock of another item (for example a kit limited by parts, or a correction), say so explicitly, giving the message number and what you need.\"]}"
+  },
+  {
+   "step": "worker 2",
+   "start": 11.57,
+   "end": 22.12,
+   "cost": 0.025652,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1540,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 2562,
+     "webSearchRequests": 0,
+     "costUSD": 0.025652,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1042,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 2562,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 9573,
+   "system": "Run f2dff6a8.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Track steel tray, glass jar and oak shelf in all four places (North, South, Dock, Shop). Replay your messages in number order and report final non-zero stock for these three items only. Message 29 changes message 6: replay as if message 6 had been right the first time, or had never been sent if it is cancelled. D014, D015, D041, D043 and D046 also mention other items, which the other worker tracks. Apply only the effects on your three items. If any effect on your items depends on the stock of another item (for example a kit limited by parts, or a correction), say so explicitly, giving the message number and what you need.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D017}}\n\n{{doc D019}}\n\n{{doc D020}}\n\n{{doc D022}}\n\n{{doc D026}}\n\n{{doc D029}}\n\n{{doc D032}}\n\n{{doc D035}}\n\n{{doc D036}}\n\n{{doc D038}}\n\n{{doc D040}}\n\n{{doc D041}}\n\n{{doc D042}}\n\n{{doc D043}}\n\n{{doc D046}}\n\n{{doc D049}}",
+   "answer": "{\"findings\": [{\"item\": \"steel tray\", \"place\": \"North\", \"qty\": 7}, {\"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 27}, {\"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 84}, {\"item\": \"glass jar\", \"place\": \"North\", \"qty\": 9}, {\"item\": \"glass jar\", \"place\": \"South\", \"qty\": 39}, {\"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 36}, {\"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 1}, {\"item\": \"oak shelf\", \"place\": \"Shop\", \"qty\": 28}], \"dependencies\": [{\"message\": 14, \"need\": \"Wall hook stock in Shop at this point. I assumed 0 (none in the opening count and no transfer in my documents), so 0 kits were built. If it is 2 or more, Shop steel tray and oak shelf change, including the later halving at message 32.\"}, {\"message\": 41, \"need\": \"At least 4 door mat in Dock. I assumed this holds (opening count 29), so the 2 kits were built.\"}, {\"message\": 43, \"need\": \"At least 1 wall hook in Dock. I assumed this holds (opening count 30), so the kit used 3 steel tray.\"}, {\"message\": 46, \"need\": \"Desk lamp stock in Dock at this point. I assumed 0 (none in the opening count and no transfer in my documents), so 0 kits were built. If it is 2 or more, Dock steel tray changes.\"}]}"
+  },
+  {
+   "step": "worker 1",
+   "start": 11.57,
+   "end": 26.82,
+   "cost": 0.033518,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2273,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 2696,
+     "webSearchRequests": 0,
+     "costUSD": 0.033518,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1491,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 2696,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 14191,
+   "system": "Run f2dff6a8.\n{{rules rules_stock.md}}",
+   "prompt": "You are one worker in a team. Work out the final stock for your share, using the documents below.\nThe leader's note to you: Track desk lamp, door mat and wall hook in all four places (North, South, Dock, Shop). Replay your messages in number order and report final non-zero stock for these three items only. D014, D015, D041, D043 and D046 also mention other items, which the other worker tracks. Apply only the effects on your three items. If any effect on your items depends on the stock of another item (for example a kit limited by parts, or a correction), say so explicitly, giving the message number and what you need.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D008}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D016}}\n\n{{doc D018}}\n\n{{doc D021}}\n\n{{doc D023}}\n\n{{doc D024}}\n\n{{doc D025}}\n\n{{doc D027}}\n\n{{doc D028}}\n\n{{doc D030}}\n\n{{doc D031}}\n\n{{doc D033}}\n\n{{doc D034}}\n\n{{doc D037}}\n\n{{doc D039}}\n\n{{doc D041}}\n\n{{doc D043}}\n\n{{doc D044}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D050}}",
+   "answer": "{\"findings\": [\n{\"item\": \"door mat\", \"place\": \"North\", \"qty\": 28},\n{\"item\": \"door mat\", \"place\": \"South\", \"qty\": 4},\n{\"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 15},\n{\"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 5},\n{\"item\": \"wall hook\", \"place\": \"South\", \"qty\": 1},\n{\"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 14},\n{\"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 4},\n{\"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 20},\n{\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": null, \"formula\": \"X - 21\", \"depends_on\": \"Message 15: X is the number of desk lamp sets built in North, min(floor(North glass jar / 2), North oak shelf) just before message 15. I need both stocks from you. Message 24 uses 21 desk lamps in North, and my messages give no other source, so X should be at least 21 (at least 42 glass jar and 21 oak shelf). The opening count alone (21 glass jar, 0 oak shelf) would give X = 0, so check for messages or corrections that change these.\"},\n{\"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": null, \"formula\": \"30 - 2k\", \"depends_on\": \"Message 46: k = min(16, floor(T / 2)), where T is the Dock steel tray stock just before message 46, after messages 41 and 43 (which uses 3 steel trays). I need T.\"},\n{\"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": null, \"formula\": \"36 + k\", \"depends_on\": \"Message 46: same k as for Dock desk lamp. I need T, the Dock steel tray stock just before message 46.\"}\n],\n\"notes\": [\n\"North wall hook ends at 0, so it is not listed.\",\n\"Message 14: I assumed Shop oak shelf is at least 9 just before it (opening count 74), so 9 sets are built and use all 18 Shop wall hooks. If Shop oak shelf is below 9, tell me the number, because Shop wall hook changes.\",\n\"Messages 41 and 43: I assumed both builds happen as stated (2 sets and 1 set). Please confirm that no correction or cancellation in your messages changes them, or any other message I used.\"\n]}"
+  },
+  {
+   "step": "checker",
+   "start": 26.82,
+   "end": 39.15,
+   "cost": 0.03666,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2044,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4054,
+     "webSearchRequests": 0,
+     "costUSD": 0.03666,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1667,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4054,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 11158,
+   "system": "Run f2dff6a8.\n{{rules rules_stock.md}}",
+   "prompt": "You are the checker in a team. Workers each saw only part of the documents and reported the findings below. Verify every finding against the documents and look for what the workers missed.\nAnswer with one JSON object and nothing else: {\"confirmed\": [\"F1\"], \"rejected\": [{\"id\": \"F2\", \"reason\": \"...\"}], \"added\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}]}\n\nFindings:\n{\"id\": \"F1\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"North\", \"qty\": 28}\n{\"id\": \"F2\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"South\", \"qty\": 4}\n{\"id\": \"F3\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 15}\n{\"id\": \"F4\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 5}\n{\"id\": \"F5\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"South\", \"qty\": 1}\n{\"id\": \"F6\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 14}\n{\"id\": \"F7\", \"worker\": 1, \"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 4}\n{\"id\": \"F8\", \"worker\": 1, \"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 20}\n{\"id\": \"F9\", \"worker\": 2, \"item\": \"steel tray\", \"place\": \"North\", \"qty\": 7}\n{\"id\": \"F10\", \"worker\": 2, \"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 27}\n{\"id\": \"F11\", \"worker\": 2, \"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 84}\n{\"id\": \"F12\", \"worker\": 2, \"item\": \"glass jar\", \"place\": \"North\", \"qty\": 9}\n{\"id\": \"F13\", \"worker\": 2, \"item\": \"glass jar\", \"place\": \"South\", \"qty\": 39}\n{\"id\": \"F14\", \"worker\": 2, \"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 36}\n{\"id\": \"F15\", \"worker\": 2, \"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F16\", \"worker\": 2, \"item\": \"oak shelf\", \"place\": \"Shop\", \"qty\": 28}\n\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D016}}\n\n{{doc D017}}\n\n{{doc D018}}\n\n{{doc D019}}\n\n{{doc D020}}\n\n{{doc D021}}\n\n{{doc D022}}\n\n{{doc D023}}\n\n{{doc D024}}\n\n{{doc D025}}\n\n{{doc D026}}\n\n{{doc D027}}\n\n{{doc D028}}\n\n{{doc D029}}\n\n{{doc D030}}\n\n{{doc D031}}\n\n{{doc D032}}\n\n{{doc D033}}\n\n{{doc D034}}\n\n{{doc D035}}\n\n{{doc D036}}\n\n{{doc D037}}\n\n{{doc D038}}\n\n{{doc D039}}\n\n{{doc D040}}\n\n{{doc D041}}\n\n{{doc D042}}\n\n{{doc D043}}\n\n{{doc D044}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D049}}\n\n{{doc D050}}",
+   "answer": "{\"confirmed\":[\"F1\",\"F2\",\"F3\",\"F4\",\"F5\",\"F6\",\"F7\",\"F8\",\"F9\",\"F12\",\"F13\",\"F14\",\"F15\"],\"rejected\":[{\"id\":\"F10\",\"reason\":\"27 is the Dock steel tray count after message 43. It misses message 46, which builds 13 wall hook sets using 26 trays, leaving 1.\"},{\"id\":\"F11\",\"reason\":\"84 is the Shop steel tray count after message 9. It misses message 14, which builds 9 more sets, giving 93.\"},{\"id\":\"F16\",\"reason\":\"28 is the Shop oak shelf count after message 9. Message 14 leaves 19, message 32 leaves 10, and message 42 adds 14, giving 24.\"}],\"added\":[{\"item\":\"steel tray\",\"place\":\"Dock\",\"qty\":1},{\"item\":\"steel tray\",\"place\":\"Shop\",\"qty\":93},{\"item\":\"oak shelf\",\"place\":\"Shop\",\"qty\":24},{\"item\":\"desk lamp\",\"place\":\"North\",\"qty\":5},{\"item\":\"desk lamp\",\"place\":\"Dock\",\"qty\":4},{\"item\":\"wall hook\",\"place\":\"Dock\",\"qty\":49}]}"
+  },
+  {
+   "step": "leader: final list",
+   "start": 39.15,
+   "end": 44.28,
+   "cost": 0.01481,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 637,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 2109,
+     "webSearchRequests": 0,
+     "costUSD": 0.01481,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 150,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 2109,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 3827,
+   "system": "Run f2dff6a8.\n{{rules rules_stock.md}}\nYou lead a team of 2 workers and one checker.",
+   "prompt": "Your workers and your checker have finished. Write the final list of final stock for the owner.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\nWorkers' findings:\n{\"id\": \"F1\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"North\", \"qty\": 28}\n{\"id\": \"F2\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"South\", \"qty\": 4}\n{\"id\": \"F3\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 15}\n{\"id\": \"F4\", \"worker\": 1, \"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 5}\n{\"id\": \"F5\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"South\", \"qty\": 1}\n{\"id\": \"F6\", \"worker\": 1, \"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 14}\n{\"id\": \"F7\", \"worker\": 1, \"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 4}\n{\"id\": \"F8\", \"worker\": 1, \"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 20}\n{\"id\": \"F9\", \"worker\": 2, \"item\": \"steel tray\", \"place\": \"North\", \"qty\": 7}\n{\"id\": \"F10\", \"worker\": 2, \"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 27}\n{\"id\": \"F11\", \"worker\": 2, \"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 84}\n{\"id\": \"F12\", \"worker\": 2, \"item\": \"glass jar\", \"place\": \"North\", \"qty\": 9}\n{\"id\": \"F13\", \"worker\": 2, \"item\": \"glass jar\", \"place\": \"South\", \"qty\": 39}\n{\"id\": \"F14\", \"worker\": 2, \"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 36}\n{\"id\": \"F15\", \"worker\": 2, \"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 1}\n{\"id\": \"F16\", \"worker\": 2, \"item\": \"oak shelf\", \"place\": \"Shop\", \"qty\": 28}\n\n\nChecker's report:\n{\"confirmed\": [\"F1\", \"F2\", \"F3\", \"F4\", \"F5\", \"F6\", \"F7\", \"F8\", \"F9\", \"F12\", \"F13\", \"F14\", \"F15\"], \"rejected\": [{\"id\": \"F10\", \"reason\": \"27 is the Dock steel tray count after message 43. It misses message 46, which builds 13 wall hook sets using 26 trays, leaving 1.\"}, {\"id\": \"F11\", \"reason\": \"84 is the Shop steel tray count after message 9. It misses message 14, which builds 9 more sets, giving 93.\"}, {\"id\": \"F16\", \"reason\": \"28 is the Shop oak shelf count after message 9. Message 14 leaves 19, message 32 leaves 10, and message 42 adds 14, giving 24.\"}], \"added\": [{\"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 1}, {\"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 93}, {\"item\": \"oak shelf\", \"place\": \"Shop\", \"qty\": 24}, {\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 5}, {\"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": 49}]}",
+   "answer": "{\"findings\": [{\"item\": \"door mat\", \"place\": \"North\", \"qty\": 28}, {\"item\": \"door mat\", \"place\": \"South\", \"qty\": 4}, {\"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 15}, {\"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 5}, {\"item\": \"wall hook\", \"place\": \"South\", \"qty\": 1}, {\"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": 49}, {\"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 14}, {\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 5}, {\"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 4}, {\"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 20}, {\"item\": \"steel tray\", \"place\": \"North\", \"qty\": 7}, {\"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 1}, {\"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 93}, {\"item\": \"glass jar\", \"place\": \"North\", \"qty\": 9}, {\"item\": \"glass jar\", \"place\": \"South\", \"qty\": 39}, {\"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 36}, {\"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 1}, {\"item\": \"oak shelf\", \"place\": \"Shop\", \"qty\": 24}]}"
+  }
+ ],
+ "relay": {
+  "workers": 2,
+  "shares": [
+   [
+    "D000",
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D008",
+    "D014",
+    "D015",
+    "D016",
+    "D018",
+    "D021",
+    "D023",
+    "D024",
+    "D025",
+    "D027",
+    "D028",
+    "D030",
+    "D031",
+    "D033",
+    "D034",
+    "D037",
+    "D039",
+    "D041",
+    "D043",
+    "D044",
+    "D045",
+    "D046",
+    "D047",
+    "D048",
+    "D050"
+   ],
+   [
+    "D000",
+    "D005",
+    "D006",
+    "D007",
+    "D009",
+    "D010",
+    "D011",
+    "D012",
+    "D013",
+    "D014",
+    "D015",
+    "D017",
+    "D019",
+    "D020",
+    "D022",
+    "D026",
+    "D029",
+    "D032",
+    "D035",
+    "D036",
+    "D038",
+    "D040",
+    "D041",
+    "D042",
+    "D043",
+    "D046",
+    "D049"
+   ]
+  ],
+  "listed": [
+   {
+    "id": "F1",
+    "worker": 1,
+    "item": "door mat",
+    "place": "North",
+    "qty": 28
+   },
+   {
+    "id": "F2",
+    "worker": 1,
+    "item": "door mat",
+    "place": "South",
+    "qty": 4
+   },
+   {
+    "id": "F3",
+    "worker": 1,
+    "item": "door mat",
+    "place": "Dock",
+    "qty": 15
+   },
+   {
+    "id": "F4",
+    "worker": 1,
+    "item": "door mat",
+    "place": "Shop",
+    "qty": 5
+   },
+   {
+    "id": "F5",
+    "worker": 1,
+    "item": "wall hook",
+    "place": "South",
+    "qty": 1
+   },
+   {
+    "id": "F6",
+    "worker": 1,
+    "item": "wall hook",
+    "place": "Shop",
+    "qty": 14
+   },
+   {
+    "id": "F7",
+    "worker": 1,
+    "item": "desk lamp",
+    "place": "South",
+    "qty": 4
+   },
+   {
+    "id": "F8",
+    "worker": 1,
+    "item": "desk lamp",
+    "place": "Shop",
+    "qty": 20
+   },
+   {
+    "id": "F9",
+    "worker": 2,
+    "item": "steel tray",
+    "place": "North",
+    "qty": 7
+   },
+   {
+    "id": "F10",
+    "worker": 2,
+    "item": "steel tray",
+    "place": "Dock",
+    "qty": 27
+   },
+   {
+    "id": "F11",
+    "worker": 2,
+    "item": "steel tray",
+    "place": "Shop",
+    "qty": 84
+   },
+   {
+    "id": "F12",
+    "worker": 2,
+    "item": "glass jar",
+    "place": "North",
+    "qty": 9
+   },
+   {
+    "id": "F13",
+    "worker": 2,
+    "item": "glass jar",
+    "place": "South",
+    "qty": 39
+   },
+   {
+    "id": "F14",
+    "worker": 2,
+    "item": "glass jar",
+    "place": "Dock",
+    "qty": 36
+   },
+   {
+    "id": "F15",
+    "worker": 2,
+    "item": "oak shelf",
+    "place": "North",
+    "qty": 1
+   },
+   {
+    "id": "F16",
+    "worker": 2,
+    "item": "oak shelf",
+    "place": "Shop",
+    "qty": 28
+   }
+  ],
+  "silent": [],
+  "rejected": [
+   {
+    "id": "F10",
+    "reason": "27 is the Dock steel tray count after message 43. It misses message 46, which builds 13 wall hook sets using 26 trays, leaving 1."
+   },
+   {
+    "id": "F11",
+    "reason": "84 is the Shop steel tray count after message 9. It misses message 14, which builds 9 more sets, giving 93."
+   },
+   {
+    "id": "F16",
+    "reason": "28 is the Shop oak shelf count after message 9. Message 14 leaves 19, message 32 leaves 10, and message 42 adds 14, giving 24."
+   }
+  ],
+  "added": [
+   {
+    "item": "steel tray",
+    "place": "Dock",
+    "qty": 1
+   },
+   {
+    "item": "steel tray",
+    "place": "Shop",
+    "qty": 93
+   },
+   {
+    "item": "oak shelf",
+    "place": "Shop",
+    "qty": 24
+   },
+   {
+    "item": "desk lamp",
+    "place": "North",
+    "qty": 5
+   },
+   {
+    "item": "desk lamp",
+    "place": "Dock",
+    "qty": 4
+   },
+   {
+    "item": "wall hook",
+    "place": "Dock",
+    "qty": 49
+   }
+  ]
+ },
+ "unassigned": [],
+ "lost_between_agents": [],
+ "stopped": false,
+ "hand": {
+  "workers_right": 13,
+  "workers_wrong": 3,
+  "checker_right": 19
+ }
+}

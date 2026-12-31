@@ -1,0 +1,301 @@
+{
+ "run": "fae0f23a",
+ "batch": "5A",
+ "size": 5,
+ "setup": "T",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T09:42:06+00:00",
+ "seconds": 20.91,
+ "cost": 0.082654,
+ "failed": false,
+ "score": {
+  "planted": 4,
+  "found": 4,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "invoice": "INV-286803",
+   "line": 0,
+   "type": "tax",
+   "amount": 163.73,
+   "docs": [
+    "D012",
+    "D014"
+   ]
+  },
+  {
+   "invoice": "INV-900604",
+   "line": 1,
+   "type": "quantity",
+   "amount": 283.56,
+   "docs": [
+    "D010",
+    "D007"
+   ]
+  },
+  {
+   "invoice": "INV-900604",
+   "line": 4,
+   "type": "partial_delivery",
+   "amount": 2015.04,
+   "docs": [
+    "D010",
+    "D007",
+    "D002"
+   ]
+  },
+  {
+   "invoice": "INV-291802",
+   "line": 0,
+   "type": "no_order",
+   "amount": 5133.7,
+   "docs": [
+    "D004"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "step": "leader: split the work",
+   "start": 0.0,
+   "end": 3.69,
+   "cost": 0.009788,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 304,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 1686,
+     "webSearchRequests": 0,
+     "costUSD": 0.009788,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 235,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 1686,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 2495,
+   "system": "Run fae0f23a.\n{{rules rules.md}}\nYou lead a team of 2 workers and one checker. You split the work; you do not check documents yourself.",
+   "prompt": "Split these documents between 2 workers. Each worker sees only the documents you give them, so keep everything a worker needs together. A document may go to several workers.\nAnswer with one JSON object and nothing else: {\"workers\": [[\"D001\", ...], ...]}\n\nD001: receipt GR-834603, order PO-30003, dated 2026-09-12\nD002: receipt GR-498804, order PO-22004, dated 2026-09-20\nD003: order PO-47001, supplier Calder Packaging\nD004: invoice INV-291802, order PO-42002, dated 2026-10-09\nD005: invoice INV-225500, order PO-13000, dated 2026-10-04\nD006: receipt GR-717200, order PO-13000, dated 2026-10-01\nD007: order PO-22004, supplier Ostrava Fittings\nD008: invoice INV-596701, order PO-47001, dated 2026-10-13\nD009: order PO-13000, supplier Lumen Electric\nD010: invoice INV-900604, order PO-22004, dated 2026-09-23\nD011: receipt GR-981601, order PO-47001, dated 2026-10-10\nD012: invoice INV-286803, order PO-30003, dated 2026-09-15\nD013: receipt GR-834691, order PO-30003, dated 2026-09-14\nD014: order PO-30003, supplier Ostrava Fittings",
+   "answer": "{\"workers\": [[\"D014\", \"D001\", \"D013\", \"D012\", \"D007\", \"D002\", \"D010\"], [\"D003\", \"D011\", \"D008\", \"D009\", \"D006\", \"D005\", \"D004\"]]}"
+  },
+  {
+   "step": "worker 2",
+   "start": 3.69,
+   "end": 7.53,
+   "cost": 0.01625,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 345,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3199,
+     "webSearchRequests": 0,
+     "costUSD": 0.01625,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 287,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3199,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 2648,
+   "system": "Run fae0f23a.\n{{rules rules.md}}",
+   "prompt": "You are one worker in a team. Check every invoice in your share below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\n{{doc D003}}\n\n{{doc D011}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D006}}\n\n{{doc D005}}\n\n{{doc D004}}",
+   "answer": "{\"findings\": [{\"invoice\": \"INV-291802\", \"line\": 0, \"type\": \"no_order\", \"amount\": 5133.70, \"docs\": [\"D004\"]}]}"
+  },
+  {
+   "step": "worker 1",
+   "start": 3.69,
+   "end": 9.45,
+   "cost": 0.01802,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 662,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 2849,
+     "webSearchRequests": 0,
+     "costUSD": 0.01802,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 490,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 2849,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 4594,
+   "system": "Run fae0f23a.\n{{rules rules.md}}",
+   "prompt": "You are one worker in a team. Check every invoice in your share below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\n{{doc D014}}\n\n{{doc D001}}\n\n{{doc D013}}\n\n{{doc D012}}\n\n{{doc D007}}\n\n{{doc D002}}\n\n{{doc D010}}",
+   "answer": "{\"findings\": [{\"invoice\": \"INV-286803\", \"line\": 0, \"type\": \"tax\", \"amount\": 163.73, \"docs\": [\"D012\", \"D014\"]}, {\"invoice\": \"INV-900604\", \"line\": 1, \"type\": \"quantity\", \"amount\": 283.56, \"docs\": [\"D010\", \"D007\"]}, {\"invoice\": \"INV-900604\", \"line\": 4, \"type\": \"partial_delivery\", \"amount\": 2015.04, \"docs\": [\"D010\", \"D007\", \"D002\"]}]}"
+  },
+  {
+   "step": "checker",
+   "start": 9.45,
+   "end": 18.22,
+   "cost": 0.0298504,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1167,
+     "cacheReadInputTokens": 564,
+     "cacheCreationInputTokens": 4530,
+     "webSearchRequests": 0,
+     "costUSD": 0.0298504,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1128,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4530,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 7691,
+   "system": "Run fae0f23a.\n{{rules rules.md}}",
+   "prompt": "You are the checker in a team. Workers each saw only part of the documents and reported the findings below. Verify every finding against the documents and look for what the workers missed.\nAnswer with one JSON object and nothing else: {\"confirmed\": [\"F1\"], \"rejected\": [{\"id\": \"F2\", \"reason\": \"...\"}], \"added\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}]}\n\nFindings:\n{\"id\": \"F1\", \"worker\": 1, \"invoice\": \"INV-286803\", \"line\": 0, \"type\": \"tax\", \"amount\": 163.73, \"docs\": [\"D012\", \"D014\"]}\n{\"id\": \"F2\", \"worker\": 1, \"invoice\": \"INV-900604\", \"line\": 1, \"type\": \"quantity\", \"amount\": 283.56, \"docs\": [\"D010\", \"D007\"]}\n{\"id\": \"F3\", \"worker\": 1, \"invoice\": \"INV-900604\", \"line\": 4, \"type\": \"partial_delivery\", \"amount\": 2015.04, \"docs\": [\"D010\", \"D007\", \"D002\"]}\n{\"id\": \"F4\", \"worker\": 2, \"invoice\": \"INV-291802\", \"line\": 0, \"type\": \"no_order\", \"amount\": 5133.7, \"docs\": [\"D004\"]}\n\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}",
+   "answer": "{\"confirmed\": [\"F1\", \"F2\", \"F3\", \"F4\"], \"rejected\": [], \"added\": []}"
+  },
+  {
+   "step": "leader: final list",
+   "start": 18.22,
+   "end": 20.91,
+   "cost": 0.008746,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 221,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 1633,
+     "webSearchRequests": 0,
+     "costUSD": 0.008746,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 0,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 1633,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 1677,
+   "system": "Run fae0f23a.\n{{rules rules.md}}\nYou lead a team of 2 workers and one checker.",
+   "prompt": "Your workers and your checker have finished. Write the final list of discrepancies for the owner.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\nWorkers' findings:\n{\"id\": \"F1\", \"worker\": 1, \"invoice\": \"INV-286803\", \"line\": 0, \"type\": \"tax\", \"amount\": 163.73, \"docs\": [\"D012\", \"D014\"]}\n{\"id\": \"F2\", \"worker\": 1, \"invoice\": \"INV-900604\", \"line\": 1, \"type\": \"quantity\", \"amount\": 283.56, \"docs\": [\"D010\", \"D007\"]}\n{\"id\": \"F3\", \"worker\": 1, \"invoice\": \"INV-900604\", \"line\": 4, \"type\": \"partial_delivery\", \"amount\": 2015.04, \"docs\": [\"D010\", \"D007\", \"D002\"]}\n{\"id\": \"F4\", \"worker\": 2, \"invoice\": \"INV-291802\", \"line\": 0, \"type\": \"no_order\", \"amount\": 5133.7, \"docs\": [\"D004\"]}\n\n\nChecker's report:\n{\"confirmed\": [\"F1\", \"F2\", \"F3\", \"F4\"], \"rejected\": [], \"added\": []}",
+   "answer": "{\"findings\": [{\"invoice\": \"INV-286803\", \"line\": 0, \"type\": \"tax\", \"amount\": 163.73, \"docs\": [\"D012\", \"D014\"]}, {\"invoice\": \"INV-900604\", \"line\": 1, \"type\": \"quantity\", \"amount\": 283.56, \"docs\": [\"D010\", \"D007\"]}, {\"invoice\": \"INV-900604\", \"line\": 4, \"type\": \"partial_delivery\", \"amount\": 2015.04, \"docs\": [\"D010\", \"D007\", \"D002\"]}, {\"invoice\": \"INV-291802\", \"line\": 0, \"type\": \"no_order\", \"amount\": 5133.70, \"docs\": [\"D004\"]}]}"
+  }
+ ],
+ "relay": {
+  "workers": 2,
+  "shares": [
+   [
+    "D014",
+    "D001",
+    "D013",
+    "D012",
+    "D007",
+    "D002",
+    "D010"
+   ],
+   [
+    "D003",
+    "D011",
+    "D008",
+    "D009",
+    "D006",
+    "D005",
+    "D004"
+   ]
+  ],
+  "listed": [
+   {
+    "id": "F1",
+    "worker": 1,
+    "invoice": "INV-286803",
+    "line": 0,
+    "type": "tax",
+    "amount": 163.73,
+    "docs": [
+     "D012",
+     "D014"
+    ]
+   },
+   {
+    "id": "F2",
+    "worker": 1,
+    "invoice": "INV-900604",
+    "line": 1,
+    "type": "quantity",
+    "amount": 283.56,
+    "docs": [
+     "D010",
+     "D007"
+    ]
+   },
+   {
+    "id": "F3",
+    "worker": 1,
+    "invoice": "INV-900604",
+    "line": 4,
+    "type": "partial_delivery",
+    "amount": 2015.04,
+    "docs": [
+     "D010",
+     "D007",
+     "D002"
+    ]
+   },
+   {
+    "id": "F4",
+    "worker": 2,
+    "invoice": "INV-291802",
+    "line": 0,
+    "type": "no_order",
+    "amount": 5133.7,
+    "docs": [
+     "D004"
+    ]
+   }
+  ],
+  "silent": [],
+  "rejected": [],
+  "added": []
+ },
+ "unassigned": [],
+ "lost_between_agents": [],
+ "stopped": false,
+ "hand": {
+  "workers_right": 4,
+  "workers_wrong": 0,
+  "checker_right": 4
+ }
+}

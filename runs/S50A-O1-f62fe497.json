@@ -1,0 +1,153 @@
+{
+ "run": "f62fe497",
+ "batch": "S50A",
+ "size": 50,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T10:03:02+00:00",
+ "seconds": 11.16,
+ "cost": 0.031388,
+ "failed": false,
+ "score": {
+  "planted": 19,
+  "found": 19,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "item": "glass jar",
+   "place": "North",
+   "qty": 9
+  },
+  {
+   "item": "oak shelf",
+   "place": "North",
+   "qty": 1
+  },
+  {
+   "item": "desk lamp",
+   "place": "North",
+   "qty": 5
+  },
+  {
+   "item": "door mat",
+   "place": "North",
+   "qty": 28
+  },
+  {
+   "item": "steel tray",
+   "place": "North",
+   "qty": 7
+  },
+  {
+   "item": "desk lamp",
+   "place": "South",
+   "qty": 4
+  },
+  {
+   "item": "wall hook",
+   "place": "South",
+   "qty": 1
+  },
+  {
+   "item": "door mat",
+   "place": "South",
+   "qty": 4
+  },
+  {
+   "item": "glass jar",
+   "place": "South",
+   "qty": 39
+  },
+  {
+   "item": "door mat",
+   "place": "Dock",
+   "qty": 15
+  },
+  {
+   "item": "wall hook",
+   "place": "Dock",
+   "qty": 49
+  },
+  {
+   "item": "desk lamp",
+   "place": "Dock",
+   "qty": 4
+  },
+  {
+   "item": "glass jar",
+   "place": "Dock",
+   "qty": 36
+  },
+  {
+   "item": "steel tray",
+   "place": "Dock",
+   "qty": 1
+  },
+  {
+   "item": "desk lamp",
+   "place": "Shop",
+   "qty": 20
+  },
+  {
+   "item": "oak shelf",
+   "place": "Shop",
+   "qty": 24
+  },
+  {
+   "item": "door mat",
+   "place": "Shop",
+   "qty": 5
+  },
+  {
+   "item": "steel tray",
+   "place": "Shop",
+   "qty": 93
+  },
+  {
+   "item": "wall hook",
+   "place": "Shop",
+   "qty": 14
+  }
+ ],
+ "calls": [
+  {
+   "step": "check everything",
+   "start": 0.02,
+   "end": 11.16,
+   "cost": 0.031388,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1796,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 3356,
+     "webSearchRequests": 0,
+     "costUSD": 0.031388,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1309,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 3356,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 9787,
+   "system": "Run f62fe497.\n{{rules rules_stock.md}}",
+   "prompt": "Work out the final stock from the documents below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"item\": \"...\", \"place\": \"...\", \"qty\": 0}, ...]}\n\n{{doc D000}}\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}\n\n{{doc D015}}\n\n{{doc D016}}\n\n{{doc D017}}\n\n{{doc D018}}\n\n{{doc D019}}\n\n{{doc D020}}\n\n{{doc D021}}\n\n{{doc D022}}\n\n{{doc D023}}\n\n{{doc D024}}\n\n{{doc D025}}\n\n{{doc D026}}\n\n{{doc D027}}\n\n{{doc D028}}\n\n{{doc D029}}\n\n{{doc D030}}\n\n{{doc D031}}\n\n{{doc D032}}\n\n{{doc D033}}\n\n{{doc D034}}\n\n{{doc D035}}\n\n{{doc D036}}\n\n{{doc D037}}\n\n{{doc D038}}\n\n{{doc D039}}\n\n{{doc D040}}\n\n{{doc D041}}\n\n{{doc D042}}\n\n{{doc D043}}\n\n{{doc D044}}\n\n{{doc D045}}\n\n{{doc D046}}\n\n{{doc D047}}\n\n{{doc D048}}\n\n{{doc D049}}\n\n{{doc D050}}",
+   "answer": "{\"findings\": [{\"item\": \"glass jar\", \"place\": \"North\", \"qty\": 9}, {\"item\": \"oak shelf\", \"place\": \"North\", \"qty\": 1}, {\"item\": \"desk lamp\", \"place\": \"North\", \"qty\": 5}, {\"item\": \"door mat\", \"place\": \"North\", \"qty\": 28}, {\"item\": \"steel tray\", \"place\": \"North\", \"qty\": 7}, {\"item\": \"desk lamp\", \"place\": \"South\", \"qty\": 4}, {\"item\": \"wall hook\", \"place\": \"South\", \"qty\": 1}, {\"item\": \"door mat\", \"place\": \"South\", \"qty\": 4}, {\"item\": \"glass jar\", \"place\": \"South\", \"qty\": 39}, {\"item\": \"door mat\", \"place\": \"Dock\", \"qty\": 15}, {\"item\": \"wall hook\", \"place\": \"Dock\", \"qty\": 49}, {\"item\": \"desk lamp\", \"place\": \"Dock\", \"qty\": 4}, {\"item\": \"glass jar\", \"place\": \"Dock\", \"qty\": 36}, {\"item\": \"steel tray\", \"place\": \"Dock\", \"qty\": 1}, {\"item\": \"desk lamp\", \"place\": \"Shop\", \"qty\": 20}, {\"item\": \"oak shelf\", \"place\": \"Shop\", \"qty\": 24}, {\"item\": \"door mat\", \"place\": \"Shop\", \"qty\": 5}, {\"item\": \"steel tray\", \"place\": \"Shop\", \"qty\": 93}, {\"item\": \"wall hook\", \"place\": \"Shop\", \"qty\": 14}]}"
+  }
+ ],
+ "stopped": false
+}

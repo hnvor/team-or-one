@@ -1,0 +1,99 @@
+{
+ "run": "77ada611",
+ "batch": "5A",
+ "size": 5,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T09:41:45+00:00",
+ "seconds": 7.9,
+ "cost": 0.029926,
+ "failed": false,
+ "score": {
+  "planted": 4,
+  "found": 4,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "invoice": "INV-291802",
+   "line": 0,
+   "type": "no_order",
+   "amount": 5133.7,
+   "docs": [
+    "D004"
+   ]
+  },
+  {
+   "invoice": "INV-900604",
+   "line": 1,
+   "type": "quantity",
+   "amount": 283.56,
+   "docs": [
+    "D010",
+    "D007",
+    "D002"
+   ]
+  },
+  {
+   "invoice": "INV-900604",
+   "line": 4,
+   "type": "partial_delivery",
+   "amount": 2015.04,
+   "docs": [
+    "D010",
+    "D007",
+    "D002"
+   ]
+  },
+  {
+   "invoice": "INV-286803",
+   "line": 0,
+   "type": "tax",
+   "amount": 163.73,
+   "docs": [
+    "D012",
+    "D014"
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "step": "check everything",
+   "start": 0.0,
+   "end": 7.9,
+   "cost": 0.029926,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1093,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 4748,
+     "webSearchRequests": 0,
+     "costUSD": 0.029926,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 868,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 4748,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 6942,
+   "system": "Run 77ada611.\n{{rules rules.md}}",
+   "prompt": "Check every invoice below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"invoice\": \"INV-...\", \"line\": 0, \"type\": \"...\", \"amount\": 0.00, \"docs\": [\"D001\"]}, ...]}\n\n{{doc D001}}\n\n{{doc D002}}\n\n{{doc D003}}\n\n{{doc D004}}\n\n{{doc D005}}\n\n{{doc D006}}\n\n{{doc D007}}\n\n{{doc D008}}\n\n{{doc D009}}\n\n{{doc D010}}\n\n{{doc D011}}\n\n{{doc D012}}\n\n{{doc D013}}\n\n{{doc D014}}",
+   "answer": "{\"findings\": [{\"invoice\": \"INV-291802\", \"line\": 0, \"type\": \"no_order\", \"amount\": 5133.70, \"docs\": [\"D004\"]}, {\"invoice\": \"INV-900604\", \"line\": 1, \"type\": \"quantity\", \"amount\": 283.56, \"docs\": [\"D010\", \"D007\", \"D002\"]}, {\"invoice\": \"INV-900604\", \"line\": 4, \"type\": \"partial_delivery\", \"amount\": 2015.04, \"docs\": [\"D010\", \"D007\", \"D002\"]}, {\"invoice\": \"INV-286803\", \"line\": 0, \"type\": \"tax\", \"amount\": 163.73, \"docs\": [\"D012\", \"D014\"]}]}"
+  }
+ ],
+ "stopped": false
+}

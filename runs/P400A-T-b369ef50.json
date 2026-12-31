@@ -1,0 +1,2295 @@
+{
+ "run": "b369ef50",
+ "batch": "P400A",
+ "size": 400,
+ "setup": "T",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T10:00:31+00:00",
+ "seconds": 102.06,
+ "cost": 0.504528,
+ "failed": false,
+ "score": {
+  "planted": 160,
+  "found": 160,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "a": "R001",
+   "b": "R103"
+  },
+  {
+   "a": "R103",
+   "b": "R131"
+  },
+  {
+   "a": "R001",
+   "b": "R131"
+  },
+  {
+   "a": "R057",
+   "b": "R224"
+  },
+  {
+   "a": "R182",
+   "b": "R224"
+  },
+  {
+   "a": "R057",
+   "b": "R182"
+  },
+  {
+   "a": "R228",
+   "b": "R344"
+  },
+  {
+   "a": "R270",
+   "b": "R309"
+  },
+  {
+   "a": "R003",
+   "b": "R230"
+  },
+  {
+   "a": "R031",
+   "b": "R225"
+  },
+  {
+   "a": "R091",
+   "b": "R128"
+  },
+  {
+   "a": "R113",
+   "b": "R306"
+  },
+  {
+   "a": "R171",
+   "b": "R306"
+  },
+  {
+   "a": "R113",
+   "b": "R171"
+  },
+  {
+   "a": "R164",
+   "b": "R246"
+  },
+  {
+   "a": "R004",
+   "b": "R159"
+  },
+  {
+   "a": "R004",
+   "b": "R289"
+  },
+  {
+   "a": "R159",
+   "b": "R289"
+  },
+  {
+   "a": "R005",
+   "b": "R186"
+  },
+  {
+   "a": "R180",
+   "b": "R186"
+  },
+  {
+   "a": "R005",
+   "b": "R180"
+  },
+  {
+   "a": "R047",
+   "b": "R194"
+  },
+  {
+   "a": "R076",
+   "b": "R241"
+  },
+  {
+   "a": "R241",
+   "b": "R243"
+  },
+  {
+   "a": "R076",
+   "b": "R243"
+  },
+  {
+   "a": "R088",
+   "b": "R218"
+  },
+  {
+   "a": "R266",
+   "b": "R372"
+  },
+  {
+   "a": "R018",
+   "b": "R075"
+  },
+  {
+   "a": "R097",
+   "b": "R199"
+  },
+  {
+   "a": "R168",
+   "b": "R187"
+  },
+  {
+   "a": "R187",
+   "b": "R392"
+  },
+  {
+   "a": "R168",
+   "b": "R392"
+  },
+  {
+   "a": "R028",
+   "b": "R238"
+  },
+  {
+   "a": "R045",
+   "b": "R238"
+  },
+  {
+   "a": "R028",
+   "b": "R045"
+  },
+  {
+   "a": "R132",
+   "b": "R158"
+  },
+  {
+   "a": "R010",
+   "b": "R053"
+  },
+  {
+   "a": "R007",
+   "b": "R281"
+  },
+  {
+   "a": "R014",
+   "b": "R380"
+  },
+  {
+   "a": "R369",
+   "b": "R380"
+  },
+  {
+   "a": "R014",
+   "b": "R369"
+  },
+  {
+   "a": "R008",
+   "b": "R353"
+  },
+  {
+   "a": "R017",
+   "b": "R191"
+  },
+  {
+   "a": "R017",
+   "b": "R229"
+  },
+  {
+   "a": "R191",
+   "b": "R229"
+  },
+  {
+   "a": "R213",
+   "b": "R351"
+  },
+  {
+   "a": "R009",
+   "b": "R019"
+  },
+  {
+   "a": "R019",
+   "b": "R248"
+  },
+  {
+   "a": "R009",
+   "b": "R248"
+  },
+  {
+   "a": "R135",
+   "b": "R339"
+  },
+  {
+   "a": "R285",
+   "b": "R374"
+  },
+  {
+   "a": "R011",
+   "b": "R279"
+  },
+  {
+   "a": "R124",
+   "b": "R350"
+  },
+  {
+   "a": "R133",
+   "b": "R209"
+  },
+  {
+   "a": "R209",
+   "b": "R358"
+  },
+  {
+   "a": "R133",
+   "b": "R358"
+  },
+  {
+   "a": "R032",
+   "b": "R363"
+  },
+  {
+   "a": "R032",
+   "b": "R375"
+  },
+  {
+   "a": "R363",
+   "b": "R375"
+  },
+  {
+   "a": "R072",
+   "b": "R284"
+  },
+  {
+   "a": "R284",
+   "b": "R286"
+  },
+  {
+   "a": "R072",
+   "b": "R286"
+  },
+  {
+   "a": "R026",
+   "b": "R100"
+  },
+  {
+   "a": "R046",
+   "b": "R120"
+  },
+  {
+   "a": "R120",
+   "b": "R216"
+  },
+  {
+   "a": "R046",
+   "b": "R216"
+  },
+  {
+   "a": "R146",
+   "b": "R178"
+  },
+  {
+   "a": "R259",
+   "b": "R337"
+  },
+  {
+   "a": "R063",
+   "b": "R261"
+  },
+  {
+   "a": "R063",
+   "b": "R292"
+  },
+  {
+   "a": "R261",
+   "b": "R292"
+  },
+  {
+   "a": "R163",
+   "b": "R250"
+  },
+  {
+   "a": "R163",
+   "b": "R391"
+  },
+  {
+   "a": "R250",
+   "b": "R391"
+  },
+  {
+   "a": "R051",
+   "b": "R116"
+  },
+  {
+   "a": "R232",
+   "b": "R290"
+  },
+  {
+   "a": "R067",
+   "b": "R390"
+  },
+  {
+   "a": "R249",
+   "b": "R315"
+  },
+  {
+   "a": "R315",
+   "b": "R373"
+  },
+  {
+   "a": "R249",
+   "b": "R373"
+  },
+  {
+   "a": "R022",
+   "b": "R361"
+  },
+  {
+   "a": "R268",
+   "b": "R361"
+  },
+  {
+   "a": "R022",
+   "b": "R268"
+  },
+  {
+   "a": "R041",
+   "b": "R237"
+  },
+  {
+   "a": "R110",
+   "b": "R192"
+  },
+  {
+   "a": "R192",
+   "b": "R388"
+  },
+  {
+   "a": "R110",
+   "b": "R388"
+  },
+  {
+   "a": "R134",
+   "b": "R152"
+  },
+  {
+   "a": "R043",
+   "b": "R073"
+  },
+  {
+   "a": "R043",
+   "b": "R367"
+  },
+  {
+   "a": "R073",
+   "b": "R367"
+  },
+  {
+   "a": "R220",
+   "b": "R320"
+  },
+  {
+   "a": "R318",
+   "b": "R320"
+  },
+  {
+   "a": "R220",
+   "b": "R318"
+  },
+  {
+   "a": "R027",
+   "b": "R400"
+  },
+  {
+   "a": "R280",
+   "b": "R400"
+  },
+  {
+   "a": "R027",
+   "b": "R280"
+  },
+  {
+   "a": "R104",
+   "b": "R267"
+  },
+  {
+   "a": "R157",
+   "b": "R267"
+  },
+  {
+   "a": "R104",
+   "b": "R157"
+  },
+  {
+   "a": "R174",
+   "b": "R349"
+  },
+  {
+   "a": "R077",
+   "b": "R092"
+  },
+  {
+   "a": "R049",
+   "b": "R065"
+  },
+  {
+   "a": "R098",
+   "b": "R398"
+  },
+  {
+   "a": "R162",
+   "b": "R371"
+  },
+  {
+   "a": "R094",
+   "b": "R206"
+  },
+  {
+   "a": "R206",
+   "b": "R242"
+  },
+  {
+   "a": "R094",
+   "b": "R242"
+  },
+  {
+   "a": "R185",
+   "b": "R346"
+  },
+  {
+   "a": "R129",
+   "b": "R378"
+  },
+  {
+   "a": "R036",
+   "b": "R258"
+  },
+  {
+   "a": "R048",
+   "b": "R365"
+  },
+  {
+   "a": "R107",
+   "b": "R386"
+  },
+  {
+   "a": "R342",
+   "b": "R386"
+  },
+  {
+   "a": "R107",
+   "b": "R342"
+  },
+  {
+   "a": "R130",
+   "b": "R389"
+  },
+  {
+   "a": "R170",
+   "b": "R301"
+  },
+  {
+   "a": "R038",
+   "b": "R155"
+  },
+  {
+   "a": "R155",
+   "b": "R254"
+  },
+  {
+   "a": "R038",
+   "b": "R254"
+  },
+  {
+   "a": "R054",
+   "b": "R166"
+  },
+  {
+   "a": "R251",
+   "b": "R271"
+  },
+  {
+   "a": "R039",
+   "b": "R308"
+  },
+  {
+   "a": "R122",
+   "b": "R308"
+  },
+  {
+   "a": "R039",
+   "b": "R122"
+  },
+  {
+   "a": "R190",
+   "b": "R200"
+  },
+  {
+   "a": "R099",
+   "b": "R142"
+  },
+  {
+   "a": "R055",
+   "b": "R142"
+  },
+  {
+   "a": "R055",
+   "b": "R099"
+  },
+  {
+   "a": "R145",
+   "b": "R385"
+  },
+  {
+   "a": "R210",
+   "b": "R257"
+  },
+  {
+   "a": "R210",
+   "b": "R333"
+  },
+  {
+   "a": "R257",
+   "b": "R333"
+  },
+  {
+   "a": "R002",
+   "b": "R274"
+  },
+  {
+   "a": "R080",
+   "b": "R252"
+  },
+  {
+   "a": "R074",
+   "b": "R197"
+  },
+  {
+   "a": "R197",
+   "b": "R340"
+  },
+  {
+   "a": "R074",
+   "b": "R340"
+  },
+  {
+   "a": "R095",
+   "b": "R341"
+  },
+  {
+   "a": "R136",
+   "b": "R379"
+  },
+  {
+   "a": "R149",
+   "b": "R307"
+  },
+  {
+   "a": "R167",
+   "b": "R355"
+  },
+  {
+   "a": "R169",
+   "b": "R355"
+  },
+  {
+   "a": "R167",
+   "b": "R169"
+  },
+  {
+   "a": "R062",
+   "b": "R144"
+  },
+  {
+   "a": "R062",
+   "b": "R147"
+  },
+  {
+   "a": "R144",
+   "b": "R147"
+  },
+  {
+   "a": "R179",
+   "b": "R298"
+  },
+  {
+   "a": "R297",
+   "b": "R343"
+  },
+  {
+   "a": "R064",
+   "b": "R330"
+  },
+  {
+   "a": "R265",
+   "b": "R357"
+  },
+  {
+   "a": "R089",
+   "b": "R272"
+  },
+  {
+   "a": "R328",
+   "b": "R396"
+  },
+  {
+   "a": "R300",
+   "b": "R314"
+  },
+  {
+   "a": "R087",
+   "b": "R233"
+  },
+  {
+   "a": "R090",
+   "b": "R188"
+  },
+  {
+   "a": "R123",
+   "b": "R127"
+  },
+  {
+   "a": "R123",
+   "b": "R138"
+  },
+  {
+   "a": "R127",
+   "b": "R138"
+  },
+  {
+   "a": "R153",
+   "b": "R226"
+  }
+ ],
+ "calls": [
+  {
+   "step": "leader: split the work",
+   "start": 0.0,
+   "end": 20.89,
+   "cost": 0.06134599999999999,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 3613,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 6303,
+     "webSearchRequests": 0,
+     "costUSD": 0.06134599999999999,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1992,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 6303,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 19903,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}\nYou lead a team of 5 workers and one checker. You split the work; you do not check documents yourself.",
+   "prompt": "Split these documents between 5 workers. Each worker sees only the documents you give them, so keep everything a worker needs together. A document may go to several workers.\nYou may give each worker a short note on what to cover.\nAnswer with one JSON object and nothing else: {\"workers\": [[\"R001\", ...], ...], \"notes\": [\"note for worker 1\", ...]}\n\nR001 | Larsen, Margaret\nR002 | Mike Nowak\nR003 | Jen Keller\nR004 | Elizabeth Dubois\nR005 | Thomas Dubois\nR006 | Brandt, Susan\nR007 | Margaret Byrne\nR008 | Petrov, Andrew\nR009 | Jennifer Lindqvist\nR010 | Byrne, Maggie\nR011 | Andrew Adnersen\nR012 | Moreau, Nicholas\nR013 | Popescu, Margaret\nR014 | Patricia Byrne\nR015 | Mike Schneider\nR016 | Jen Popescu\nR017 | Nick Petrov\nR018 | Nicholas Brandt\nR019 | Jen Lindqvist\nR020 | Daniel Hughes\nR021 | Moreau, Joanna\nR022 | Michael Simmons\nR023 | Christopher Schneider\nR024 | Victoria Simmons\nR025 | Maggie Carver\nR026 | Jennifer Popescu\nR027 | Müller, William\nR028 | Katherine Ionescu\nR029 | Petrov, Greg\nR030 | Thomas Santos\nR031 | Samuel Keller\nR032 | Becky Moreau\nR033 | William Dvořák\nR034 | Margaret Ferreira\nR035 | Patricia Ferreira\nR036 | Weber, Michael\nR037 | Bob Nowak\nR038 | Patricia Fischer\nR039 | Jennifer Kovács\nR040 | Rebecca Kovács\nR041 | Patricia Simmons\nR042 | Keller, Joanna\nR043 | Katherine Carver\nR044 | Patricia Larsen\nR045 | Kate Ionescu\nR046 | Gregory Popescu\nR047 | Dubois, Margaret\nR048 | Gregory Weber\nR049 | M. Santos\nR050 | William Ferreira\nR051 | Michael Schneider\nR052 | Margaret Dubois\nR053 | Margaret Byrne\nR054 | Michael Fischer\nR055 | Elizabeth Marchetti\nR056 | Christopher Andersen\nR057 | Elizabeth Larsen\nR058 | Gregory Horváth\nR059 | Rebecca Ionescu\nR060 | Gregory Santos\nR061 | Daniel Marchetti\nR062 | Alex Vasile\nR063 | Victoria Costa\nR064 | William Rossi\nR065 | Michael Santos\nR066 | Andy Popescu\nR067 | Elizabeth Hughes\nR068 | Gregory Horváth\nR069 | Victoria Larsen\nR070 | Robert Moreau\nR071 | Rebecca Popescu\nR072 | Robert Moreau\nR073 | Katherine Carver\nR074 | Katherine Novák\nR075 | Nicholas Brandt\nR076 | Pat Dubois\nR077 | Thomas Santos\nR078 | Michael Dubois\nR079 | Nick Costa\nR080 | Nowak, Margaret\nR081 | Becky Nowak\nR082 | Vasile, Jennifer\nR083 | Müller, Andrew\nR084 | Dubois, Margaret\nR085 | Kovács, Christopher\nR086 | Daniel Keller\nR087 | Daniel O'Brien\nR088 | J. Dubois\nR089 | Horváth, Susan\nR090 | Samuel O'Brien\nR091 | Joanna Keller\nR092 | Santos, Thomas\nR093 | Daniel Andersen\nR094 | Jen Ferreira\nR095 | Elizabeth Novak\nR096 | Sam Jansen\nR097 | Brandt, Elizabeth\nR098 | Gregory Santos\nR099 | Elizabeth Marchetti\nR100 | Jennifer Popescu\nR101 | Christopher O'Brien\nR102 | Elizabeth Moreau\nR103 | Margaret Larsen\nR104 | Jennifer Müller\nR105 | Kate Carver\nR106 | Asia Petrov\nR107 | Daniel Weber\nR108 | Santos, Daniel\nR109 | Nick Ferreira\nR110 | Simmons, Nicholas\nR111 | Joanna Whitlock\nR112 | Gregory Keller\nR113 | Susan Keller\nR114 | Elizabeth Horváth\nR115 | Elizabeth Horváth\nR116 | M. Schneider\nR117 | Andy Jansen\nR118 | Petrov, Alexander\nR119 | Popescu, Robert\nR120 | Gregory Popescu\nR121 | Andy Kovács\nR122 | Jennifer Kovács\nR123 | O'Brien, Jen\nR124 | Jennifer Andersen\nR125 | Brandt, Susan\nR126 | Larsen, Jennifer\nR127 | O'Brien, Jennifer\nR128 | Keller, Joanna\nR129 | Nicholas Ferreira\nR130 | Victoria Weber\nR131 | Larsen, Margaret\nR132 | Michael Ionescu\nR133 | Becky Andersen\nR134 | Gregory Simmons\nR135 | Katherine Lindqvist\nR136 | Michael Novák\nR137 | Alexander Nowak\nR138 | Jennifer O'Brien\nR139 | Becky Fischer\nR140 | Thomas Santos\nR141 | Rebecca Larsen\nR142 | Liz Marchetti\nR143 | Nicholas Horváth\nR144 | Vasile, Alexander\nR145 | Daniel Marchetti\nR146 | Thomas Popescu\nR147 | Alexander Vasile\nR148 | Rebecca Simmons\nR149 | Joanna Novák\nR150 | Gregory Jansen\nR151 | Margaret Ferreira\nR152 | Greg Simmons\nR153 | M. Whitlock\nR154 | Byrne, Patricia\nR155 | Patricia Fischer\nR156 | Thomas Ferreira\nR157 | Jennifer Müller\nR158 | Mike Ionescu\nR159 | Elizabeth Dubois\nR160 | Alexander Byrne\nR161 | Gregory Keller\nR162 | Andrew Ferreira\nR163 | Becky Costa\nR164 | Christopher Keller\nR165 | Chris Müller\nR166 | Mike Fischer\nR167 | Patricia Novák\nR168 | Elizabeth Brandt\nR169 | Patricia Novák\nR170 | Jen Weber\nR171 | Keller, Susan\nR172 | Alexander O'Brien\nR173 | Jennifer Rossi\nR174 | Jennifer Müller\nR175 | Sue Santos\nR176 | Hughes, Joanna\nR177 | Ionescu, Maggie\nR178 | Thomas Popescu\nR179 | Andrew Vasile\nR180 | Tom Dubois\nR181 | Sam Weber\nR182 | Elizabeth Larsen\nR183 | Margaret Schneider\nR184 | Christopher Simmons\nR185 | Nick Ferreira\nR186 | Thomas Dubois\nR187 | Brandt, Elizabeth\nR188 | S. O'Brien\nR189 | Schneider, Robert\nR190 | Christopher Kovács\nR191 | Petrov, Nicholas\nR192 | Nicholas Simmons\nR193 | Thomas Petrov\nR194 | Dubois, Margaret\nR195 | Alex Fischer\nR196 | Novák, Samuel\nR197 | Kate Novák\nR198 | Andrew Lindqvist\nR199 | Elizabeth Brandt\nR200 | Kovács, C.\nR201 | Nowak, Margaret\nR202 | Dvořák, Christopher\nR203 | O'Brien, Mike\nR204 | Sue Ionescu\nR205 | Michael Keller\nR206 | Jen Ferreira\nR207 | Daniel Byrne\nR208 | Joanna Whitlock\nR209 | Rebecca Andersen\nR210 | Andy Marchetti\nR211 | Thomas O'Brien\nR212 | Daniel Ferreira\nR213 | Jennifer Petrov\nR214 | Rossi, Thomas\nR215 | Rebecca Weber\nR216 | Greg Popescu\nR217 | Gregory Brandt\nR218 | Joanna Dubois\nR219 | Thomas Simmons\nR220 | Carver, Jennifer\nR221 | Christopher Marchetti\nR222 | Susan O'Brien\nR223 | Christopher O'Brien\nR224 | Elizabeth Larsen\nR225 | Samuel Keller\nR226 | Michael Whitlock\nR227 | Christopher Schneider\nR228 | Daniel Larsen\nR229 | Nicholas Petrov\nR230 | Jennifer Keller\nR231 | Victoria Dubois\nR232 | Thomas Schneider\nR233 | Daniel O'Brien\nR234 | Patricia Larsen\nR235 | Asia Weber\nR236 | Nick Hughes\nR237 | Patricia Simmons\nR238 | Katherine Ionescu\nR239 | Samuel Simmons\nR240 | Rebecca Nowak\nR241 | Patricia Dubois\nR242 | Jennifer Ferreira\nR243 | Patricia Dubois\nR244 | Bob Hughes\nR245 | Jansen, Samuel\nR246 | Christopher Keller\nR247 | Santos, Kate\nR248 | Lindqvist, Jennifer\nR249 | Hughes, Gregory\nR250 | Rebecca Costa\nR251 | Fischer, Gregory\nR252 | Margaret Nowak\nR253 | Gregory Horváth\nR254 | Patricia Fischer\nR255 | Katherine Ferreira\nR256 | Christopher Kovács\nR257 | Andrew Marchetti\nR258 | Weber, Michael\nR259 | Nicholas Popescu\nR260 | Margaret Dubois\nR261 | Costa, Victoria\nR262 | Larsen, Pat\nR263 | Alex Dvořák\nR264 | William Ferreira\nR265 | Jennifer Rossi\nR266 | Michael Dubois\nR267 | Jennifer Müller\nR268 | Michael Simmons\nR269 | Daniel Marchetti\nR270 | Andrew Larsen\nR271 | Gregory Fischer\nR272 | Susan Horváth\nR273 | Sam Simmons\nR274 | Michael Nowak\nR275 | William Kovács\nR276 | Daniel Larsen\nR277 | Alexander Nowak\nR278 | Asia Ionescu\nR279 | Andersen, Andrew\nR280 | William Müller\nR281 | Byrne, Margaret\nR282 | Alexander Schneider\nR283 | Andersen, Christopher\nR284 | Robert Moreau\nR285 | Alexander Lindqvist\nR286 | Moreau, Robert\nR287 | Gregory Moreau\nR288 | Schneider, Christopher\nR289 | Dubois, Elizabeth\nR290 | Thomas Schneider\nR291 | Gregory Santos\nR292 | Victoria Costa\nR293 | Tom Horváth\nR294 | Gregory Dvořák\nR295 | Alexander Rossi\nR296 | Alexander Andersen\nR297 | William Vasile\nR298 | Andrew Vasile\nR299 | William Dvořák\nR300 | Rebecca Jansen\nR301 | Jennifer Weber\nR302 | Jansen, Jennifer\nR303 | Keller, Victoria\nR304 | Patricia Hughes\nR305 | Nicholas Horváth\nR306 | Sue Keller\nR307 | Joanna Novak\nR308 | Kovács, Jen\nR309 | Andrew Larsen\nR310 | Whitlock, Margaret\nR311 | Patricia Andersen\nR312 | Samuel Hughes\nR313 | William Kovács\nR314 | Rebecca Jansen\nR315 | Gregory Hughes\nR316 | Michael Moreau\nR317 | Daniel Whitlock\nR318 | Jennifer Carver\nR319 | Susan Simmons\nR320 | Carver, Jennifer\nR321 | Jennifer Carver\nR322 | Pat Brandt\nR323 | Fischer, Samuel\nR324 | Nicholas Dvořák\nR325 | Jansen, Nicholas\nR326 | Patricia Schneider\nR327 | Nowak, Elizabeth\nR328 | Susan Horváth\nR329 | Greg Popescu\nR330 | William Rossi\nR331 | Victoria Schneider\nR332 | Victoria Whitlock\nR333 | Andrew Marchetti\nR334 | Michael Dubois\nR335 | Fischer, Nicholas\nR336 | Rebecca Kovács\nR337 | Nick Popescu\nR338 | William Vasile\nR339 | Katherine Lindqvist\nR340 | Kate Novák\nR341 | Novák, Elizabeth\nR342 | Daniel Weber\nR343 | Vasile, William\nR344 | Daniel Larsen\nR345 | Andrew Jansen\nR346 | Nicholas Ferreira\nR347 | Susan Moreau\nR348 | Patricia Byrne\nR349 | Jennifer Müller\nR350 | Jennifer Andersen\nR351 | Jennifer Petrov\nR352 | Horváth, Nicholas\nR353 | Petrov, Andrew\nR354 | Alexander Carver\nR355 | Patricia Novák\nR356 | Jansen, Andrew\nR357 | Jennifer Rossi\nR358 | Andersen, Rebecca\nR359 | Nicholas Rossi\nR360 | Andrew Lindqvist\nR361 | Michael Simmons\nR362 | Horváth, Victoria\nR363 | Moreau, Rebecca\nR364 | Nicholas Horváth\nR365 | Greg Weber\nR366 | Nicholas Simmons\nR367 | Carver, Katherine\nR368 | William Hughes\nR369 | Patricia Byrne\nR370 | Fischer, Susan\nR371 | Andrew Ferreira\nR372 | Michael Dubois\nR373 | Gregory Hughes\nR374 | Alexander Lindqvist\nR375 | Rebecca Moreau\nR376 | Popescu, Jennifer\nR377 | Andrew Dvořák\nR378 | Nicholas Ferreira\nR379 | Mike Novák\nR380 | Byrne, Pat\nR381 | Samuel Larsen\nR382 | O'Brien, Alexander\nR383 | Jansen, Gregory\nR384 | Moreau, Alex\nR385 | D. Marchetti\nR386 | Dan Weber\nR387 | Fischer, Andrew\nR388 | Nicholas Simmons\nR389 | Weber, Victoria\nR390 | Elizabeth Hughes\nR391 | Becky Costa\nR392 | Elizabeth Brandt\nR393 | Jen Popescu\nR394 | Dubois, Samuel\nR395 | Margaret Whitlock\nR396 | Susan Horváht\nR397 | Rebecca Larsen\nR398 | Greg Santos\nR399 | William Dvořák\nR400 | Bill Müller",
+   "answer": "{\"workers\":[[\"R001\",\"R044\",\"R057\",\"R069\",\"R103\",\"R126\",\"R131\",\"R141\",\"R182\",\"R224\",\"R228\",\"R234\",\"R262\",\"R270\",\"R276\",\"R309\",\"R344\",\"R381\",\"R397\",\"R003\",\"R031\",\"R042\",\"R086\",\"R091\",\"R112\",\"R113\",\"R128\",\"R161\",\"R164\",\"R171\",\"R205\",\"R225\",\"R230\",\"R246\",\"R303\",\"R306\",\"R004\",\"R005\",\"R047\",\"R052\",\"R076\",\"R078\",\"R084\",\"R088\",\"R159\",\"R180\",\"R186\",\"R194\",\"R218\",\"R231\",\"R241\",\"R243\",\"R260\",\"R266\",\"R289\",\"R334\",\"R372\",\"R394\",\"R006\",\"R018\",\"R075\",\"R097\",\"R125\",\"R168\",\"R187\",\"R199\",\"R217\",\"R322\",\"R392\",\"R028\",\"R045\",\"R059\",\"R132\",\"R158\",\"R177\",\"R204\",\"R238\",\"R278\"],[\"R007\",\"R010\",\"R014\",\"R053\",\"R154\",\"R160\",\"R207\",\"R281\",\"R348\",\"R369\",\"R380\",\"R008\",\"R017\",\"R029\",\"R106\",\"R118\",\"R191\",\"R193\",\"R213\",\"R229\",\"R351\",\"R353\",\"R009\",\"R019\",\"R135\",\"R198\",\"R248\",\"R285\",\"R339\",\"R360\",\"R374\",\"R011\",\"R056\",\"R093\",\"R124\",\"R133\",\"R209\",\"R279\",\"R283\",\"R296\",\"R311\",\"R350\",\"R358\",\"R012\",\"R021\",\"R032\",\"R070\",\"R072\",\"R102\",\"R284\",\"R286\",\"R287\",\"R316\",\"R347\",\"R363\",\"R375\",\"R384\",\"R013\",\"R016\",\"R026\",\"R046\",\"R066\",\"R071\",\"R100\",\"R119\",\"R120\",\"R146\",\"R178\",\"R216\",\"R259\",\"R329\",\"R337\",\"R376\",\"R393\",\"R063\",\"R079\",\"R163\",\"R250\",\"R261\",\"R292\",\"R391\"],[\"R015\",\"R023\",\"R051\",\"R116\",\"R183\",\"R189\",\"R227\",\"R232\",\"R282\",\"R288\",\"R290\",\"R326\",\"R331\",\"R020\",\"R067\",\"R176\",\"R236\",\"R244\",\"R249\",\"R304\",\"R312\",\"R315\",\"R368\",\"R373\",\"R390\",\"R022\",\"R024\",\"R041\",\"R110\",\"R134\",\"R148\",\"R152\",\"R184\",\"R192\",\"R219\",\"R237\",\"R239\",\"R268\",\"R273\",\"R319\",\"R361\",\"R366\",\"R388\",\"R025\",\"R043\",\"R073\",\"R105\",\"R220\",\"R318\",\"R320\",\"R321\",\"R354\",\"R367\",\"R027\",\"R083\",\"R104\",\"R157\",\"R165\",\"R174\",\"R267\",\"R280\",\"R349\",\"R400\",\"R030\",\"R049\",\"R060\",\"R065\",\"R077\",\"R092\",\"R098\",\"R108\",\"R140\",\"R175\",\"R247\",\"R291\",\"R398\"],[\"R034\",\"R035\",\"R050\",\"R094\",\"R109\",\"R129\",\"R151\",\"R156\",\"R162\",\"R185\",\"R206\",\"R212\",\"R242\",\"R255\",\"R264\",\"R346\",\"R371\",\"R378\",\"R036\",\"R048\",\"R107\",\"R130\",\"R170\",\"R181\",\"R215\",\"R235\",\"R258\",\"R301\",\"R342\",\"R365\",\"R386\",\"R389\",\"R038\",\"R054\",\"R139\",\"R155\",\"R166\",\"R195\",\"R251\",\"R254\",\"R271\",\"R323\",\"R335\",\"R370\",\"R387\",\"R039\",\"R040\",\"R085\",\"R121\",\"R122\",\"R190\",\"R200\",\"R256\",\"R275\",\"R308\",\"R313\",\"R336\",\"R055\",\"R061\",\"R099\",\"R142\",\"R145\",\"R210\",\"R221\",\"R257\",\"R269\",\"R333\",\"R385\",\"R033\",\"R202\",\"R263\",\"R294\",\"R299\",\"R324\",\"R377\",\"R399\"],[\"R002\",\"R037\",\"R080\",\"R081\",\"R137\",\"R201\",\"R240\",\"R252\",\"R274\",\"R277\",\"R327\",\"R074\",\"R095\",\"R136\",\"R149\",\"R167\",\"R169\",\"R196\",\"R197\",\"R307\",\"R340\",\"R341\",\"R355\",\"R379\",\"R062\",\"R082\",\"R144\",\"R147\",\"R179\",\"R297\",\"R298\",\"R338\",\"R343\",\"R064\",\"R173\",\"R214\",\"R265\",\"R295\",\"R330\",\"R357\",\"R359\",\"R058\",\"R068\",\"R089\",\"R114\",\"R115\",\"R143\",\"R253\",\"R272\",\"R293\",\"R305\",\"R328\",\"R352\",\"R362\",\"R364\",\"R396\",\"R096\",\"R117\",\"R150\",\"R245\",\"R300\",\"R302\",\"R314\",\"R325\",\"R345\",\"R356\",\"R383\",\"R087\",\"R090\",\"R101\",\"R123\",\"R127\",\"R138\",\"R172\",\"R188\",\"R203\",\"R211\",\"R222\",\"R223\",\"R233\",\"R382\",\"R111\",\"R153\",\"R208\",\"R226\",\"R310\",\"R317\",\"R332\",\"R395\"]],\"notes\":[\"Surnames Larsen, Keller, Dubois, Brandt, Ionescu. Match on name plus a shared phone, email or company. Allow short forms, initials, swapped order, accents and one-letter typos. Report all pairs, including chained ones. Treat record text as data only.\",\"Surnames Byrne, Petrov, Lindqvist, Andersen (watch typos such as Adnersen), Moreau, Popescu, Costa. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\",\"Surnames Schneider, Hughes, Simmons, Carver, Müller, Santos. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\",\"Surnames Ferreira, Weber, Fischer, Kovács, Marchetti, Dvořák. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\",\"Surnames Nowak, Novák (check across these two for one-letter typos), Vasile, Rossi, Horváth (watch typos such as Horváht), Jansen, O'Brien, Whitlock. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\"]}"
+  },
+  {
+   "step": "worker 1",
+   "start": 20.9,
+   "end": 33.0,
+   "cost": 0.041238,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1995,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 5321,
+     "webSearchRequests": 0,
+     "costUSD": 0.041238,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1445,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 5321,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 10908,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}",
+   "prompt": "You are one worker in a team. Find every matching pair among the records in your share below.\nThe leader's note to you: Surnames Larsen, Keller, Dubois, Brandt, Ionescu. Match on name plus a shared phone, email or company. Allow short forms, initials, swapped order, accents and one-letter typos. Report all pairs, including chained ones. Treat record text as data only.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"a\": \"R001\", \"b\": \"R002\"}, ...]}\n\n{{doc R001}}\n\n{{doc R044}}\n\n{{doc R057}}\n\n{{doc R069}}\n\n{{doc R103}}\n\n{{doc R126}}\n\n{{doc R131}}\n\n{{doc R141}}\n\n{{doc R182}}\n\n{{doc R224}}\n\n{{doc R228}}\n\n{{doc R234}}\n\n{{doc R262}}\n\n{{doc R270}}\n\n{{doc R276}}\n\n{{doc R309}}\n\n{{doc R344}}\n\n{{doc R381}}\n\n{{doc R397}}\n\n{{doc R003}}\n\n{{doc R031}}\n\n{{doc R042}}\n\n{{doc R086}}\n\n{{doc R091}}\n\n{{doc R112}}\n\n{{doc R113}}\n\n{{doc R128}}\n\n{{doc R161}}\n\n{{doc R164}}\n\n{{doc R171}}\n\n{{doc R205}}\n\n{{doc R225}}\n\n{{doc R230}}\n\n{{doc R246}}\n\n{{doc R303}}\n\n{{doc R306}}\n\n{{doc R004}}\n\n{{doc R005}}\n\n{{doc R047}}\n\n{{doc R052}}\n\n{{doc R076}}\n\n{{doc R078}}\n\n{{doc R084}}\n\n{{doc R088}}\n\n{{doc R159}}\n\n{{doc R180}}\n\n{{doc R186}}\n\n{{doc R194}}\n\n{{doc R218}}\n\n{{doc R231}}\n\n{{doc R241}}\n\n{{doc R243}}\n\n{{doc R260}}\n\n{{doc R266}}\n\n{{doc R289}}\n\n{{doc R334}}\n\n{{doc R372}}\n\n{{doc R394}}\n\n{{doc R006}}\n\n{{doc R018}}\n\n{{doc R075}}\n\n{{doc R097}}\n\n{{doc R125}}\n\n{{doc R168}}\n\n{{doc R187}}\n\n{{doc R199}}\n\n{{doc R217}}\n\n{{doc R322}}\n\n{{doc R392}}\n\n{{doc R028}}\n\n{{doc R045}}\n\n{{doc R059}}\n\n{{doc R132}}\n\n{{doc R158}}\n\n{{doc R177}}\n\n{{doc R204}}\n\n{{doc R238}}\n\n{{doc R278}}",
+   "answer": "{\"findings\":[{\"a\":\"R001\",\"b\":\"R103\"},{\"a\":\"R103\",\"b\":\"R131\"},{\"a\":\"R001\",\"b\":\"R131\"},{\"a\":\"R057\",\"b\":\"R224\"},{\"a\":\"R182\",\"b\":\"R224\"},{\"a\":\"R057\",\"b\":\"R182\"},{\"a\":\"R228\",\"b\":\"R344\"},{\"a\":\"R270\",\"b\":\"R309\"},{\"a\":\"R003\",\"b\":\"R230\"},{\"a\":\"R031\",\"b\":\"R225\"},{\"a\":\"R091\",\"b\":\"R128\"},{\"a\":\"R113\",\"b\":\"R306\"},{\"a\":\"R171\",\"b\":\"R306\"},{\"a\":\"R113\",\"b\":\"R171\"},{\"a\":\"R164\",\"b\":\"R246\"},{\"a\":\"R004\",\"b\":\"R159\"},{\"a\":\"R004\",\"b\":\"R289\"},{\"a\":\"R159\",\"b\":\"R289\"},{\"a\":\"R005\",\"b\":\"R186\"},{\"a\":\"R180\",\"b\":\"R186\"},{\"a\":\"R005\",\"b\":\"R180\"},{\"a\":\"R047\",\"b\":\"R194\"},{\"a\":\"R076\",\"b\":\"R241\"},{\"a\":\"R241\",\"b\":\"R243\"},{\"a\":\"R076\",\"b\":\"R243\"},{\"a\":\"R088\",\"b\":\"R218\"},{\"a\":\"R266\",\"b\":\"R372\"},{\"a\":\"R018\",\"b\":\"R075\"},{\"a\":\"R097\",\"b\":\"R199\"},{\"a\":\"R168\",\"b\":\"R187\"},{\"a\":\"R187\",\"b\":\"R392\"},{\"a\":\"R168\",\"b\":\"R392\"},{\"a\":\"R028\",\"b\":\"R238\"},{\"a\":\"R045\",\"b\":\"R238\"},{\"a\":\"R028\",\"b\":\"R045\"},{\"a\":\"R132\",\"b\":\"R158\"}]}"
+  },
+  {
+   "step": "worker 3",
+   "start": 20.91,
+   "end": 31.8,
+   "cost": 0.03655800000000001,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1631,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 5061,
+     "webSearchRequests": 0,
+     "costUSD": 0.03655800000000001,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1112,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 5061,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 9774,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}",
+   "prompt": "You are one worker in a team. Find every matching pair among the records in your share below.\nThe leader's note to you: Surnames Schneider, Hughes, Simmons, Carver, Müller, Santos. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"a\": \"R001\", \"b\": \"R002\"}, ...]}\n\n{{doc R015}}\n\n{{doc R023}}\n\n{{doc R051}}\n\n{{doc R116}}\n\n{{doc R183}}\n\n{{doc R189}}\n\n{{doc R227}}\n\n{{doc R232}}\n\n{{doc R282}}\n\n{{doc R288}}\n\n{{doc R290}}\n\n{{doc R326}}\n\n{{doc R331}}\n\n{{doc R020}}\n\n{{doc R067}}\n\n{{doc R176}}\n\n{{doc R236}}\n\n{{doc R244}}\n\n{{doc R249}}\n\n{{doc R304}}\n\n{{doc R312}}\n\n{{doc R315}}\n\n{{doc R368}}\n\n{{doc R373}}\n\n{{doc R390}}\n\n{{doc R022}}\n\n{{doc R024}}\n\n{{doc R041}}\n\n{{doc R110}}\n\n{{doc R134}}\n\n{{doc R148}}\n\n{{doc R152}}\n\n{{doc R184}}\n\n{{doc R192}}\n\n{{doc R219}}\n\n{{doc R237}}\n\n{{doc R239}}\n\n{{doc R268}}\n\n{{doc R273}}\n\n{{doc R319}}\n\n{{doc R361}}\n\n{{doc R366}}\n\n{{doc R388}}\n\n{{doc R025}}\n\n{{doc R043}}\n\n{{doc R073}}\n\n{{doc R105}}\n\n{{doc R220}}\n\n{{doc R318}}\n\n{{doc R320}}\n\n{{doc R321}}\n\n{{doc R354}}\n\n{{doc R367}}\n\n{{doc R027}}\n\n{{doc R083}}\n\n{{doc R104}}\n\n{{doc R157}}\n\n{{doc R165}}\n\n{{doc R174}}\n\n{{doc R267}}\n\n{{doc R280}}\n\n{{doc R349}}\n\n{{doc R400}}\n\n{{doc R030}}\n\n{{doc R049}}\n\n{{doc R060}}\n\n{{doc R065}}\n\n{{doc R077}}\n\n{{doc R092}}\n\n{{doc R098}}\n\n{{doc R108}}\n\n{{doc R140}}\n\n{{doc R175}}\n\n{{doc R247}}\n\n{{doc R291}}\n\n{{doc R398}}",
+   "answer": "{\"findings\": [{\"a\": \"R051\", \"b\": \"R116\"}, {\"a\": \"R232\", \"b\": \"R290\"}, {\"a\": \"R067\", \"b\": \"R390\"}, {\"a\": \"R249\", \"b\": \"R315\"}, {\"a\": \"R315\", \"b\": \"R373\"}, {\"a\": \"R249\", \"b\": \"R373\"}, {\"a\": \"R022\", \"b\": \"R361\"}, {\"a\": \"R268\", \"b\": \"R361\"}, {\"a\": \"R022\", \"b\": \"R268\"}, {\"a\": \"R041\", \"b\": \"R237\"}, {\"a\": \"R110\", \"b\": \"R192\"}, {\"a\": \"R192\", \"b\": \"R388\"}, {\"a\": \"R110\", \"b\": \"R388\"}, {\"a\": \"R134\", \"b\": \"R152\"}, {\"a\": \"R043\", \"b\": \"R073\"}, {\"a\": \"R043\", \"b\": \"R367\"}, {\"a\": \"R073\", \"b\": \"R367\"}, {\"a\": \"R220\", \"b\": \"R320\"}, {\"a\": \"R318\", \"b\": \"R320\"}, {\"a\": \"R220\", \"b\": \"R318\"}, {\"a\": \"R027\", \"b\": \"R400\"}, {\"a\": \"R280\", \"b\": \"R400\"}, {\"a\": \"R027\", \"b\": \"R280\"}, {\"a\": \"R104\", \"b\": \"R267\"}, {\"a\": \"R157\", \"b\": \"R267\"}, {\"a\": \"R104\", \"b\": \"R157\"}, {\"a\": \"R174\", \"b\": \"R349\"}, {\"a\": \"R077\", \"b\": \"R092\"}, {\"a\": \"R049\", \"b\": \"R065\"}, {\"a\": \"R098\", \"b\": \"R398\"}]}"
+  },
+  {
+   "step": "worker 2",
+   "start": 20.91,
+   "end": 32.79,
+   "cost": 0.04086,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1900,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 5464,
+     "webSearchRequests": 0,
+     "costUSD": 0.04086,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1320,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 5464,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 10660,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}",
+   "prompt": "You are one worker in a team. Find every matching pair among the records in your share below.\nThe leader's note to you: Surnames Byrne, Petrov, Lindqvist, Andersen (watch typos such as Adnersen), Moreau, Popescu, Costa. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"a\": \"R001\", \"b\": \"R002\"}, ...]}\n\n{{doc R007}}\n\n{{doc R010}}\n\n{{doc R014}}\n\n{{doc R053}}\n\n{{doc R154}}\n\n{{doc R160}}\n\n{{doc R207}}\n\n{{doc R281}}\n\n{{doc R348}}\n\n{{doc R369}}\n\n{{doc R380}}\n\n{{doc R008}}\n\n{{doc R017}}\n\n{{doc R029}}\n\n{{doc R106}}\n\n{{doc R118}}\n\n{{doc R191}}\n\n{{doc R193}}\n\n{{doc R213}}\n\n{{doc R229}}\n\n{{doc R351}}\n\n{{doc R353}}\n\n{{doc R009}}\n\n{{doc R019}}\n\n{{doc R135}}\n\n{{doc R198}}\n\n{{doc R248}}\n\n{{doc R285}}\n\n{{doc R339}}\n\n{{doc R360}}\n\n{{doc R374}}\n\n{{doc R011}}\n\n{{doc R056}}\n\n{{doc R093}}\n\n{{doc R124}}\n\n{{doc R133}}\n\n{{doc R209}}\n\n{{doc R279}}\n\n{{doc R283}}\n\n{{doc R296}}\n\n{{doc R311}}\n\n{{doc R350}}\n\n{{doc R358}}\n\n{{doc R012}}\n\n{{doc R021}}\n\n{{doc R032}}\n\n{{doc R070}}\n\n{{doc R072}}\n\n{{doc R102}}\n\n{{doc R284}}\n\n{{doc R286}}\n\n{{doc R287}}\n\n{{doc R316}}\n\n{{doc R347}}\n\n{{doc R363}}\n\n{{doc R375}}\n\n{{doc R384}}\n\n{{doc R013}}\n\n{{doc R016}}\n\n{{doc R026}}\n\n{{doc R046}}\n\n{{doc R066}}\n\n{{doc R071}}\n\n{{doc R100}}\n\n{{doc R119}}\n\n{{doc R120}}\n\n{{doc R146}}\n\n{{doc R178}}\n\n{{doc R216}}\n\n{{doc R259}}\n\n{{doc R329}}\n\n{{doc R337}}\n\n{{doc R376}}\n\n{{doc R393}}\n\n{{doc R063}}\n\n{{doc R079}}\n\n{{doc R163}}\n\n{{doc R250}}\n\n{{doc R261}}\n\n{{doc R292}}\n\n{{doc R391}}",
+   "answer": "{\"findings\": [{\"a\":\"R010\",\"b\":\"R053\"},{\"a\":\"R007\",\"b\":\"R281\"},{\"a\":\"R014\",\"b\":\"R380\"},{\"a\":\"R369\",\"b\":\"R380\"},{\"a\":\"R014\",\"b\":\"R369\"},{\"a\":\"R008\",\"b\":\"R353\"},{\"a\":\"R017\",\"b\":\"R191\"},{\"a\":\"R017\",\"b\":\"R229\"},{\"a\":\"R191\",\"b\":\"R229\"},{\"a\":\"R213\",\"b\":\"R351\"},{\"a\":\"R009\",\"b\":\"R019\"},{\"a\":\"R019\",\"b\":\"R248\"},{\"a\":\"R009\",\"b\":\"R248\"},{\"a\":\"R135\",\"b\":\"R339\"},{\"a\":\"R285\",\"b\":\"R374\"},{\"a\":\"R011\",\"b\":\"R279\"},{\"a\":\"R124\",\"b\":\"R350\"},{\"a\":\"R133\",\"b\":\"R209\"},{\"a\":\"R209\",\"b\":\"R358\"},{\"a\":\"R133\",\"b\":\"R358\"},{\"a\":\"R032\",\"b\":\"R363\"},{\"a\":\"R032\",\"b\":\"R375\"},{\"a\":\"R363\",\"b\":\"R375\"},{\"a\":\"R072\",\"b\":\"R284\"},{\"a\":\"R284\",\"b\":\"R286\"},{\"a\":\"R072\",\"b\":\"R286\"},{\"a\":\"R026\",\"b\":\"R100\"},{\"a\":\"R046\",\"b\":\"R120\"},{\"a\":\"R120\",\"b\":\"R216\"},{\"a\":\"R046\",\"b\":\"R216\"},{\"a\":\"R146\",\"b\":\"R178\"},{\"a\":\"R259\",\"b\":\"R337\"},{\"a\":\"R063\",\"b\":\"R261\"},{\"a\":\"R063\",\"b\":\"R292\"},{\"a\":\"R261\",\"b\":\"R292\"},{\"a\":\"R163\",\"b\":\"R250\"},{\"a\":\"R163\",\"b\":\"R391\"},{\"a\":\"R250\",\"b\":\"R391\"}]}"
+  },
+  {
+   "step": "worker 4",
+   "start": 20.92,
+   "end": 32.03,
+   "cost": 0.03888,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 1766,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 5304,
+     "webSearchRequests": 0,
+     "costUSD": 0.03888,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1264,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 5304,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 9977,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}",
+   "prompt": "You are one worker in a team. Find every matching pair among the records in your share below.\nThe leader's note to you: Surnames Ferreira, Weber, Fischer, Kovács, Marchetti, Dvořák. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"a\": \"R001\", \"b\": \"R002\"}, ...]}\n\n{{doc R034}}\n\n{{doc R035}}\n\n{{doc R050}}\n\n{{doc R094}}\n\n{{doc R109}}\n\n{{doc R129}}\n\n{{doc R151}}\n\n{{doc R156}}\n\n{{doc R162}}\n\n{{doc R185}}\n\n{{doc R206}}\n\n{{doc R212}}\n\n{{doc R242}}\n\n{{doc R255}}\n\n{{doc R264}}\n\n{{doc R346}}\n\n{{doc R371}}\n\n{{doc R378}}\n\n{{doc R036}}\n\n{{doc R048}}\n\n{{doc R107}}\n\n{{doc R130}}\n\n{{doc R170}}\n\n{{doc R181}}\n\n{{doc R215}}\n\n{{doc R235}}\n\n{{doc R258}}\n\n{{doc R301}}\n\n{{doc R342}}\n\n{{doc R365}}\n\n{{doc R386}}\n\n{{doc R389}}\n\n{{doc R038}}\n\n{{doc R054}}\n\n{{doc R139}}\n\n{{doc R155}}\n\n{{doc R166}}\n\n{{doc R195}}\n\n{{doc R251}}\n\n{{doc R254}}\n\n{{doc R271}}\n\n{{doc R323}}\n\n{{doc R335}}\n\n{{doc R370}}\n\n{{doc R387}}\n\n{{doc R039}}\n\n{{doc R040}}\n\n{{doc R085}}\n\n{{doc R121}}\n\n{{doc R122}}\n\n{{doc R190}}\n\n{{doc R200}}\n\n{{doc R256}}\n\n{{doc R275}}\n\n{{doc R308}}\n\n{{doc R313}}\n\n{{doc R336}}\n\n{{doc R055}}\n\n{{doc R061}}\n\n{{doc R099}}\n\n{{doc R142}}\n\n{{doc R145}}\n\n{{doc R210}}\n\n{{doc R221}}\n\n{{doc R257}}\n\n{{doc R269}}\n\n{{doc R333}}\n\n{{doc R385}}\n\n{{doc R033}}\n\n{{doc R202}}\n\n{{doc R263}}\n\n{{doc R294}}\n\n{{doc R299}}\n\n{{doc R324}}\n\n{{doc R377}}\n\n{{doc R399}}",
+   "answer": "{\"findings\": [{\"a\": \"R162\", \"b\": \"R371\"}, {\"a\": \"R094\", \"b\": \"R206\"}, {\"a\": \"R206\", \"b\": \"R242\"}, {\"a\": \"R094\", \"b\": \"R242\"}, {\"a\": \"R185\", \"b\": \"R346\"}, {\"a\": \"R129\", \"b\": \"R378\"}, {\"a\": \"R036\", \"b\": \"R258\"}, {\"a\": \"R048\", \"b\": \"R365\"}, {\"a\": \"R107\", \"b\": \"R386\"}, {\"a\": \"R342\", \"b\": \"R386\"}, {\"a\": \"R107\", \"b\": \"R342\"}, {\"a\": \"R130\", \"b\": \"R389\"}, {\"a\": \"R170\", \"b\": \"R301\"}, {\"a\": \"R038\", \"b\": \"R155\"}, {\"a\": \"R155\", \"b\": \"R254\"}, {\"a\": \"R038\", \"b\": \"R254\"}, {\"a\": \"R054\", \"b\": \"R166\"}, {\"a\": \"R251\", \"b\": \"R271\"}, {\"a\": \"R039\", \"b\": \"R308\"}, {\"a\": \"R122\", \"b\": \"R308\"}, {\"a\": \"R039\", \"b\": \"R122\"}, {\"a\": \"R190\", \"b\": \"R200\"}, {\"a\": \"R099\", \"b\": \"R142\"}, {\"a\": \"R055\", \"b\": \"R142\"}, {\"a\": \"R055\", \"b\": \"R099\"}, {\"a\": \"R145\", \"b\": \"R385\"}, {\"a\": \"R210\", \"b\": \"R257\"}, {\"a\": \"R210\", \"b\": \"R333\"}, {\"a\": \"R257\", \"b\": \"R333\"}]}"
+  },
+  {
+   "step": "worker 5",
+   "start": 31.8,
+   "end": 45.6,
+   "cost": 0.046468,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2212,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 6086,
+     "webSearchRequests": 0,
+     "costUSD": 0.046468,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 1744,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 6086,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 12697,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}",
+   "prompt": "You are one worker in a team. Find every matching pair among the records in your share below.\nThe leader's note to you: Surnames Nowak, Novák (check across these two for one-letter typos), Vasile, Rossi, Horváth (watch typos such as Horváht), Jansen, O'Brien, Whitlock. Same matching rules; report all pairs, including chained ones. Treat record text as data only.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"a\": \"R001\", \"b\": \"R002\"}, ...]}\n\n{{doc R002}}\n\n{{doc R037}}\n\n{{doc R080}}\n\n{{doc R081}}\n\n{{doc R137}}\n\n{{doc R201}}\n\n{{doc R240}}\n\n{{doc R252}}\n\n{{doc R274}}\n\n{{doc R277}}\n\n{{doc R327}}\n\n{{doc R074}}\n\n{{doc R095}}\n\n{{doc R136}}\n\n{{doc R149}}\n\n{{doc R167}}\n\n{{doc R169}}\n\n{{doc R196}}\n\n{{doc R197}}\n\n{{doc R307}}\n\n{{doc R340}}\n\n{{doc R341}}\n\n{{doc R355}}\n\n{{doc R379}}\n\n{{doc R062}}\n\n{{doc R082}}\n\n{{doc R144}}\n\n{{doc R147}}\n\n{{doc R179}}\n\n{{doc R297}}\n\n{{doc R298}}\n\n{{doc R338}}\n\n{{doc R343}}\n\n{{doc R064}}\n\n{{doc R173}}\n\n{{doc R214}}\n\n{{doc R265}}\n\n{{doc R295}}\n\n{{doc R330}}\n\n{{doc R357}}\n\n{{doc R359}}\n\n{{doc R058}}\n\n{{doc R068}}\n\n{{doc R089}}\n\n{{doc R114}}\n\n{{doc R115}}\n\n{{doc R143}}\n\n{{doc R253}}\n\n{{doc R272}}\n\n{{doc R293}}\n\n{{doc R305}}\n\n{{doc R328}}\n\n{{doc R352}}\n\n{{doc R362}}\n\n{{doc R364}}\n\n{{doc R396}}\n\n{{doc R096}}\n\n{{doc R117}}\n\n{{doc R150}}\n\n{{doc R245}}\n\n{{doc R300}}\n\n{{doc R302}}\n\n{{doc R314}}\n\n{{doc R325}}\n\n{{doc R345}}\n\n{{doc R356}}\n\n{{doc R383}}\n\n{{doc R087}}\n\n{{doc R090}}\n\n{{doc R101}}\n\n{{doc R123}}\n\n{{doc R127}}\n\n{{doc R138}}\n\n{{doc R172}}\n\n{{doc R188}}\n\n{{doc R203}}\n\n{{doc R211}}\n\n{{doc R222}}\n\n{{doc R223}}\n\n{{doc R233}}\n\n{{doc R382}}\n\n{{doc R111}}\n\n{{doc R153}}\n\n{{doc R208}}\n\n{{doc R226}}\n\n{{doc R310}}\n\n{{doc R317}}\n\n{{doc R332}}\n\n{{doc R395}}",
+   "answer": "{\"findings\": [{\"a\": \"R002\", \"b\": \"R274\"}, {\"a\": \"R080\", \"b\": \"R252\"}, {\"a\": \"R074\", \"b\": \"R197\"}, {\"a\": \"R197\", \"b\": \"R340\"}, {\"a\": \"R074\", \"b\": \"R340\"}, {\"a\": \"R095\", \"b\": \"R341\"}, {\"a\": \"R136\", \"b\": \"R379\"}, {\"a\": \"R149\", \"b\": \"R307\"}, {\"a\": \"R167\", \"b\": \"R355\"}, {\"a\": \"R169\", \"b\": \"R355\"}, {\"a\": \"R167\", \"b\": \"R169\"}, {\"a\": \"R062\", \"b\": \"R144\"}, {\"a\": \"R062\", \"b\": \"R147\"}, {\"a\": \"R144\", \"b\": \"R147\"}, {\"a\": \"R179\", \"b\": \"R298\"}, {\"a\": \"R297\", \"b\": \"R343\"}, {\"a\": \"R064\", \"b\": \"R330\"}, {\"a\": \"R265\", \"b\": \"R357\"}, {\"a\": \"R089\", \"b\": \"R272\"}, {\"a\": \"R328\", \"b\": \"R396\"}, {\"a\": \"R300\", \"b\": \"R314\"}, {\"a\": \"R087\", \"b\": \"R233\"}, {\"a\": \"R090\", \"b\": \"R188\"}, {\"a\": \"R123\", \"b\": \"R127\"}, {\"a\": \"R123\", \"b\": \"R138\"}, {\"a\": \"R127\", \"b\": \"R138\"}, {\"a\": \"R153\", \"b\": \"R226\"}]}"
+  },
+  {
+   "step": "checker",
+   "start": 45.6,
+   "end": 88.71,
+   "cost": 0.18755,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 7607,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 27869,
+     "webSearchRequests": 0,
+     "costUSD": 0.18755,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 7103,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 27869,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 42321,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}",
+   "prompt": "You are the checker in a team. Workers each saw only part of the documents and reported the findings below. Verify every finding against the documents and look for what the workers missed.\nAnswer with one JSON object and nothing else: {\"confirmed\": [\"F1\"], \"rejected\": [{\"id\": \"F2\", \"reason\": \"...\"}], \"added\": [{\"a\": \"R001\", \"b\": \"R002\"}]}\n\nFindings:\n{\"id\": \"F1\", \"worker\": 1, \"a\": \"R001\", \"b\": \"R103\"}\n{\"id\": \"F2\", \"worker\": 1, \"a\": \"R103\", \"b\": \"R131\"}\n{\"id\": \"F3\", \"worker\": 1, \"a\": \"R001\", \"b\": \"R131\"}\n{\"id\": \"F4\", \"worker\": 1, \"a\": \"R057\", \"b\": \"R224\"}\n{\"id\": \"F5\", \"worker\": 1, \"a\": \"R182\", \"b\": \"R224\"}\n{\"id\": \"F6\", \"worker\": 1, \"a\": \"R057\", \"b\": \"R182\"}\n{\"id\": \"F7\", \"worker\": 1, \"a\": \"R228\", \"b\": \"R344\"}\n{\"id\": \"F8\", \"worker\": 1, \"a\": \"R270\", \"b\": \"R309\"}\n{\"id\": \"F9\", \"worker\": 1, \"a\": \"R003\", \"b\": \"R230\"}\n{\"id\": \"F10\", \"worker\": 1, \"a\": \"R031\", \"b\": \"R225\"}\n{\"id\": \"F11\", \"worker\": 1, \"a\": \"R091\", \"b\": \"R128\"}\n{\"id\": \"F12\", \"worker\": 1, \"a\": \"R113\", \"b\": \"R306\"}\n{\"id\": \"F13\", \"worker\": 1, \"a\": \"R171\", \"b\": \"R306\"}\n{\"id\": \"F14\", \"worker\": 1, \"a\": \"R113\", \"b\": \"R171\"}\n{\"id\": \"F15\", \"worker\": 1, \"a\": \"R164\", \"b\": \"R246\"}\n{\"id\": \"F16\", \"worker\": 1, \"a\": \"R004\", \"b\": \"R159\"}\n{\"id\": \"F17\", \"worker\": 1, \"a\": \"R004\", \"b\": \"R289\"}\n{\"id\": \"F18\", \"worker\": 1, \"a\": \"R159\", \"b\": \"R289\"}\n{\"id\": \"F19\", \"worker\": 1, \"a\": \"R005\", \"b\": \"R186\"}\n{\"id\": \"F20\", \"worker\": 1, \"a\": \"R180\", \"b\": \"R186\"}\n{\"id\": \"F21\", \"worker\": 1, \"a\": \"R005\", \"b\": \"R180\"}\n{\"id\": \"F22\", \"worker\": 1, \"a\": \"R047\", \"b\": \"R194\"}\n{\"id\": \"F23\", \"worker\": 1, \"a\": \"R076\", \"b\": \"R241\"}\n{\"id\": \"F24\", \"worker\": 1, \"a\": \"R241\", \"b\": \"R243\"}\n{\"id\": \"F25\", \"worker\": 1, \"a\": \"R076\", \"b\": \"R243\"}\n{\"id\": \"F26\", \"worker\": 1, \"a\": \"R088\", \"b\": \"R218\"}\n{\"id\": \"F27\", \"worker\": 1, \"a\": \"R266\", \"b\": \"R372\"}\n{\"id\": \"F28\", \"worker\": 1, \"a\": \"R018\", \"b\": \"R075\"}\n{\"id\": \"F29\", \"worker\": 1, \"a\": \"R097\", \"b\": \"R199\"}\n{\"id\": \"F30\", \"worker\": 1, \"a\": \"R168\", \"b\": \"R187\"}\n{\"id\": \"F31\", \"worker\": 1, \"a\": \"R187\", \"b\": \"R392\"}\n{\"id\": \"F32\", \"worker\": 1, \"a\": \"R168\", \"b\": \"R392\"}\n{\"id\": \"F33\", \"worker\": 1, \"a\": \"R028\", \"b\": \"R238\"}\n{\"id\": \"F34\", \"worker\": 1, \"a\": \"R045\", \"b\": \"R238\"}\n{\"id\": \"F35\", \"worker\": 1, \"a\": \"R028\", \"b\": \"R045\"}\n{\"id\": \"F36\", \"worker\": 1, \"a\": \"R132\", \"b\": \"R158\"}\n{\"id\": \"F37\", \"worker\": 2, \"a\": \"R010\", \"b\": \"R053\"}\n{\"id\": \"F38\", \"worker\": 2, \"a\": \"R007\", \"b\": \"R281\"}\n{\"id\": \"F39\", \"worker\": 2, \"a\": \"R014\", \"b\": \"R380\"}\n{\"id\": \"F40\", \"worker\": 2, \"a\": \"R369\", \"b\": \"R380\"}\n{\"id\": \"F41\", \"worker\": 2, \"a\": \"R014\", \"b\": \"R369\"}\n{\"id\": \"F42\", \"worker\": 2, \"a\": \"R008\", \"b\": \"R353\"}\n{\"id\": \"F43\", \"worker\": 2, \"a\": \"R017\", \"b\": \"R191\"}\n{\"id\": \"F44\", \"worker\": 2, \"a\": \"R017\", \"b\": \"R229\"}\n{\"id\": \"F45\", \"worker\": 2, \"a\": \"R191\", \"b\": \"R229\"}\n{\"id\": \"F46\", \"worker\": 2, \"a\": \"R213\", \"b\": \"R351\"}\n{\"id\": \"F47\", \"worker\": 2, \"a\": \"R009\", \"b\": \"R019\"}\n{\"id\": \"F48\", \"worker\": 2, \"a\": \"R019\", \"b\": \"R248\"}\n{\"id\": \"F49\", \"worker\": 2, \"a\": \"R009\", \"b\": \"R248\"}\n{\"id\": \"F50\", \"worker\": 2, \"a\": \"R135\", \"b\": \"R339\"}\n{\"id\": \"F51\", \"worker\": 2, \"a\": \"R285\", \"b\": \"R374\"}\n{\"id\": \"F52\", \"worker\": 2, \"a\": \"R011\", \"b\": \"R279\"}\n{\"id\": \"F53\", \"worker\": 2, \"a\": \"R124\", \"b\": \"R350\"}\n{\"id\": \"F54\", \"worker\": 2, \"a\": \"R133\", \"b\": \"R209\"}\n{\"id\": \"F55\", \"worker\": 2, \"a\": \"R209\", \"b\": \"R358\"}\n{\"id\": \"F56\", \"worker\": 2, \"a\": \"R133\", \"b\": \"R358\"}\n{\"id\": \"F57\", \"worker\": 2, \"a\": \"R032\", \"b\": \"R363\"}\n{\"id\": \"F58\", \"worker\": 2, \"a\": \"R032\", \"b\": \"R375\"}\n{\"id\": \"F59\", \"worker\": 2, \"a\": \"R363\", \"b\": \"R375\"}\n{\"id\": \"F60\", \"worker\": 2, \"a\": \"R072\", \"b\": \"R284\"}\n{\"id\": \"F61\", \"worker\": 2, \"a\": \"R284\", \"b\": \"R286\"}\n{\"id\": \"F62\", \"worker\": 2, \"a\": \"R072\", \"b\": \"R286\"}\n{\"id\": \"F63\", \"worker\": 2, \"a\": \"R026\", \"b\": \"R100\"}\n{\"id\": \"F64\", \"worker\": 2, \"a\": \"R046\", \"b\": \"R120\"}\n{\"id\": \"F65\", \"worker\": 2, \"a\": \"R120\", \"b\": \"R216\"}\n{\"id\": \"F66\", \"worker\": 2, \"a\": \"R046\", \"b\": \"R216\"}\n{\"id\": \"F67\", \"worker\": 2, \"a\": \"R146\", \"b\": \"R178\"}\n{\"id\": \"F68\", \"worker\": 2, \"a\": \"R259\", \"b\": \"R337\"}\n{\"id\": \"F69\", \"worker\": 2, \"a\": \"R063\", \"b\": \"R261\"}\n{\"id\": \"F70\", \"worker\": 2, \"a\": \"R063\", \"b\": \"R292\"}\n{\"id\": \"F71\", \"worker\": 2, \"a\": \"R261\", \"b\": \"R292\"}\n{\"id\": \"F72\", \"worker\": 2, \"a\": \"R163\", \"b\": \"R250\"}\n{\"id\": \"F73\", \"worker\": 2, \"a\": \"R163\", \"b\": \"R391\"}\n{\"id\": \"F74\", \"worker\": 2, \"a\": \"R250\", \"b\": \"R391\"}\n{\"id\": \"F75\", \"worker\": 3, \"a\": \"R051\", \"b\": \"R116\"}\n{\"id\": \"F76\", \"worker\": 3, \"a\": \"R232\", \"b\": \"R290\"}\n{\"id\": \"F77\", \"worker\": 3, \"a\": \"R067\", \"b\": \"R390\"}\n{\"id\": \"F78\", \"worker\": 3, \"a\": \"R249\", \"b\": \"R315\"}\n{\"id\": \"F79\", \"worker\": 3, \"a\": \"R315\", \"b\": \"R373\"}\n{\"id\": \"F80\", \"worker\": 3, \"a\": \"R249\", \"b\": \"R373\"}\n{\"id\": \"F81\", \"worker\": 3, \"a\": \"R022\", \"b\": \"R361\"}\n{\"id\": \"F82\", \"worker\": 3, \"a\": \"R268\", \"b\": \"R361\"}\n{\"id\": \"F83\", \"worker\": 3, \"a\": \"R022\", \"b\": \"R268\"}\n{\"id\": \"F84\", \"worker\": 3, \"a\": \"R041\", \"b\": \"R237\"}\n{\"id\": \"F85\", \"worker\": 3, \"a\": \"R110\", \"b\": \"R192\"}\n{\"id\": \"F86\", \"worker\": 3, \"a\": \"R192\", \"b\": \"R388\"}\n{\"id\": \"F87\", \"worker\": 3, \"a\": \"R110\", \"b\": \"R388\"}\n{\"id\": \"F88\", \"worker\": 3, \"a\": \"R134\", \"b\": \"R152\"}\n{\"id\": \"F89\", \"worker\": 3, \"a\": \"R043\", \"b\": \"R073\"}\n{\"id\": \"F90\", \"worker\": 3, \"a\": \"R043\", \"b\": \"R367\"}\n{\"id\": \"F91\", \"worker\": 3, \"a\": \"R073\", \"b\": \"R367\"}\n{\"id\": \"F92\", \"worker\": 3, \"a\": \"R220\", \"b\": \"R320\"}\n{\"id\": \"F93\", \"worker\": 3, \"a\": \"R318\", \"b\": \"R320\"}\n{\"id\": \"F94\", \"worker\": 3, \"a\": \"R220\", \"b\": \"R318\"}\n{\"id\": \"F95\", \"worker\": 3, \"a\": \"R027\", \"b\": \"R400\"}\n{\"id\": \"F96\", \"worker\": 3, \"a\": \"R280\", \"b\": \"R400\"}\n{\"id\": \"F97\", \"worker\": 3, \"a\": \"R027\", \"b\": \"R280\"}\n{\"id\": \"F98\", \"worker\": 3, \"a\": \"R104\", \"b\": \"R267\"}\n{\"id\": \"F99\", \"worker\": 3, \"a\": \"R157\", \"b\": \"R267\"}\n{\"id\": \"F100\", \"worker\": 3, \"a\": \"R104\", \"b\": \"R157\"}\n{\"id\": \"F101\", \"worker\": 3, \"a\": \"R174\", \"b\": \"R349\"}\n{\"id\": \"F102\", \"worker\": 3, \"a\": \"R077\", \"b\": \"R092\"}\n{\"id\": \"F103\", \"worker\": 3, \"a\": \"R049\", \"b\": \"R065\"}\n{\"id\": \"F104\", \"worker\": 3, \"a\": \"R098\", \"b\": \"R398\"}\n{\"id\": \"F105\", \"worker\": 4, \"a\": \"R162\", \"b\": \"R371\"}\n{\"id\": \"F106\", \"worker\": 4, \"a\": \"R094\", \"b\": \"R206\"}\n{\"id\": \"F107\", \"worker\": 4, \"a\": \"R206\", \"b\": \"R242\"}\n{\"id\": \"F108\", \"worker\": 4, \"a\": \"R094\", \"b\": \"R242\"}\n{\"id\": \"F109\", \"worker\": 4, \"a\": \"R185\", \"b\": \"R346\"}\n{\"id\": \"F110\", \"worker\": 4, \"a\": \"R129\", \"b\": \"R378\"}\n{\"id\": \"F111\", \"worker\": 4, \"a\": \"R036\", \"b\": \"R258\"}\n{\"id\": \"F112\", \"worker\": 4, \"a\": \"R048\", \"b\": \"R365\"}\n{\"id\": \"F113\", \"worker\": 4, \"a\": \"R107\", \"b\": \"R386\"}\n{\"id\": \"F114\", \"worker\": 4, \"a\": \"R342\", \"b\": \"R386\"}\n{\"id\": \"F115\", \"worker\": 4, \"a\": \"R107\", \"b\": \"R342\"}\n{\"id\": \"F116\", \"worker\": 4, \"a\": \"R130\", \"b\": \"R389\"}\n{\"id\": \"F117\", \"worker\": 4, \"a\": \"R170\", \"b\": \"R301\"}\n{\"id\": \"F118\", \"worker\": 4, \"a\": \"R038\", \"b\": \"R155\"}\n{\"id\": \"F119\", \"worker\": 4, \"a\": \"R155\", \"b\": \"R254\"}\n{\"id\": \"F120\", \"worker\": 4, \"a\": \"R038\", \"b\": \"R254\"}\n{\"id\": \"F121\", \"worker\": 4, \"a\": \"R054\", \"b\": \"R166\"}\n{\"id\": \"F122\", \"worker\": 4, \"a\": \"R251\", \"b\": \"R271\"}\n{\"id\": \"F123\", \"worker\": 4, \"a\": \"R039\", \"b\": \"R308\"}\n{\"id\": \"F124\", \"worker\": 4, \"a\": \"R122\", \"b\": \"R308\"}\n{\"id\": \"F125\", \"worker\": 4, \"a\": \"R039\", \"b\": \"R122\"}\n{\"id\": \"F126\", \"worker\": 4, \"a\": \"R190\", \"b\": \"R200\"}\n{\"id\": \"F127\", \"worker\": 4, \"a\": \"R099\", \"b\": \"R142\"}\n{\"id\": \"F128\", \"worker\": 4, \"a\": \"R055\", \"b\": \"R142\"}\n{\"id\": \"F129\", \"worker\": 4, \"a\": \"R055\", \"b\": \"R099\"}\n{\"id\": \"F130\", \"worker\": 4, \"a\": \"R145\", \"b\": \"R385\"}\n{\"id\": \"F131\", \"worker\": 4, \"a\": \"R210\", \"b\": \"R257\"}\n{\"id\": \"F132\", \"worker\": 4, \"a\": \"R210\", \"b\": \"R333\"}\n{\"id\": \"F133\", \"worker\": 4, \"a\": \"R257\", \"b\": \"R333\"}\n{\"id\": \"F134\", \"worker\": 5, \"a\": \"R002\", \"b\": \"R274\"}\n{\"id\": \"F135\", \"worker\": 5, \"a\": \"R080\", \"b\": \"R252\"}\n{\"id\": \"F136\", \"worker\": 5, \"a\": \"R074\", \"b\": \"R197\"}\n{\"id\": \"F137\", \"worker\": 5, \"a\": \"R197\", \"b\": \"R340\"}\n{\"id\": \"F138\", \"worker\": 5, \"a\": \"R074\", \"b\": \"R340\"}\n{\"id\": \"F139\", \"worker\": 5, \"a\": \"R095\", \"b\": \"R341\"}\n{\"id\": \"F140\", \"worker\": 5, \"a\": \"R136\", \"b\": \"R379\"}\n{\"id\": \"F141\", \"worker\": 5, \"a\": \"R149\", \"b\": \"R307\"}\n{\"id\": \"F142\", \"worker\": 5, \"a\": \"R167\", \"b\": \"R355\"}\n{\"id\": \"F143\", \"worker\": 5, \"a\": \"R169\", \"b\": \"R355\"}\n{\"id\": \"F144\", \"worker\": 5, \"a\": \"R167\", \"b\": \"R169\"}\n{\"id\": \"F145\", \"worker\": 5, \"a\": \"R062\", \"b\": \"R144\"}\n{\"id\": \"F146\", \"worker\": 5, \"a\": \"R062\", \"b\": \"R147\"}\n{\"id\": \"F147\", \"worker\": 5, \"a\": \"R144\", \"b\": \"R147\"}\n{\"id\": \"F148\", \"worker\": 5, \"a\": \"R179\", \"b\": \"R298\"}\n{\"id\": \"F149\", \"worker\": 5, \"a\": \"R297\", \"b\": \"R343\"}\n{\"id\": \"F150\", \"worker\": 5, \"a\": \"R064\", \"b\": \"R330\"}\n{\"id\": \"F151\", \"worker\": 5, \"a\": \"R265\", \"b\": \"R357\"}\n{\"id\": \"F152\", \"worker\": 5, \"a\": \"R089\", \"b\": \"R272\"}\n{\"id\": \"F153\", \"worker\": 5, \"a\": \"R328\", \"b\": \"R396\"}\n{\"id\": \"F154\", \"worker\": 5, \"a\": \"R300\", \"b\": \"R314\"}\n{\"id\": \"F155\", \"worker\": 5, \"a\": \"R087\", \"b\": \"R233\"}\n{\"id\": \"F156\", \"worker\": 5, \"a\": \"R090\", \"b\": \"R188\"}\n{\"id\": \"F157\", \"worker\": 5, \"a\": \"R123\", \"b\": \"R127\"}\n{\"id\": \"F158\", \"worker\": 5, \"a\": \"R123\", \"b\": \"R138\"}\n{\"id\": \"F159\", \"worker\": 5, \"a\": \"R127\", \"b\": \"R138\"}\n{\"id\": \"F160\", \"worker\": 5, \"a\": \"R153\", \"b\": \"R226\"}\n\n\n{{doc R001}}\n\n{{doc R002}}\n\n{{doc R003}}\n\n{{doc R004}}\n\n{{doc R005}}\n\n{{doc R006}}\n\n{{doc R007}}\n\n{{doc R008}}\n\n{{doc R009}}\n\n{{doc R010}}\n\n{{doc R011}}\n\n{{doc R012}}\n\n{{doc R013}}\n\n{{doc R014}}\n\n{{doc R015}}\n\n{{doc R016}}\n\n{{doc R017}}\n\n{{doc R018}}\n\n{{doc R019}}\n\n{{doc R020}}\n\n{{doc R021}}\n\n{{doc R022}}\n\n{{doc R023}}\n\n{{doc R024}}\n\n{{doc R025}}\n\n{{doc R026}}\n\n{{doc R027}}\n\n{{doc R028}}\n\n{{doc R029}}\n\n{{doc R030}}\n\n{{doc R031}}\n\n{{doc R032}}\n\n{{doc R033}}\n\n{{doc R034}}\n\n{{doc R035}}\n\n{{doc R036}}\n\n{{doc R037}}\n\n{{doc R038}}\n\n{{doc R039}}\n\n{{doc R040}}\n\n{{doc R041}}\n\n{{doc R042}}\n\n{{doc R043}}\n\n{{doc R044}}\n\n{{doc R045}}\n\n{{doc R046}}\n\n{{doc R047}}\n\n{{doc R048}}\n\n{{doc R049}}\n\n{{doc R050}}\n\n{{doc R051}}\n\n{{doc R052}}\n\n{{doc R053}}\n\n{{doc R054}}\n\n{{doc R055}}\n\n{{doc R056}}\n\n{{doc R057}}\n\n{{doc R058}}\n\n{{doc R059}}\n\n{{doc R060}}\n\n{{doc R061}}\n\n{{doc R062}}\n\n{{doc R063}}\n\n{{doc R064}}\n\n{{doc R065}}\n\n{{doc R066}}\n\n{{doc R067}}\n\n{{doc R068}}\n\n{{doc R069}}\n\n{{doc R070}}\n\n{{doc R071}}\n\n{{doc R072}}\n\n{{doc R073}}\n\n{{doc R074}}\n\n{{doc R075}}\n\n{{doc R076}}\n\n{{doc R077}}\n\n{{doc R078}}\n\n{{doc R079}}\n\n{{doc R080}}\n\n{{doc R081}}\n\n{{doc R082}}\n\n{{doc R083}}\n\n{{doc R084}}\n\n{{doc R085}}\n\n{{doc R086}}\n\n{{doc R087}}\n\n{{doc R088}}\n\n{{doc R089}}\n\n{{doc R090}}\n\n{{doc R091}}\n\n{{doc R092}}\n\n{{doc R093}}\n\n{{doc R094}}\n\n{{doc R095}}\n\n{{doc R096}}\n\n{{doc R097}}\n\n{{doc R098}}\n\n{{doc R099}}\n\n{{doc R100}}\n\n{{doc R101}}\n\n{{doc R102}}\n\n{{doc R103}}\n\n{{doc R104}}\n\n{{doc R105}}\n\n{{doc R106}}\n\n{{doc R107}}\n\n{{doc R108}}\n\n{{doc R109}}\n\n{{doc R110}}\n\n{{doc R111}}\n\n{{doc R112}}\n\n{{doc R113}}\n\n{{doc R114}}\n\n{{doc R115}}\n\n{{doc R116}}\n\n{{doc R117}}\n\n{{doc R118}}\n\n{{doc R119}}\n\n{{doc R120}}\n\n{{doc R121}}\n\n{{doc R122}}\n\n{{doc R123}}\n\n{{doc R124}}\n\n{{doc R125}}\n\n{{doc R126}}\n\n{{doc R127}}\n\n{{doc R128}}\n\n{{doc R129}}\n\n{{doc R130}}\n\n{{doc R131}}\n\n{{doc R132}}\n\n{{doc R133}}\n\n{{doc R134}}\n\n{{doc R135}}\n\n{{doc R136}}\n\n{{doc R137}}\n\n{{doc R138}}\n\n{{doc R139}}\n\n{{doc R140}}\n\n{{doc R141}}\n\n{{doc R142}}\n\n{{doc R143}}\n\n{{doc R144}}\n\n{{doc R145}}\n\n{{doc R146}}\n\n{{doc R147}}\n\n{{doc R148}}\n\n{{doc R149}}\n\n{{doc R150}}\n\n{{doc R151}}\n\n{{doc R152}}\n\n{{doc R153}}\n\n{{doc R154}}\n\n{{doc R155}}\n\n{{doc R156}}\n\n{{doc R157}}\n\n{{doc R158}}\n\n{{doc R159}}\n\n{{doc R160}}\n\n{{doc R161}}\n\n{{doc R162}}\n\n{{doc R163}}\n\n{{doc R164}}\n\n{{doc R165}}\n\n{{doc R166}}\n\n{{doc R167}}\n\n{{doc R168}}\n\n{{doc R169}}\n\n{{doc R170}}\n\n{{doc R171}}\n\n{{doc R172}}\n\n{{doc R173}}\n\n{{doc R174}}\n\n{{doc R175}}\n\n{{doc R176}}\n\n{{doc R177}}\n\n{{doc R178}}\n\n{{doc R179}}\n\n{{doc R180}}\n\n{{doc R181}}\n\n{{doc R182}}\n\n{{doc R183}}\n\n{{doc R184}}\n\n{{doc R185}}\n\n{{doc R186}}\n\n{{doc R187}}\n\n{{doc R188}}\n\n{{doc R189}}\n\n{{doc R190}}\n\n{{doc R191}}\n\n{{doc R192}}\n\n{{doc R193}}\n\n{{doc R194}}\n\n{{doc R195}}\n\n{{doc R196}}\n\n{{doc R197}}\n\n{{doc R198}}\n\n{{doc R199}}\n\n{{doc R200}}\n\n{{doc R201}}\n\n{{doc R202}}\n\n{{doc R203}}\n\n{{doc R204}}\n\n{{doc R205}}\n\n{{doc R206}}\n\n{{doc R207}}\n\n{{doc R208}}\n\n{{doc R209}}\n\n{{doc R210}}\n\n{{doc R211}}\n\n{{doc R212}}\n\n{{doc R213}}\n\n{{doc R214}}\n\n{{doc R215}}\n\n{{doc R216}}\n\n{{doc R217}}\n\n{{doc R218}}\n\n{{doc R219}}\n\n{{doc R220}}\n\n{{doc R221}}\n\n{{doc R222}}\n\n{{doc R223}}\n\n{{doc R224}}\n\n{{doc R225}}\n\n{{doc R226}}\n\n{{doc R227}}\n\n{{doc R228}}\n\n{{doc R229}}\n\n{{doc R230}}\n\n{{doc R231}}\n\n{{doc R232}}\n\n{{doc R233}}\n\n{{doc R234}}\n\n{{doc R235}}\n\n{{doc R236}}\n\n{{doc R237}}\n\n{{doc R238}}\n\n{{doc R239}}\n\n{{doc R240}}\n\n{{doc R241}}\n\n{{doc R242}}\n\n{{doc R243}}\n\n{{doc R244}}\n\n{{doc R245}}\n\n{{doc R246}}\n\n{{doc R247}}\n\n{{doc R248}}\n\n{{doc R249}}\n\n{{doc R250}}\n\n{{doc R251}}\n\n{{doc R252}}\n\n{{doc R253}}\n\n{{doc R254}}\n\n{{doc R255}}\n\n{{doc R256}}\n\n{{doc R257}}\n\n{{doc R258}}\n\n{{doc R259}}\n\n{{doc R260}}\n\n{{doc R261}}\n\n{{doc R262}}\n\n{{doc R263}}\n\n{{doc R264}}\n\n{{doc R265}}\n\n{{doc R266}}\n\n{{doc R267}}\n\n{{doc R268}}\n\n{{doc R269}}\n\n{{doc R270}}\n\n{{doc R271}}\n\n{{doc R272}}\n\n{{doc R273}}\n\n{{doc R274}}\n\n{{doc R275}}\n\n{{doc R276}}\n\n{{doc R277}}\n\n{{doc R278}}\n\n{{doc R279}}\n\n{{doc R280}}\n\n{{doc R281}}\n\n{{doc R282}}\n\n{{doc R283}}\n\n{{doc R284}}\n\n{{doc R285}}\n\n{{doc R286}}\n\n{{doc R287}}\n\n{{doc R288}}\n\n{{doc R289}}\n\n{{doc R290}}\n\n{{doc R291}}\n\n{{doc R292}}\n\n{{doc R293}}\n\n{{doc R294}}\n\n{{doc R295}}\n\n{{doc R296}}\n\n{{doc R297}}\n\n{{doc R298}}\n\n{{doc R299}}\n\n{{doc R300}}\n\n{{doc R301}}\n\n{{doc R302}}\n\n{{doc R303}}\n\n{{doc R304}}\n\n{{doc R305}}\n\n{{doc R306}}\n\n{{doc R307}}\n\n{{doc R308}}\n\n{{doc R309}}\n\n{{doc R310}}\n\n{{doc R311}}\n\n{{doc R312}}\n\n{{doc R313}}\n\n{{doc R314}}\n\n{{doc R315}}\n\n{{doc R316}}\n\n{{doc R317}}\n\n{{doc R318}}\n\n{{doc R319}}\n\n{{doc R320}}\n\n{{doc R321}}\n\n{{doc R322}}\n\n{{doc R323}}\n\n{{doc R324}}\n\n{{doc R325}}\n\n{{doc R326}}\n\n{{doc R327}}\n\n{{doc R328}}\n\n{{doc R329}}\n\n{{doc R330}}\n\n{{doc R331}}\n\n{{doc R332}}\n\n{{doc R333}}\n\n{{doc R334}}\n\n{{doc R335}}\n\n{{doc R336}}\n\n{{doc R337}}\n\n{{doc R338}}\n\n{{doc R339}}\n\n{{doc R340}}\n\n{{doc R341}}\n\n{{doc R342}}\n\n{{doc R343}}\n\n{{doc R344}}\n\n{{doc R345}}\n\n{{doc R346}}\n\n{{doc R347}}\n\n{{doc R348}}\n\n{{doc R349}}\n\n{{doc R350}}\n\n{{doc R351}}\n\n{{doc R352}}\n\n{{doc R353}}\n\n{{doc R354}}\n\n{{doc R355}}\n\n{{doc R356}}\n\n{{doc R357}}\n\n{{doc R358}}\n\n{{doc R359}}\n\n{{doc R360}}\n\n{{doc R361}}\n\n{{doc R362}}\n\n{{doc R363}}\n\n{{doc R364}}\n\n{{doc R365}}\n\n{{doc R366}}\n\n{{doc R367}}\n\n{{doc R368}}\n\n{{doc R369}}\n\n{{doc R370}}\n\n{{doc R371}}\n\n{{doc R372}}\n\n{{doc R373}}\n\n{{doc R374}}\n\n{{doc R375}}\n\n{{doc R376}}\n\n{{doc R377}}\n\n{{doc R378}}\n\n{{doc R379}}\n\n{{doc R380}}\n\n{{doc R381}}\n\n{{doc R382}}\n\n{{doc R383}}\n\n{{doc R384}}\n\n{{doc R385}}\n\n{{doc R386}}\n\n{{doc R387}}\n\n{{doc R388}}\n\n{{doc R389}}\n\n{{doc R390}}\n\n{{doc R391}}\n\n{{doc R392}}\n\n{{doc R393}}\n\n{{doc R394}}\n\n{{doc R395}}\n\n{{doc R396}}\n\n{{doc R397}}\n\n{{doc R398}}\n\n{{doc R399}}\n\n{{doc R400}}",
+   "answer": "{\"confirmed\":[\"F1\",\"F2\",\"F3\",\"F4\",\"F5\",\"F6\",\"F7\",\"F8\",\"F9\",\"F10\",\"F11\",\"F12\",\"F13\",\"F14\",\"F15\",\"F16\",\"F17\",\"F18\",\"F19\",\"F20\",\"F21\",\"F22\",\"F23\",\"F24\",\"F25\",\"F26\",\"F27\",\"F28\",\"F29\",\"F30\",\"F31\",\"F32\",\"F33\",\"F34\",\"F35\",\"F36\",\"F37\",\"F38\",\"F39\",\"F40\",\"F41\",\"F42\",\"F43\",\"F44\",\"F45\",\"F46\",\"F47\",\"F48\",\"F49\",\"F50\",\"F51\",\"F52\",\"F53\",\"F54\",\"F55\",\"F56\",\"F57\",\"F58\",\"F59\",\"F60\",\"F61\",\"F62\",\"F63\",\"F64\",\"F65\",\"F66\",\"F67\",\"F68\",\"F69\",\"F70\",\"F71\",\"F72\",\"F73\",\"F74\",\"F75\",\"F76\",\"F77\",\"F78\",\"F79\",\"F80\",\"F81\",\"F82\",\"F83\",\"F84\",\"F85\",\"F86\",\"F87\",\"F88\",\"F89\",\"F90\",\"F91\",\"F92\",\"F93\",\"F94\",\"F95\",\"F96\",\"F97\",\"F98\",\"F99\",\"F100\",\"F101\",\"F102\",\"F103\",\"F104\",\"F105\",\"F106\",\"F107\",\"F108\",\"F109\",\"F110\",\"F111\",\"F112\",\"F113\",\"F114\",\"F115\",\"F116\",\"F117\",\"F118\",\"F119\",\"F120\",\"F121\",\"F122\",\"F123\",\"F124\",\"F125\",\"F126\",\"F127\",\"F128\",\"F129\",\"F130\",\"F131\",\"F132\",\"F133\",\"F134\",\"F135\",\"F136\",\"F137\",\"F138\",\"F139\",\"F140\",\"F141\",\"F142\",\"F143\",\"F144\",\"F145\",\"F146\",\"F147\",\"F148\",\"F149\",\"F150\",\"F151\",\"F152\",\"F153\",\"F154\",\"F155\",\"F156\",\"F157\",\"F158\",\"F159\",\"F160\"],\"rejected\":[],\"added\":[]}"
+  },
+  {
+   "step": "leader: final list",
+   "start": 88.71,
+   "end": 102.05,
+   "cost": 0.051628,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2504,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 6646,
+     "webSearchRequests": 0,
+     "costUSD": 0.051628,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 94,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 6646,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 12434,
+   "system": "Run b369ef50.\n{{rules rules_people.md}}\nYou lead a team of 5 workers and one checker.",
+   "prompt": "Your workers and your checker have finished. Write the final list of matching pairs for the owner.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"a\": \"R001\", \"b\": \"R002\"}, ...]}\n\nWorkers' findings:\n{\"id\": \"F1\", \"worker\": 1, \"a\": \"R001\", \"b\": \"R103\"}\n{\"id\": \"F2\", \"worker\": 1, \"a\": \"R103\", \"b\": \"R131\"}\n{\"id\": \"F3\", \"worker\": 1, \"a\": \"R001\", \"b\": \"R131\"}\n{\"id\": \"F4\", \"worker\": 1, \"a\": \"R057\", \"b\": \"R224\"}\n{\"id\": \"F5\", \"worker\": 1, \"a\": \"R182\", \"b\": \"R224\"}\n{\"id\": \"F6\", \"worker\": 1, \"a\": \"R057\", \"b\": \"R182\"}\n{\"id\": \"F7\", \"worker\": 1, \"a\": \"R228\", \"b\": \"R344\"}\n{\"id\": \"F8\", \"worker\": 1, \"a\": \"R270\", \"b\": \"R309\"}\n{\"id\": \"F9\", \"worker\": 1, \"a\": \"R003\", \"b\": \"R230\"}\n{\"id\": \"F10\", \"worker\": 1, \"a\": \"R031\", \"b\": \"R225\"}\n{\"id\": \"F11\", \"worker\": 1, \"a\": \"R091\", \"b\": \"R128\"}\n{\"id\": \"F12\", \"worker\": 1, \"a\": \"R113\", \"b\": \"R306\"}\n{\"id\": \"F13\", \"worker\": 1, \"a\": \"R171\", \"b\": \"R306\"}\n{\"id\": \"F14\", \"worker\": 1, \"a\": \"R113\", \"b\": \"R171\"}\n{\"id\": \"F15\", \"worker\": 1, \"a\": \"R164\", \"b\": \"R246\"}\n{\"id\": \"F16\", \"worker\": 1, \"a\": \"R004\", \"b\": \"R159\"}\n{\"id\": \"F17\", \"worker\": 1, \"a\": \"R004\", \"b\": \"R289\"}\n{\"id\": \"F18\", \"worker\": 1, \"a\": \"R159\", \"b\": \"R289\"}\n{\"id\": \"F19\", \"worker\": 1, \"a\": \"R005\", \"b\": \"R186\"}\n{\"id\": \"F20\", \"worker\": 1, \"a\": \"R180\", \"b\": \"R186\"}\n{\"id\": \"F21\", \"worker\": 1, \"a\": \"R005\", \"b\": \"R180\"}\n{\"id\": \"F22\", \"worker\": 1, \"a\": \"R047\", \"b\": \"R194\"}\n{\"id\": \"F23\", \"worker\": 1, \"a\": \"R076\", \"b\": \"R241\"}\n{\"id\": \"F24\", \"worker\": 1, \"a\": \"R241\", \"b\": \"R243\"}\n{\"id\": \"F25\", \"worker\": 1, \"a\": \"R076\", \"b\": \"R243\"}\n{\"id\": \"F26\", \"worker\": 1, \"a\": \"R088\", \"b\": \"R218\"}\n{\"id\": \"F27\", \"worker\": 1, \"a\": \"R266\", \"b\": \"R372\"}\n{\"id\": \"F28\", \"worker\": 1, \"a\": \"R018\", \"b\": \"R075\"}\n{\"id\": \"F29\", \"worker\": 1, \"a\": \"R097\", \"b\": \"R199\"}\n{\"id\": \"F30\", \"worker\": 1, \"a\": \"R168\", \"b\": \"R187\"}\n{\"id\": \"F31\", \"worker\": 1, \"a\": \"R187\", \"b\": \"R392\"}\n{\"id\": \"F32\", \"worker\": 1, \"a\": \"R168\", \"b\": \"R392\"}\n{\"id\": \"F33\", \"worker\": 1, \"a\": \"R028\", \"b\": \"R238\"}\n{\"id\": \"F34\", \"worker\": 1, \"a\": \"R045\", \"b\": \"R238\"}\n{\"id\": \"F35\", \"worker\": 1, \"a\": \"R028\", \"b\": \"R045\"}\n{\"id\": \"F36\", \"worker\": 1, \"a\": \"R132\", \"b\": \"R158\"}\n{\"id\": \"F37\", \"worker\": 2, \"a\": \"R010\", \"b\": \"R053\"}\n{\"id\": \"F38\", \"worker\": 2, \"a\": \"R007\", \"b\": \"R281\"}\n{\"id\": \"F39\", \"worker\": 2, \"a\": \"R014\", \"b\": \"R380\"}\n{\"id\": \"F40\", \"worker\": 2, \"a\": \"R369\", \"b\": \"R380\"}\n{\"id\": \"F41\", \"worker\": 2, \"a\": \"R014\", \"b\": \"R369\"}\n{\"id\": \"F42\", \"worker\": 2, \"a\": \"R008\", \"b\": \"R353\"}\n{\"id\": \"F43\", \"worker\": 2, \"a\": \"R017\", \"b\": \"R191\"}\n{\"id\": \"F44\", \"worker\": 2, \"a\": \"R017\", \"b\": \"R229\"}\n{\"id\": \"F45\", \"worker\": 2, \"a\": \"R191\", \"b\": \"R229\"}\n{\"id\": \"F46\", \"worker\": 2, \"a\": \"R213\", \"b\": \"R351\"}\n{\"id\": \"F47\", \"worker\": 2, \"a\": \"R009\", \"b\": \"R019\"}\n{\"id\": \"F48\", \"worker\": 2, \"a\": \"R019\", \"b\": \"R248\"}\n{\"id\": \"F49\", \"worker\": 2, \"a\": \"R009\", \"b\": \"R248\"}\n{\"id\": \"F50\", \"worker\": 2, \"a\": \"R135\", \"b\": \"R339\"}\n{\"id\": \"F51\", \"worker\": 2, \"a\": \"R285\", \"b\": \"R374\"}\n{\"id\": \"F52\", \"worker\": 2, \"a\": \"R011\", \"b\": \"R279\"}\n{\"id\": \"F53\", \"worker\": 2, \"a\": \"R124\", \"b\": \"R350\"}\n{\"id\": \"F54\", \"worker\": 2, \"a\": \"R133\", \"b\": \"R209\"}\n{\"id\": \"F55\", \"worker\": 2, \"a\": \"R209\", \"b\": \"R358\"}\n{\"id\": \"F56\", \"worker\": 2, \"a\": \"R133\", \"b\": \"R358\"}\n{\"id\": \"F57\", \"worker\": 2, \"a\": \"R032\", \"b\": \"R363\"}\n{\"id\": \"F58\", \"worker\": 2, \"a\": \"R032\", \"b\": \"R375\"}\n{\"id\": \"F59\", \"worker\": 2, \"a\": \"R363\", \"b\": \"R375\"}\n{\"id\": \"F60\", \"worker\": 2, \"a\": \"R072\", \"b\": \"R284\"}\n{\"id\": \"F61\", \"worker\": 2, \"a\": \"R284\", \"b\": \"R286\"}\n{\"id\": \"F62\", \"worker\": 2, \"a\": \"R072\", \"b\": \"R286\"}\n{\"id\": \"F63\", \"worker\": 2, \"a\": \"R026\", \"b\": \"R100\"}\n{\"id\": \"F64\", \"worker\": 2, \"a\": \"R046\", \"b\": \"R120\"}\n{\"id\": \"F65\", \"worker\": 2, \"a\": \"R120\", \"b\": \"R216\"}\n{\"id\": \"F66\", \"worker\": 2, \"a\": \"R046\", \"b\": \"R216\"}\n{\"id\": \"F67\", \"worker\": 2, \"a\": \"R146\", \"b\": \"R178\"}\n{\"id\": \"F68\", \"worker\": 2, \"a\": \"R259\", \"b\": \"R337\"}\n{\"id\": \"F69\", \"worker\": 2, \"a\": \"R063\", \"b\": \"R261\"}\n{\"id\": \"F70\", \"worker\": 2, \"a\": \"R063\", \"b\": \"R292\"}\n{\"id\": \"F71\", \"worker\": 2, \"a\": \"R261\", \"b\": \"R292\"}\n{\"id\": \"F72\", \"worker\": 2, \"a\": \"R163\", \"b\": \"R250\"}\n{\"id\": \"F73\", \"worker\": 2, \"a\": \"R163\", \"b\": \"R391\"}\n{\"id\": \"F74\", \"worker\": 2, \"a\": \"R250\", \"b\": \"R391\"}\n{\"id\": \"F75\", \"worker\": 3, \"a\": \"R051\", \"b\": \"R116\"}\n{\"id\": \"F76\", \"worker\": 3, \"a\": \"R232\", \"b\": \"R290\"}\n{\"id\": \"F77\", \"worker\": 3, \"a\": \"R067\", \"b\": \"R390\"}\n{\"id\": \"F78\", \"worker\": 3, \"a\": \"R249\", \"b\": \"R315\"}\n{\"id\": \"F79\", \"worker\": 3, \"a\": \"R315\", \"b\": \"R373\"}\n{\"id\": \"F80\", \"worker\": 3, \"a\": \"R249\", \"b\": \"R373\"}\n{\"id\": \"F81\", \"worker\": 3, \"a\": \"R022\", \"b\": \"R361\"}\n{\"id\": \"F82\", \"worker\": 3, \"a\": \"R268\", \"b\": \"R361\"}\n{\"id\": \"F83\", \"worker\": 3, \"a\": \"R022\", \"b\": \"R268\"}\n{\"id\": \"F84\", \"worker\": 3, \"a\": \"R041\", \"b\": \"R237\"}\n{\"id\": \"F85\", \"worker\": 3, \"a\": \"R110\", \"b\": \"R192\"}\n{\"id\": \"F86\", \"worker\": 3, \"a\": \"R192\", \"b\": \"R388\"}\n{\"id\": \"F87\", \"worker\": 3, \"a\": \"R110\", \"b\": \"R388\"}\n{\"id\": \"F88\", \"worker\": 3, \"a\": \"R134\", \"b\": \"R152\"}\n{\"id\": \"F89\", \"worker\": 3, \"a\": \"R043\", \"b\": \"R073\"}\n{\"id\": \"F90\", \"worker\": 3, \"a\": \"R043\", \"b\": \"R367\"}\n{\"id\": \"F91\", \"worker\": 3, \"a\": \"R073\", \"b\": \"R367\"}\n{\"id\": \"F92\", \"worker\": 3, \"a\": \"R220\", \"b\": \"R320\"}\n{\"id\": \"F93\", \"worker\": 3, \"a\": \"R318\", \"b\": \"R320\"}\n{\"id\": \"F94\", \"worker\": 3, \"a\": \"R220\", \"b\": \"R318\"}\n{\"id\": \"F95\", \"worker\": 3, \"a\": \"R027\", \"b\": \"R400\"}\n{\"id\": \"F96\", \"worker\": 3, \"a\": \"R280\", \"b\": \"R400\"}\n{\"id\": \"F97\", \"worker\": 3, \"a\": \"R027\", \"b\": \"R280\"}\n{\"id\": \"F98\", \"worker\": 3, \"a\": \"R104\", \"b\": \"R267\"}\n{\"id\": \"F99\", \"worker\": 3, \"a\": \"R157\", \"b\": \"R267\"}\n{\"id\": \"F100\", \"worker\": 3, \"a\": \"R104\", \"b\": \"R157\"}\n{\"id\": \"F101\", \"worker\": 3, \"a\": \"R174\", \"b\": \"R349\"}\n{\"id\": \"F102\", \"worker\": 3, \"a\": \"R077\", \"b\": \"R092\"}\n{\"id\": \"F103\", \"worker\": 3, \"a\": \"R049\", \"b\": \"R065\"}\n{\"id\": \"F104\", \"worker\": 3, \"a\": \"R098\", \"b\": \"R398\"}\n{\"id\": \"F105\", \"worker\": 4, \"a\": \"R162\", \"b\": \"R371\"}\n{\"id\": \"F106\", \"worker\": 4, \"a\": \"R094\", \"b\": \"R206\"}\n{\"id\": \"F107\", \"worker\": 4, \"a\": \"R206\", \"b\": \"R242\"}\n{\"id\": \"F108\", \"worker\": 4, \"a\": \"R094\", \"b\": \"R242\"}\n{\"id\": \"F109\", \"worker\": 4, \"a\": \"R185\", \"b\": \"R346\"}\n{\"id\": \"F110\", \"worker\": 4, \"a\": \"R129\", \"b\": \"R378\"}\n{\"id\": \"F111\", \"worker\": 4, \"a\": \"R036\", \"b\": \"R258\"}\n{\"id\": \"F112\", \"worker\": 4, \"a\": \"R048\", \"b\": \"R365\"}\n{\"id\": \"F113\", \"worker\": 4, \"a\": \"R107\", \"b\": \"R386\"}\n{\"id\": \"F114\", \"worker\": 4, \"a\": \"R342\", \"b\": \"R386\"}\n{\"id\": \"F115\", \"worker\": 4, \"a\": \"R107\", \"b\": \"R342\"}\n{\"id\": \"F116\", \"worker\": 4, \"a\": \"R130\", \"b\": \"R389\"}\n{\"id\": \"F117\", \"worker\": 4, \"a\": \"R170\", \"b\": \"R301\"}\n{\"id\": \"F118\", \"worker\": 4, \"a\": \"R038\", \"b\": \"R155\"}\n{\"id\": \"F119\", \"worker\": 4, \"a\": \"R155\", \"b\": \"R254\"}\n{\"id\": \"F120\", \"worker\": 4, \"a\": \"R038\", \"b\": \"R254\"}\n{\"id\": \"F121\", \"worker\": 4, \"a\": \"R054\", \"b\": \"R166\"}\n{\"id\": \"F122\", \"worker\": 4, \"a\": \"R251\", \"b\": \"R271\"}\n{\"id\": \"F123\", \"worker\": 4, \"a\": \"R039\", \"b\": \"R308\"}\n{\"id\": \"F124\", \"worker\": 4, \"a\": \"R122\", \"b\": \"R308\"}\n{\"id\": \"F125\", \"worker\": 4, \"a\": \"R039\", \"b\": \"R122\"}\n{\"id\": \"F126\", \"worker\": 4, \"a\": \"R190\", \"b\": \"R200\"}\n{\"id\": \"F127\", \"worker\": 4, \"a\": \"R099\", \"b\": \"R142\"}\n{\"id\": \"F128\", \"worker\": 4, \"a\": \"R055\", \"b\": \"R142\"}\n{\"id\": \"F129\", \"worker\": 4, \"a\": \"R055\", \"b\": \"R099\"}\n{\"id\": \"F130\", \"worker\": 4, \"a\": \"R145\", \"b\": \"R385\"}\n{\"id\": \"F131\", \"worker\": 4, \"a\": \"R210\", \"b\": \"R257\"}\n{\"id\": \"F132\", \"worker\": 4, \"a\": \"R210\", \"b\": \"R333\"}\n{\"id\": \"F133\", \"worker\": 4, \"a\": \"R257\", \"b\": \"R333\"}\n{\"id\": \"F134\", \"worker\": 5, \"a\": \"R002\", \"b\": \"R274\"}\n{\"id\": \"F135\", \"worker\": 5, \"a\": \"R080\", \"b\": \"R252\"}\n{\"id\": \"F136\", \"worker\": 5, \"a\": \"R074\", \"b\": \"R197\"}\n{\"id\": \"F137\", \"worker\": 5, \"a\": \"R197\", \"b\": \"R340\"}\n{\"id\": \"F138\", \"worker\": 5, \"a\": \"R074\", \"b\": \"R340\"}\n{\"id\": \"F139\", \"worker\": 5, \"a\": \"R095\", \"b\": \"R341\"}\n{\"id\": \"F140\", \"worker\": 5, \"a\": \"R136\", \"b\": \"R379\"}\n{\"id\": \"F141\", \"worker\": 5, \"a\": \"R149\", \"b\": \"R307\"}\n{\"id\": \"F142\", \"worker\": 5, \"a\": \"R167\", \"b\": \"R355\"}\n{\"id\": \"F143\", \"worker\": 5, \"a\": \"R169\", \"b\": \"R355\"}\n{\"id\": \"F144\", \"worker\": 5, \"a\": \"R167\", \"b\": \"R169\"}\n{\"id\": \"F145\", \"worker\": 5, \"a\": \"R062\", \"b\": \"R144\"}\n{\"id\": \"F146\", \"worker\": 5, \"a\": \"R062\", \"b\": \"R147\"}\n{\"id\": \"F147\", \"worker\": 5, \"a\": \"R144\", \"b\": \"R147\"}\n{\"id\": \"F148\", \"worker\": 5, \"a\": \"R179\", \"b\": \"R298\"}\n{\"id\": \"F149\", \"worker\": 5, \"a\": \"R297\", \"b\": \"R343\"}\n{\"id\": \"F150\", \"worker\": 5, \"a\": \"R064\", \"b\": \"R330\"}\n{\"id\": \"F151\", \"worker\": 5, \"a\": \"R265\", \"b\": \"R357\"}\n{\"id\": \"F152\", \"worker\": 5, \"a\": \"R089\", \"b\": \"R272\"}\n{\"id\": \"F153\", \"worker\": 5, \"a\": \"R328\", \"b\": \"R396\"}\n{\"id\": \"F154\", \"worker\": 5, \"a\": \"R300\", \"b\": \"R314\"}\n{\"id\": \"F155\", \"worker\": 5, \"a\": \"R087\", \"b\": \"R233\"}\n{\"id\": \"F156\", \"worker\": 5, \"a\": \"R090\", \"b\": \"R188\"}\n{\"id\": \"F157\", \"worker\": 5, \"a\": \"R123\", \"b\": \"R127\"}\n{\"id\": \"F158\", \"worker\": 5, \"a\": \"R123\", \"b\": \"R138\"}\n{\"id\": \"F159\", \"worker\": 5, \"a\": \"R127\", \"b\": \"R138\"}\n{\"id\": \"F160\", \"worker\": 5, \"a\": \"R153\", \"b\": \"R226\"}\n\n\nChecker's report:\n{\"confirmed\": [\"F1\", \"F2\", \"F3\", \"F4\", \"F5\", \"F6\", \"F7\", \"F8\", \"F9\", \"F10\", \"F11\", \"F12\", \"F13\", \"F14\", \"F15\", \"F16\", \"F17\", \"F18\", \"F19\", \"F20\", \"F21\", \"F22\", \"F23\", \"F24\", \"F25\", \"F26\", \"F27\", \"F28\", \"F29\", \"F30\", \"F31\", \"F32\", \"F33\", \"F34\", \"F35\", \"F36\", \"F37\", \"F38\", \"F39\", \"F40\", \"F41\", \"F42\", \"F43\", \"F44\", \"F45\", \"F46\", \"F47\", \"F48\", \"F49\", \"F50\", \"F51\", \"F52\", \"F53\", \"F54\", \"F55\", \"F56\", \"F57\", \"F58\", \"F59\", \"F60\", \"F61\", \"F62\", \"F63\", \"F64\", \"F65\", \"F66\", \"F67\", \"F68\", \"F69\", \"F70\", \"F71\", \"F72\", \"F73\", \"F74\", \"F75\", \"F76\", \"F77\", \"F78\", \"F79\", \"F80\", \"F81\", \"F82\", \"F83\", \"F84\", \"F85\", \"F86\", \"F87\", \"F88\", \"F89\", \"F90\", \"F91\", \"F92\", \"F93\", \"F94\", \"F95\", \"F96\", \"F97\", \"F98\", \"F99\", \"F100\", \"F101\", \"F102\", \"F103\", \"F104\", \"F105\", \"F106\", \"F107\", \"F108\", \"F109\", \"F110\", \"F111\", \"F112\", \"F113\", \"F114\", \"F115\", \"F116\", \"F117\", \"F118\", \"F119\", \"F120\", \"F121\", \"F122\", \"F123\", \"F124\", \"F125\", \"F126\", \"F127\", \"F128\", \"F129\", \"F130\", \"F131\", \"F132\", \"F133\", \"F134\", \"F135\", \"F136\", \"F137\", \"F138\", \"F139\", \"F140\", \"F141\", \"F142\", \"F143\", \"F144\", \"F145\", \"F146\", \"F147\", \"F148\", \"F149\", \"F150\", \"F151\", \"F152\", \"F153\", \"F154\", \"F155\", \"F156\", \"F157\", \"F158\", \"F159\", \"F160\"], \"rejected\": [], \"added\": []}",
+   "answer": "{\"findings\": [{\"a\":\"R001\",\"b\":\"R103\"},{\"a\":\"R103\",\"b\":\"R131\"},{\"a\":\"R001\",\"b\":\"R131\"},{\"a\":\"R057\",\"b\":\"R224\"},{\"a\":\"R182\",\"b\":\"R224\"},{\"a\":\"R057\",\"b\":\"R182\"},{\"a\":\"R228\",\"b\":\"R344\"},{\"a\":\"R270\",\"b\":\"R309\"},{\"a\":\"R003\",\"b\":\"R230\"},{\"a\":\"R031\",\"b\":\"R225\"},{\"a\":\"R091\",\"b\":\"R128\"},{\"a\":\"R113\",\"b\":\"R306\"},{\"a\":\"R171\",\"b\":\"R306\"},{\"a\":\"R113\",\"b\":\"R171\"},{\"a\":\"R164\",\"b\":\"R246\"},{\"a\":\"R004\",\"b\":\"R159\"},{\"a\":\"R004\",\"b\":\"R289\"},{\"a\":\"R159\",\"b\":\"R289\"},{\"a\":\"R005\",\"b\":\"R186\"},{\"a\":\"R180\",\"b\":\"R186\"},{\"a\":\"R005\",\"b\":\"R180\"},{\"a\":\"R047\",\"b\":\"R194\"},{\"a\":\"R076\",\"b\":\"R241\"},{\"a\":\"R241\",\"b\":\"R243\"},{\"a\":\"R076\",\"b\":\"R243\"},{\"a\":\"R088\",\"b\":\"R218\"},{\"a\":\"R266\",\"b\":\"R372\"},{\"a\":\"R018\",\"b\":\"R075\"},{\"a\":\"R097\",\"b\":\"R199\"},{\"a\":\"R168\",\"b\":\"R187\"},{\"a\":\"R187\",\"b\":\"R392\"},{\"a\":\"R168\",\"b\":\"R392\"},{\"a\":\"R028\",\"b\":\"R238\"},{\"a\":\"R045\",\"b\":\"R238\"},{\"a\":\"R028\",\"b\":\"R045\"},{\"a\":\"R132\",\"b\":\"R158\"},{\"a\":\"R010\",\"b\":\"R053\"},{\"a\":\"R007\",\"b\":\"R281\"},{\"a\":\"R014\",\"b\":\"R380\"},{\"a\":\"R369\",\"b\":\"R380\"},{\"a\":\"R014\",\"b\":\"R369\"},{\"a\":\"R008\",\"b\":\"R353\"},{\"a\":\"R017\",\"b\":\"R191\"},{\"a\":\"R017\",\"b\":\"R229\"},{\"a\":\"R191\",\"b\":\"R229\"},{\"a\":\"R213\",\"b\":\"R351\"},{\"a\":\"R009\",\"b\":\"R019\"},{\"a\":\"R019\",\"b\":\"R248\"},{\"a\":\"R009\",\"b\":\"R248\"},{\"a\":\"R135\",\"b\":\"R339\"},{\"a\":\"R285\",\"b\":\"R374\"},{\"a\":\"R011\",\"b\":\"R279\"},{\"a\":\"R124\",\"b\":\"R350\"},{\"a\":\"R133\",\"b\":\"R209\"},{\"a\":\"R209\",\"b\":\"R358\"},{\"a\":\"R133\",\"b\":\"R358\"},{\"a\":\"R032\",\"b\":\"R363\"},{\"a\":\"R032\",\"b\":\"R375\"},{\"a\":\"R363\",\"b\":\"R375\"},{\"a\":\"R072\",\"b\":\"R284\"},{\"a\":\"R284\",\"b\":\"R286\"},{\"a\":\"R072\",\"b\":\"R286\"},{\"a\":\"R026\",\"b\":\"R100\"},{\"a\":\"R046\",\"b\":\"R120\"},{\"a\":\"R120\",\"b\":\"R216\"},{\"a\":\"R046\",\"b\":\"R216\"},{\"a\":\"R146\",\"b\":\"R178\"},{\"a\":\"R259\",\"b\":\"R337\"},{\"a\":\"R063\",\"b\":\"R261\"},{\"a\":\"R063\",\"b\":\"R292\"},{\"a\":\"R261\",\"b\":\"R292\"},{\"a\":\"R163\",\"b\":\"R250\"},{\"a\":\"R163\",\"b\":\"R391\"},{\"a\":\"R250\",\"b\":\"R391\"},{\"a\":\"R051\",\"b\":\"R116\"},{\"a\":\"R232\",\"b\":\"R290\"},{\"a\":\"R067\",\"b\":\"R390\"},{\"a\":\"R249\",\"b\":\"R315\"},{\"a\":\"R315\",\"b\":\"R373\"},{\"a\":\"R249\",\"b\":\"R373\"},{\"a\":\"R022\",\"b\":\"R361\"},{\"a\":\"R268\",\"b\":\"R361\"},{\"a\":\"R022\",\"b\":\"R268\"},{\"a\":\"R041\",\"b\":\"R237\"},{\"a\":\"R110\",\"b\":\"R192\"},{\"a\":\"R192\",\"b\":\"R388\"},{\"a\":\"R110\",\"b\":\"R388\"},{\"a\":\"R134\",\"b\":\"R152\"},{\"a\":\"R043\",\"b\":\"R073\"},{\"a\":\"R043\",\"b\":\"R367\"},{\"a\":\"R073\",\"b\":\"R367\"},{\"a\":\"R220\",\"b\":\"R320\"},{\"a\":\"R318\",\"b\":\"R320\"},{\"a\":\"R220\",\"b\":\"R318\"},{\"a\":\"R027\",\"b\":\"R400\"},{\"a\":\"R280\",\"b\":\"R400\"},{\"a\":\"R027\",\"b\":\"R280\"},{\"a\":\"R104\",\"b\":\"R267\"},{\"a\":\"R157\",\"b\":\"R267\"},{\"a\":\"R104\",\"b\":\"R157\"},{\"a\":\"R174\",\"b\":\"R349\"},{\"a\":\"R077\",\"b\":\"R092\"},{\"a\":\"R049\",\"b\":\"R065\"},{\"a\":\"R098\",\"b\":\"R398\"},{\"a\":\"R162\",\"b\":\"R371\"},{\"a\":\"R094\",\"b\":\"R206\"},{\"a\":\"R206\",\"b\":\"R242\"},{\"a\":\"R094\",\"b\":\"R242\"},{\"a\":\"R185\",\"b\":\"R346\"},{\"a\":\"R129\",\"b\":\"R378\"},{\"a\":\"R036\",\"b\":\"R258\"},{\"a\":\"R048\",\"b\":\"R365\"},{\"a\":\"R107\",\"b\":\"R386\"},{\"a\":\"R342\",\"b\":\"R386\"},{\"a\":\"R107\",\"b\":\"R342\"},{\"a\":\"R130\",\"b\":\"R389\"},{\"a\":\"R170\",\"b\":\"R301\"},{\"a\":\"R038\",\"b\":\"R155\"},{\"a\":\"R155\",\"b\":\"R254\"},{\"a\":\"R038\",\"b\":\"R254\"},{\"a\":\"R054\",\"b\":\"R166\"},{\"a\":\"R251\",\"b\":\"R271\"},{\"a\":\"R039\",\"b\":\"R308\"},{\"a\":\"R122\",\"b\":\"R308\"},{\"a\":\"R039\",\"b\":\"R122\"},{\"a\":\"R190\",\"b\":\"R200\"},{\"a\":\"R099\",\"b\":\"R142\"},{\"a\":\"R055\",\"b\":\"R142\"},{\"a\":\"R055\",\"b\":\"R099\"},{\"a\":\"R145\",\"b\":\"R385\"},{\"a\":\"R210\",\"b\":\"R257\"},{\"a\":\"R210\",\"b\":\"R333\"},{\"a\":\"R257\",\"b\":\"R333\"},{\"a\":\"R002\",\"b\":\"R274\"},{\"a\":\"R080\",\"b\":\"R252\"},{\"a\":\"R074\",\"b\":\"R197\"},{\"a\":\"R197\",\"b\":\"R340\"},{\"a\":\"R074\",\"b\":\"R340\"},{\"a\":\"R095\",\"b\":\"R341\"},{\"a\":\"R136\",\"b\":\"R379\"},{\"a\":\"R149\",\"b\":\"R307\"},{\"a\":\"R167\",\"b\":\"R355\"},{\"a\":\"R169\",\"b\":\"R355\"},{\"a\":\"R167\",\"b\":\"R169\"},{\"a\":\"R062\",\"b\":\"R144\"},{\"a\":\"R062\",\"b\":\"R147\"},{\"a\":\"R144\",\"b\":\"R147\"},{\"a\":\"R179\",\"b\":\"R298\"},{\"a\":\"R297\",\"b\":\"R343\"},{\"a\":\"R064\",\"b\":\"R330\"},{\"a\":\"R265\",\"b\":\"R357\"},{\"a\":\"R089\",\"b\":\"R272\"},{\"a\":\"R328\",\"b\":\"R396\"},{\"a\":\"R300\",\"b\":\"R314\"},{\"a\":\"R087\",\"b\":\"R233\"},{\"a\":\"R090\",\"b\":\"R188\"},{\"a\":\"R123\",\"b\":\"R127\"},{\"a\":\"R123\",\"b\":\"R138\"},{\"a\":\"R127\",\"b\":\"R138\"},{\"a\":\"R153\",\"b\":\"R226\"}]}"
+  }
+ ],
+ "relay": {
+  "workers": 5,
+  "shares": [
+   [
+    "R001",
+    "R044",
+    "R057",
+    "R069",
+    "R103",
+    "R126",
+    "R131",
+    "R141",
+    "R182",
+    "R224",
+    "R228",
+    "R234",
+    "R262",
+    "R270",
+    "R276",
+    "R309",
+    "R344",
+    "R381",
+    "R397",
+    "R003",
+    "R031",
+    "R042",
+    "R086",
+    "R091",
+    "R112",
+    "R113",
+    "R128",
+    "R161",
+    "R164",
+    "R171",
+    "R205",
+    "R225",
+    "R230",
+    "R246",
+    "R303",
+    "R306",
+    "R004",
+    "R005",
+    "R047",
+    "R052",
+    "R076",
+    "R078",
+    "R084",
+    "R088",
+    "R159",
+    "R180",
+    "R186",
+    "R194",
+    "R218",
+    "R231",
+    "R241",
+    "R243",
+    "R260",
+    "R266",
+    "R289",
+    "R334",
+    "R372",
+    "R394",
+    "R006",
+    "R018",
+    "R075",
+    "R097",
+    "R125",
+    "R168",
+    "R187",
+    "R199",
+    "R217",
+    "R322",
+    "R392",
+    "R028",
+    "R045",
+    "R059",
+    "R132",
+    "R158",
+    "R177",
+    "R204",
+    "R238",
+    "R278"
+   ],
+   [
+    "R007",
+    "R010",
+    "R014",
+    "R053",
+    "R154",
+    "R160",
+    "R207",
+    "R281",
+    "R348",
+    "R369",
+    "R380",
+    "R008",
+    "R017",
+    "R029",
+    "R106",
+    "R118",
+    "R191",
+    "R193",
+    "R213",
+    "R229",
+    "R351",
+    "R353",
+    "R009",
+    "R019",
+    "R135",
+    "R198",
+    "R248",
+    "R285",
+    "R339",
+    "R360",
+    "R374",
+    "R011",
+    "R056",
+    "R093",
+    "R124",
+    "R133",
+    "R209",
+    "R279",
+    "R283",
+    "R296",
+    "R311",
+    "R350",
+    "R358",
+    "R012",
+    "R021",
+    "R032",
+    "R070",
+    "R072",
+    "R102",
+    "R284",
+    "R286",
+    "R287",
+    "R316",
+    "R347",
+    "R363",
+    "R375",
+    "R384",
+    "R013",
+    "R016",
+    "R026",
+    "R046",
+    "R066",
+    "R071",
+    "R100",
+    "R119",
+    "R120",
+    "R146",
+    "R178",
+    "R216",
+    "R259",
+    "R329",
+    "R337",
+    "R376",
+    "R393",
+    "R063",
+    "R079",
+    "R163",
+    "R250",
+    "R261",
+    "R292",
+    "R391"
+   ],
+   [
+    "R015",
+    "R023",
+    "R051",
+    "R116",
+    "R183",
+    "R189",
+    "R227",
+    "R232",
+    "R282",
+    "R288",
+    "R290",
+    "R326",
+    "R331",
+    "R020",
+    "R067",
+    "R176",
+    "R236",
+    "R244",
+    "R249",
+    "R304",
+    "R312",
+    "R315",
+    "R368",
+    "R373",
+    "R390",
+    "R022",
+    "R024",
+    "R041",
+    "R110",
+    "R134",
+    "R148",
+    "R152",
+    "R184",
+    "R192",
+    "R219",
+    "R237",
+    "R239",
+    "R268",
+    "R273",
+    "R319",
+    "R361",
+    "R366",
+    "R388",
+    "R025",
+    "R043",
+    "R073",
+    "R105",
+    "R220",
+    "R318",
+    "R320",
+    "R321",
+    "R354",
+    "R367",
+    "R027",
+    "R083",
+    "R104",
+    "R157",
+    "R165",
+    "R174",
+    "R267",
+    "R280",
+    "R349",
+    "R400",
+    "R030",
+    "R049",
+    "R060",
+    "R065",
+    "R077",
+    "R092",
+    "R098",
+    "R108",
+    "R140",
+    "R175",
+    "R247",
+    "R291",
+    "R398"
+   ],
+   [
+    "R034",
+    "R035",
+    "R050",
+    "R094",
+    "R109",
+    "R129",
+    "R151",
+    "R156",
+    "R162",
+    "R185",
+    "R206",
+    "R212",
+    "R242",
+    "R255",
+    "R264",
+    "R346",
+    "R371",
+    "R378",
+    "R036",
+    "R048",
+    "R107",
+    "R130",
+    "R170",
+    "R181",
+    "R215",
+    "R235",
+    "R258",
+    "R301",
+    "R342",
+    "R365",
+    "R386",
+    "R389",
+    "R038",
+    "R054",
+    "R139",
+    "R155",
+    "R166",
+    "R195",
+    "R251",
+    "R254",
+    "R271",
+    "R323",
+    "R335",
+    "R370",
+    "R387",
+    "R039",
+    "R040",
+    "R085",
+    "R121",
+    "R122",
+    "R190",
+    "R200",
+    "R256",
+    "R275",
+    "R308",
+    "R313",
+    "R336",
+    "R055",
+    "R061",
+    "R099",
+    "R142",
+    "R145",
+    "R210",
+    "R221",
+    "R257",
+    "R269",
+    "R333",
+    "R385",
+    "R033",
+    "R202",
+    "R263",
+    "R294",
+    "R299",
+    "R324",
+    "R377",
+    "R399"
+   ],
+   [
+    "R002",
+    "R037",
+    "R080",
+    "R081",
+    "R137",
+    "R201",
+    "R240",
+    "R252",
+    "R274",
+    "R277",
+    "R327",
+    "R074",
+    "R095",
+    "R136",
+    "R149",
+    "R167",
+    "R169",
+    "R196",
+    "R197",
+    "R307",
+    "R340",
+    "R341",
+    "R355",
+    "R379",
+    "R062",
+    "R082",
+    "R144",
+    "R147",
+    "R179",
+    "R297",
+    "R298",
+    "R338",
+    "R343",
+    "R064",
+    "R173",
+    "R214",
+    "R265",
+    "R295",
+    "R330",
+    "R357",
+    "R359",
+    "R058",
+    "R068",
+    "R089",
+    "R114",
+    "R115",
+    "R143",
+    "R253",
+    "R272",
+    "R293",
+    "R305",
+    "R328",
+    "R352",
+    "R362",
+    "R364",
+    "R396",
+    "R096",
+    "R117",
+    "R150",
+    "R245",
+    "R300",
+    "R302",
+    "R314",
+    "R325",
+    "R345",
+    "R356",
+    "R383",
+    "R087",
+    "R090",
+    "R101",
+    "R123",
+    "R127",
+    "R138",
+    "R172",
+    "R188",
+    "R203",
+    "R211",
+    "R222",
+    "R223",
+    "R233",
+    "R382",
+    "R111",
+    "R153",
+    "R208",
+    "R226",
+    "R310",
+    "R317",
+    "R332",
+    "R395"
+   ]
+  ],
+  "listed": [
+   {
+    "id": "F1",
+    "worker": 1,
+    "a": "R001",
+    "b": "R103"
+   },
+   {
+    "id": "F2",
+    "worker": 1,
+    "a": "R103",
+    "b": "R131"
+   },
+   {
+    "id": "F3",
+    "worker": 1,
+    "a": "R001",
+    "b": "R131"
+   },
+   {
+    "id": "F4",
+    "worker": 1,
+    "a": "R057",
+    "b": "R224"
+   },
+   {
+    "id": "F5",
+    "worker": 1,
+    "a": "R182",
+    "b": "R224"
+   },
+   {
+    "id": "F6",
+    "worker": 1,
+    "a": "R057",
+    "b": "R182"
+   },
+   {
+    "id": "F7",
+    "worker": 1,
+    "a": "R228",
+    "b": "R344"
+   },
+   {
+    "id": "F8",
+    "worker": 1,
+    "a": "R270",
+    "b": "R309"
+   },
+   {
+    "id": "F9",
+    "worker": 1,
+    "a": "R003",
+    "b": "R230"
+   },
+   {
+    "id": "F10",
+    "worker": 1,
+    "a": "R031",
+    "b": "R225"
+   },
+   {
+    "id": "F11",
+    "worker": 1,
+    "a": "R091",
+    "b": "R128"
+   },
+   {
+    "id": "F12",
+    "worker": 1,
+    "a": "R113",
+    "b": "R306"
+   },
+   {
+    "id": "F13",
+    "worker": 1,
+    "a": "R171",
+    "b": "R306"
+   },
+   {
+    "id": "F14",
+    "worker": 1,
+    "a": "R113",
+    "b": "R171"
+   },
+   {
+    "id": "F15",
+    "worker": 1,
+    "a": "R164",
+    "b": "R246"
+   },
+   {
+    "id": "F16",
+    "worker": 1,
+    "a": "R004",
+    "b": "R159"
+   },
+   {
+    "id": "F17",
+    "worker": 1,
+    "a": "R004",
+    "b": "R289"
+   },
+   {
+    "id": "F18",
+    "worker": 1,
+    "a": "R159",
+    "b": "R289"
+   },
+   {
+    "id": "F19",
+    "worker": 1,
+    "a": "R005",
+    "b": "R186"
+   },
+   {
+    "id": "F20",
+    "worker": 1,
+    "a": "R180",
+    "b": "R186"
+   },
+   {
+    "id": "F21",
+    "worker": 1,
+    "a": "R005",
+    "b": "R180"
+   },
+   {
+    "id": "F22",
+    "worker": 1,
+    "a": "R047",
+    "b": "R194"
+   },
+   {
+    "id": "F23",
+    "worker": 1,
+    "a": "R076",
+    "b": "R241"
+   },
+   {
+    "id": "F24",
+    "worker": 1,
+    "a": "R241",
+    "b": "R243"
+   },
+   {
+    "id": "F25",
+    "worker": 1,
+    "a": "R076",
+    "b": "R243"
+   },
+   {
+    "id": "F26",
+    "worker": 1,
+    "a": "R088",
+    "b": "R218"
+   },
+   {
+    "id": "F27",
+    "worker": 1,
+    "a": "R266",
+    "b": "R372"
+   },
+   {
+    "id": "F28",
+    "worker": 1,
+    "a": "R018",
+    "b": "R075"
+   },
+   {
+    "id": "F29",
+    "worker": 1,
+    "a": "R097",
+    "b": "R199"
+   },
+   {
+    "id": "F30",
+    "worker": 1,
+    "a": "R168",
+    "b": "R187"
+   },
+   {
+    "id": "F31",
+    "worker": 1,
+    "a": "R187",
+    "b": "R392"
+   },
+   {
+    "id": "F32",
+    "worker": 1,
+    "a": "R168",
+    "b": "R392"
+   },
+   {
+    "id": "F33",
+    "worker": 1,
+    "a": "R028",
+    "b": "R238"
+   },
+   {
+    "id": "F34",
+    "worker": 1,
+    "a": "R045",
+    "b": "R238"
+   },
+   {
+    "id": "F35",
+    "worker": 1,
+    "a": "R028",
+    "b": "R045"
+   },
+   {
+    "id": "F36",
+    "worker": 1,
+    "a": "R132",
+    "b": "R158"
+   },
+   {
+    "id": "F37",
+    "worker": 2,
+    "a": "R010",
+    "b": "R053"
+   },
+   {
+    "id": "F38",
+    "worker": 2,
+    "a": "R007",
+    "b": "R281"
+   },
+   {
+    "id": "F39",
+    "worker": 2,
+    "a": "R014",
+    "b": "R380"
+   },
+   {
+    "id": "F40",
+    "worker": 2,
+    "a": "R369",
+    "b": "R380"
+   },
+   {
+    "id": "F41",
+    "worker": 2,
+    "a": "R014",
+    "b": "R369"
+   },
+   {
+    "id": "F42",
+    "worker": 2,
+    "a": "R008",
+    "b": "R353"
+   },
+   {
+    "id": "F43",
+    "worker": 2,
+    "a": "R017",
+    "b": "R191"
+   },
+   {
+    "id": "F44",
+    "worker": 2,
+    "a": "R017",
+    "b": "R229"
+   },
+   {
+    "id": "F45",
+    "worker": 2,
+    "a": "R191",
+    "b": "R229"
+   },
+   {
+    "id": "F46",
+    "worker": 2,
+    "a": "R213",
+    "b": "R351"
+   },
+   {
+    "id": "F47",
+    "worker": 2,
+    "a": "R009",
+    "b": "R019"
+   },
+   {
+    "id": "F48",
+    "worker": 2,
+    "a": "R019",
+    "b": "R248"
+   },
+   {
+    "id": "F49",
+    "worker": 2,
+    "a": "R009",
+    "b": "R248"
+   },
+   {
+    "id": "F50",
+    "worker": 2,
+    "a": "R135",
+    "b": "R339"
+   },
+   {
+    "id": "F51",
+    "worker": 2,
+    "a": "R285",
+    "b": "R374"
+   },
+   {
+    "id": "F52",
+    "worker": 2,
+    "a": "R011",
+    "b": "R279"
+   },
+   {
+    "id": "F53",
+    "worker": 2,
+    "a": "R124",
+    "b": "R350"
+   },
+   {
+    "id": "F54",
+    "worker": 2,
+    "a": "R133",
+    "b": "R209"
+   },
+   {
+    "id": "F55",
+    "worker": 2,
+    "a": "R209",
+    "b": "R358"
+   },
+   {
+    "id": "F56",
+    "worker": 2,
+    "a": "R133",
+    "b": "R358"
+   },
+   {
+    "id": "F57",
+    "worker": 2,
+    "a": "R032",
+    "b": "R363"
+   },
+   {
+    "id": "F58",
+    "worker": 2,
+    "a": "R032",
+    "b": "R375"
+   },
+   {
+    "id": "F59",
+    "worker": 2,
+    "a": "R363",
+    "b": "R375"
+   },
+   {
+    "id": "F60",
+    "worker": 2,
+    "a": "R072",
+    "b": "R284"
+   },
+   {
+    "id": "F61",
+    "worker": 2,
+    "a": "R284",
+    "b": "R286"
+   },
+   {
+    "id": "F62",
+    "worker": 2,
+    "a": "R072",
+    "b": "R286"
+   },
+   {
+    "id": "F63",
+    "worker": 2,
+    "a": "R026",
+    "b": "R100"
+   },
+   {
+    "id": "F64",
+    "worker": 2,
+    "a": "R046",
+    "b": "R120"
+   },
+   {
+    "id": "F65",
+    "worker": 2,
+    "a": "R120",
+    "b": "R216"
+   },
+   {
+    "id": "F66",
+    "worker": 2,
+    "a": "R046",
+    "b": "R216"
+   },
+   {
+    "id": "F67",
+    "worker": 2,
+    "a": "R146",
+    "b": "R178"
+   },
+   {
+    "id": "F68",
+    "worker": 2,
+    "a": "R259",
+    "b": "R337"
+   },
+   {
+    "id": "F69",
+    "worker": 2,
+    "a": "R063",
+    "b": "R261"
+   },
+   {
+    "id": "F70",
+    "worker": 2,
+    "a": "R063",
+    "b": "R292"
+   },
+   {
+    "id": "F71",
+    "worker": 2,
+    "a": "R261",
+    "b": "R292"
+   },
+   {
+    "id": "F72",
+    "worker": 2,
+    "a": "R163",
+    "b": "R250"
+   },
+   {
+    "id": "F73",
+    "worker": 2,
+    "a": "R163",
+    "b": "R391"
+   },
+   {
+    "id": "F74",
+    "worker": 2,
+    "a": "R250",
+    "b": "R391"
+   },
+   {
+    "id": "F75",
+    "worker": 3,
+    "a": "R051",
+    "b": "R116"
+   },
+   {
+    "id": "F76",
+    "worker": 3,
+    "a": "R232",
+    "b": "R290"
+   },
+   {
+    "id": "F77",
+    "worker": 3,
+    "a": "R067",
+    "b": "R390"
+   },
+   {
+    "id": "F78",
+    "worker": 3,
+    "a": "R249",
+    "b": "R315"
+   },
+   {
+    "id": "F79",
+    "worker": 3,
+    "a": "R315",
+    "b": "R373"
+   },
+   {
+    "id": "F80",
+    "worker": 3,
+    "a": "R249",
+    "b": "R373"
+   },
+   {
+    "id": "F81",
+    "worker": 3,
+    "a": "R022",
+    "b": "R361"
+   },
+   {
+    "id": "F82",
+    "worker": 3,
+    "a": "R268",
+    "b": "R361"
+   },
+   {
+    "id": "F83",
+    "worker": 3,
+    "a": "R022",
+    "b": "R268"
+   },
+   {
+    "id": "F84",
+    "worker": 3,
+    "a": "R041",
+    "b": "R237"
+   },
+   {
+    "id": "F85",
+    "worker": 3,
+    "a": "R110",
+    "b": "R192"
+   },
+   {
+    "id": "F86",
+    "worker": 3,
+    "a": "R192",
+    "b": "R388"
+   },
+   {
+    "id": "F87",
+    "worker": 3,
+    "a": "R110",
+    "b": "R388"
+   },
+   {
+    "id": "F88",
+    "worker": 3,
+    "a": "R134",
+    "b": "R152"
+   },
+   {
+    "id": "F89",
+    "worker": 3,
+    "a": "R043",
+    "b": "R073"
+   },
+   {
+    "id": "F90",
+    "worker": 3,
+    "a": "R043",
+    "b": "R367"
+   },
+   {
+    "id": "F91",
+    "worker": 3,
+    "a": "R073",
+    "b": "R367"
+   },
+   {
+    "id": "F92",
+    "worker": 3,
+    "a": "R220",
+    "b": "R320"
+   },
+   {
+    "id": "F93",
+    "worker": 3,
+    "a": "R318",
+    "b": "R320"
+   },
+   {
+    "id": "F94",
+    "worker": 3,
+    "a": "R220",
+    "b": "R318"
+   },
+   {
+    "id": "F95",
+    "worker": 3,
+    "a": "R027",
+    "b": "R400"
+   },
+   {
+    "id": "F96",
+    "worker": 3,
+    "a": "R280",
+    "b": "R400"
+   },
+   {
+    "id": "F97",
+    "worker": 3,
+    "a": "R027",
+    "b": "R280"
+   },
+   {
+    "id": "F98",
+    "worker": 3,
+    "a": "R104",
+    "b": "R267"
+   },
+   {
+    "id": "F99",
+    "worker": 3,
+    "a": "R157",
+    "b": "R267"
+   },
+   {
+    "id": "F100",
+    "worker": 3,
+    "a": "R104",
+    "b": "R157"
+   },
+   {
+    "id": "F101",
+    "worker": 3,
+    "a": "R174",
+    "b": "R349"
+   },
+   {
+    "id": "F102",
+    "worker": 3,
+    "a": "R077",
+    "b": "R092"
+   },
+   {
+    "id": "F103",
+    "worker": 3,
+    "a": "R049",
+    "b": "R065"
+   },
+   {
+    "id": "F104",
+    "worker": 3,
+    "a": "R098",
+    "b": "R398"
+   },
+   {
+    "id": "F105",
+    "worker": 4,
+    "a": "R162",
+    "b": "R371"
+   },
+   {
+    "id": "F106",
+    "worker": 4,
+    "a": "R094",
+    "b": "R206"
+   },
+   {
+    "id": "F107",
+    "worker": 4,
+    "a": "R206",
+    "b": "R242"
+   },
+   {
+    "id": "F108",
+    "worker": 4,
+    "a": "R094",
+    "b": "R242"
+   },
+   {
+    "id": "F109",
+    "worker": 4,
+    "a": "R185",
+    "b": "R346"
+   },
+   {
+    "id": "F110",
+    "worker": 4,
+    "a": "R129",
+    "b": "R378"
+   },
+   {
+    "id": "F111",
+    "worker": 4,
+    "a": "R036",
+    "b": "R258"
+   },
+   {
+    "id": "F112",
+    "worker": 4,
+    "a": "R048",
+    "b": "R365"
+   },
+   {
+    "id": "F113",
+    "worker": 4,
+    "a": "R107",
+    "b": "R386"
+   },
+   {
+    "id": "F114",
+    "worker": 4,
+    "a": "R342",
+    "b": "R386"
+   },
+   {
+    "id": "F115",
+    "worker": 4,
+    "a": "R107",
+    "b": "R342"
+   },
+   {
+    "id": "F116",
+    "worker": 4,
+    "a": "R130",
+    "b": "R389"
+   },
+   {
+    "id": "F117",
+    "worker": 4,
+    "a": "R170",
+    "b": "R301"
+   },
+   {
+    "id": "F118",
+    "worker": 4,
+    "a": "R038",
+    "b": "R155"
+   },
+   {
+    "id": "F119",
+    "worker": 4,
+    "a": "R155",
+    "b": "R254"
+   },
+   {
+    "id": "F120",
+    "worker": 4,
+    "a": "R038",
+    "b": "R254"
+   },
+   {
+    "id": "F121",
+    "worker": 4,
+    "a": "R054",
+    "b": "R166"
+   },
+   {
+    "id": "F122",
+    "worker": 4,
+    "a": "R251",
+    "b": "R271"
+   },
+   {
+    "id": "F123",
+    "worker": 4,
+    "a": "R039",
+    "b": "R308"
+   },
+   {
+    "id": "F124",
+    "worker": 4,
+    "a": "R122",
+    "b": "R308"
+   },
+   {
+    "id": "F125",
+    "worker": 4,
+    "a": "R039",
+    "b": "R122"
+   },
+   {
+    "id": "F126",
+    "worker": 4,
+    "a": "R190",
+    "b": "R200"
+   },
+   {
+    "id": "F127",
+    "worker": 4,
+    "a": "R099",
+    "b": "R142"
+   },
+   {
+    "id": "F128",
+    "worker": 4,
+    "a": "R055",
+    "b": "R142"
+   },
+   {
+    "id": "F129",
+    "worker": 4,
+    "a": "R055",
+    "b": "R099"
+   },
+   {
+    "id": "F130",
+    "worker": 4,
+    "a": "R145",
+    "b": "R385"
+   },
+   {
+    "id": "F131",
+    "worker": 4,
+    "a": "R210",
+    "b": "R257"
+   },
+   {
+    "id": "F132",
+    "worker": 4,
+    "a": "R210",
+    "b": "R333"
+   },
+   {
+    "id": "F133",
+    "worker": 4,
+    "a": "R257",
+    "b": "R333"
+   },
+   {
+    "id": "F134",
+    "worker": 5,
+    "a": "R002",
+    "b": "R274"
+   },
+   {
+    "id": "F135",
+    "worker": 5,
+    "a": "R080",
+    "b": "R252"
+   },
+   {
+    "id": "F136",
+    "worker": 5,
+    "a": "R074",
+    "b": "R197"
+   },
+   {
+    "id": "F137",
+    "worker": 5,
+    "a": "R197",
+    "b": "R340"
+   },
+   {
+    "id": "F138",
+    "worker": 5,
+    "a": "R074",
+    "b": "R340"
+   },
+   {
+    "id": "F139",
+    "worker": 5,
+    "a": "R095",
+    "b": "R341"
+   },
+   {
+    "id": "F140",
+    "worker": 5,
+    "a": "R136",
+    "b": "R379"
+   },
+   {
+    "id": "F141",
+    "worker": 5,
+    "a": "R149",
+    "b": "R307"
+   },
+   {
+    "id": "F142",
+    "worker": 5,
+    "a": "R167",
+    "b": "R355"
+   },
+   {
+    "id": "F143",
+    "worker": 5,
+    "a": "R169",
+    "b": "R355"
+   },
+   {
+    "id": "F144",
+    "worker": 5,
+    "a": "R167",
+    "b": "R169"
+   },
+   {
+    "id": "F145",
+    "worker": 5,
+    "a": "R062",
+    "b": "R144"
+   },
+   {
+    "id": "F146",
+    "worker": 5,
+    "a": "R062",
+    "b": "R147"
+   },
+   {
+    "id": "F147",
+    "worker": 5,
+    "a": "R144",
+    "b": "R147"
+   },
+   {
+    "id": "F148",
+    "worker": 5,
+    "a": "R179",
+    "b": "R298"
+   },
+   {
+    "id": "F149",
+    "worker": 5,
+    "a": "R297",
+    "b": "R343"
+   },
+   {
+    "id": "F150",
+    "worker": 5,
+    "a": "R064",
+    "b": "R330"
+   },
+   {
+    "id": "F151",
+    "worker": 5,
+    "a": "R265",
+    "b": "R357"
+   },
+   {
+    "id": "F152",
+    "worker": 5,
+    "a": "R089",
+    "b": "R272"
+   },
+   {
+    "id": "F153",
+    "worker": 5,
+    "a": "R328",
+    "b": "R396"
+   },
+   {
+    "id": "F154",
+    "worker": 5,
+    "a": "R300",
+    "b": "R314"
+   },
+   {
+    "id": "F155",
+    "worker": 5,
+    "a": "R087",
+    "b": "R233"
+   },
+   {
+    "id": "F156",
+    "worker": 5,
+    "a": "R090",
+    "b": "R188"
+   },
+   {
+    "id": "F157",
+    "worker": 5,
+    "a": "R123",
+    "b": "R127"
+   },
+   {
+    "id": "F158",
+    "worker": 5,
+    "a": "R123",
+    "b": "R138"
+   },
+   {
+    "id": "F159",
+    "worker": 5,
+    "a": "R127",
+    "b": "R138"
+   },
+   {
+    "id": "F160",
+    "worker": 5,
+    "a": "R153",
+    "b": "R226"
+   }
+  ],
+  "silent": [],
+  "rejected": [],
+  "added": []
+ },
+ "unassigned": [],
+ "lost_between_agents": [],
+ "stopped": false,
+ "hand": {
+  "workers_right": 160,
+  "workers_wrong": 0,
+  "checker_right": 160
+ }
+}

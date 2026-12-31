@@ -1,0 +1,104 @@
+{
+ "run": "b1b0de38",
+ "batch": "M3A",
+ "size": 3,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 8,
+ "started": "2026-12-25T10:53:55+00:00",
+ "seconds": 12.82,
+ "cost": 0.640555,
+ "failed": false,
+ "score": {
+  "planted": 12,
+  "found": 12,
+  "false_alarms": 0,
+  "wrong": []
+ },
+ "findings": [
+  {
+   "project": "Meadow Pavilion",
+   "owner": "Priya",
+   "due": "2027-11-06",
+   "budget": 161000,
+   "moves": 5
+  },
+  {
+   "project": "Cobbler Yard",
+   "owner": "Henrik",
+   "due": "2027-04-20",
+   "budget": 279000,
+   "moves": 2
+  },
+  {
+   "project": "Maple Nursery",
+   "owner": "Clara",
+   "due": "2027-09-10",
+   "budget": 89000,
+   "moves": 3
+  }
+ ],
+ "calls": [
+  {
+   "step": "all projects",
+   "start": 0.0,
+   "end": 12.82,
+   "cost": 0.6405552999999999,
+   "turns": 6,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 8,
+     "outputTokens": 1525,
+     "cacheReadInputTokens": 161373,
+     "cacheCreationInputTokens": 152288,
+     "webSearchRequests": 0,
+     "costUSD": 0.6405552999999999,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 914,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 152288,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 11492,
+   "tools": [
+    {
+     "at": 1.4,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.5,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/meadow-pavilion.txt\"}"
+    },
+    {
+     "at": 2.9,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/cobbler-yard.txt\"}"
+    },
+    {
+     "at": 3.3,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/maple-nursery.txt\"}"
+    },
+    {
+     "at": 10.0,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"euro|pot |money|fund|budget\", \"path\": \"projects\", \"output_mode\": \"content\", \"-o\": false}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run b1b0de38.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of every project in projects/, 3 in all: Meadow Pavilion, Cobbler Yard, Maple Nursery.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Meadow Pavilion\", \"owner\": \"Priya\", \"due\": \"2027-11-06\", \"budget\": 161000, \"moves\": 5}, {\"project\": \"Cobbler Yard\", \"owner\": \"Henrik\", \"due\": \"2027-04-20\", \"budget\": 279000, \"moves\": 2}, {\"project\": \"Maple Nursery\", \"owner\": \"Clara\", \"due\": \"2027-09-10\", \"budget\": 89000, \"moves\": 3}]}"
+  }
+ ],
+ "stopped": false
+}

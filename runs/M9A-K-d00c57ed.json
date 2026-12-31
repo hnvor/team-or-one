@@ -1,0 +1,482 @@
+{
+ "run": "d00c57ed",
+ "batch": "M9A",
+ "size": 9,
+ "setup": "K",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 8,
+ "started": "2026-12-25T10:56:03+00:00",
+ "seconds": 11.86,
+ "cost": 1.874173,
+ "failed": false,
+ "score": {
+  "planted": 36,
+  "found": 35,
+  "false_alarms": 0,
+  "wrong": [
+   "Quarry Theatre: budget"
+  ]
+ },
+ "findings": [
+  {
+   "project": "Lantern Hotel",
+   "owner": "Yusuf",
+   "due": "2027-07-16",
+   "budget": 79000,
+   "moves": 4
+  },
+  {
+   "project": "Harbour Library",
+   "owner": "Leila",
+   "due": "2027-05-23",
+   "budget": 160000,
+   "moves": 4
+  },
+  {
+   "project": "Tannery Lofts",
+   "owner": "Nils",
+   "due": "2027-06-10",
+   "budget": 203000,
+   "moves": 3
+  },
+  {
+   "project": "Granary Market",
+   "owner": "Henrik",
+   "due": "2027-03-08",
+   "budget": 239000,
+   "moves": 5
+  },
+  {
+   "project": "Riverside Studios",
+   "owner": "Marek",
+   "due": "2027-11-18",
+   "budget": 204000,
+   "moves": 4
+  },
+  {
+   "project": "Hilltop Museum",
+   "owner": "Marek",
+   "due": "2027-03-05",
+   "budget": 326000,
+   "moves": 5
+  },
+  {
+   "project": "Pinewood Lodge",
+   "owner": "Oskar",
+   "due": "2027-08-29",
+   "budget": 133000,
+   "moves": 4
+  },
+  {
+   "project": "Quarry Theatre",
+   "owner": "Freya",
+   "due": "2027-04-18",
+   "budget": 163000,
+   "moves": 4
+  },
+  {
+   "project": "Maple Nursery",
+   "owner": "Henrik",
+   "due": "2027-03-11",
+   "budget": 183000,
+   "moves": 4
+  }
+ ],
+ "calls": [
+  {
+   "step": "project Pinewood Lodge",
+   "start": 0.0,
+   "end": 6.01,
+   "cost": 0.20743530000000002,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 486,
+     "cacheReadInputTokens": 10313,
+     "cacheCreationInputTokens": 50383,
+     "webSearchRequests": 0,
+     "costUSD": 0.20743530000000002,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 279,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 50383,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 4550,
+   "tools": [
+    {
+     "at": 1.5,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.5,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/pinewood-lodge.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Pinewood Lodge.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Pinewood Lodge\", \"owner\": \"Oskar\", \"due\": \"2027-08-29\", \"budget\": 133000, \"moves\": 4}]}"
+  },
+  {
+   "step": "project Harbour Library",
+   "start": 0.0,
+   "end": 6.37,
+   "cost": 0.20298470000000002,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 487,
+     "cacheReadInputTokens": 10307,
+     "cacheCreationInputTokens": 49268,
+     "webSearchRequests": 0,
+     "costUSD": 0.20298470000000002,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 287,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 49268,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 4996,
+   "tools": [
+    {
+     "at": 1.5,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.5,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/harbour-library.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Harbour Library.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Harbour Library\", \"owner\": \"Leila\", \"due\": \"2027-05-23\", \"budget\": 160000, \"moves\": 4}]}"
+  },
+  {
+   "step": "project Riverside Studios",
+   "start": 0.0,
+   "end": 6.48,
+   "cost": 0.2083229,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 546,
+     "cacheReadInputTokens": 10309,
+     "cacheCreationInputTokens": 50455,
+     "webSearchRequests": 0,
+     "costUSD": 0.2083229,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 344,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 50455,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 5169,
+   "tools": [
+    {
+     "at": 1.4,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.5,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/riverside-studios.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Riverside Studios.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Riverside Studios\", \"owner\": \"Marek\", \"due\": \"2027-11-18\", \"budget\": 204000, \"moves\": 4}]}"
+  },
+  {
+   "step": "project Tannery Lofts",
+   "start": 0.0,
+   "end": 6.54,
+   "cost": 0.20997960000000002,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 528,
+     "cacheReadInputTokens": 10316,
+     "cacheCreationInputTokens": 50914,
+     "webSearchRequests": 0,
+     "costUSD": 0.20997960000000002,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 324,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 50914,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 5207,
+   "tools": [
+    {
+     "at": 1.5,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.6,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/tannery-lofts.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Tannery Lofts.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Tannery Lofts\", \"owner\": \"Nils\", \"due\": \"2027-06-10\", \"budget\": 203000, \"moves\": 3}]}"
+  },
+  {
+   "step": "project Granary Market",
+   "start": 0.0,
+   "end": 6.58,
+   "cost": 0.2105189,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 542,
+     "cacheReadInputTokens": 10309,
+     "cacheCreationInputTokens": 51014,
+     "webSearchRequests": 0,
+     "costUSD": 0.2105189,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 343,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 51014,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 5178,
+   "tools": [
+    {
+     "at": 1.5,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.5,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/granary-market.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Granary Market.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Granary Market\", \"owner\": \"Henrik\", \"due\": \"2027-03-08\", \"budget\": 239000, \"moves\": 5}]}"
+  },
+  {
+   "step": "project Hilltop Museum",
+   "start": 0.0,
+   "end": 6.88,
+   "cost": 0.20511959999999999,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 510,
+     "cacheReadInputTokens": 10316,
+     "cacheCreationInputTokens": 49744,
+     "webSearchRequests": 0,
+     "costUSD": 0.20511959999999999,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 306,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 49744,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 5542,
+   "tools": [
+    {
+     "at": 1.5,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.6,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/hilltop-museum.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Hilltop Museum.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Hilltop Museum\", \"owner\": \"Marek\", \"due\": \"2027-03-05\", \"budget\": 326000, \"moves\": 5}]}"
+  },
+  {
+   "step": "project Quarry Theatre",
+   "start": 0.0,
+   "end": 9.01,
+   "cost": 0.2078676,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 886,
+     "cacheReadInputTokens": 10316,
+     "cacheCreationInputTokens": 49491,
+     "webSearchRequests": 0,
+     "costUSD": 0.2078676,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 682,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 49491,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 7686,
+   "tools": [
+    {
+     "at": 1.4,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.5,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/quarry-theatre.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Quarry Theatre.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Quarry Theatre\", \"owner\": \"Freya\", \"due\": \"2027-04-18\", \"budget\": 163000, \"moves\": 4}]}"
+  },
+  {
+   "step": "project Lantern Hotel",
+   "start": 0.0,
+   "end": 9.4,
+   "cost": 0.22058419999999998,
+   "turns": 4,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 8,
+     "outputTokens": 784,
+     "cacheReadInputTokens": 63882,
+     "cacheCreationInputTokens": 51585,
+     "webSearchRequests": 0,
+     "costUSD": 0.22058419999999998,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 342,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 51585,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 8048,
+   "tools": [
+    {
+     "at": 1.5,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 2.7,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/lantern-hotel.txt\"}"
+    },
+    {
+     "at": 7.4,
+     "tool": "Grep",
+     "input": "{\"pattern\": \"euro|EUR|€|/d,/d{3}|budget|money|grand|thousand|taken (over|off)|hand(s|ed)? (it )?over|in charge|from now on[^.]*/b(runs|leads)|keys\", \"path\": \"projects/lantern-hotel.txt\", \"output_mode\": \"content\", \"-o\": true}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Lantern Hotel.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Lantern Hotel\", \"owner\": \"Yusuf\", \"due\": \"2027-07-16\", \"budget\": 79000, \"moves\": 4}]}"
+  },
+  {
+   "step": "project Maple Nursery",
+   "start": 6.01,
+   "end": 11.86,
+   "cost": 0.2013603,
+   "turns": 3,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 6,
+     "outputTokens": 461,
+     "cacheReadInputTokens": 10583,
+     "cacheCreationInputTokens": 48920,
+     "webSearchRequests": 0,
+     "costUSD": 0.2013603,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 258,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 48920,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 4555,
+   "tools": [
+    {
+     "at": 7.4,
+     "tool": "Glob",
+     "input": "{\"pattern\": \"projects/**/*\"}"
+    },
+    {
+     "at": 8.5,
+     "tool": "Read",
+     "input": "{\"file_path\": \"projects/maple-nursery.txt\"}"
+    }
+   ],
+   "denied": 0,
+   "system": "Run d00c57ed.\n{{rules rules_diaries.md}}",
+   "prompt": "Work out the state of the project Maple Nursery.\nWhen you are done, answer with one JSON object and nothing else: {\"projects\": [{\"project\": \"...\", \"owner\": \"...\", \"due\": \"2027-01-31\", \"budget\": 0, \"moves\": 0}, ...]}",
+   "answer": "{\"projects\": [{\"project\": \"Maple Nursery\", \"owner\": \"Henrik\", \"due\": \"2027-03-11\", \"budget\": 183000, \"moves\": 4}]}"
+  }
+ ],
+ "stopped": false
+}

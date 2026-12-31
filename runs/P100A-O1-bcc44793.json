@@ -1,0 +1,230 @@
+{
+ "run": "bcc44793",
+ "batch": "P100A",
+ "size": 100,
+ "setup": "O1",
+ "auth": "subscription",
+ "model": "sonnet",
+ "effort": "medium",
+ "parallel": 4,
+ "started": "2026-12-25T10:03:16+00:00",
+ "seconds": 17.0,
+ "cost": 0.054702,
+ "failed": false,
+ "score": {
+  "planted": 43,
+  "found": 43,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "missed_eur": 0
+ },
+ "findings": [
+  {
+   "a": "R016",
+   "b": "R054"
+  },
+  {
+   "a": "R003",
+   "b": "R036"
+  },
+  {
+   "a": "R007",
+   "b": "R050"
+  },
+  {
+   "a": "R007",
+   "b": "R089"
+  },
+  {
+   "a": "R050",
+   "b": "R089"
+  },
+  {
+   "a": "R077",
+   "b": "R098"
+  },
+  {
+   "a": "R027",
+   "b": "R093"
+  },
+  {
+   "a": "R005",
+   "b": "R063"
+  },
+  {
+   "a": "R008",
+   "b": "R043"
+  },
+  {
+   "a": "R010",
+   "b": "R083"
+  },
+  {
+   "a": "R011",
+   "b": "R074"
+  },
+  {
+   "a": "R013",
+   "b": "R065"
+  },
+  {
+   "a": "R051",
+   "b": "R065"
+  },
+  {
+   "a": "R013",
+   "b": "R051"
+  },
+  {
+   "a": "R014",
+   "b": "R030"
+  },
+  {
+   "a": "R015",
+   "b": "R087"
+  },
+  {
+   "a": "R017",
+   "b": "R095"
+  },
+  {
+   "a": "R018",
+   "b": "R035"
+  },
+  {
+   "a": "R018",
+   "b": "R072"
+  },
+  {
+   "a": "R035",
+   "b": "R072"
+  },
+  {
+   "a": "R019",
+   "b": "R091"
+  },
+  {
+   "a": "R020",
+   "b": "R038"
+  },
+  {
+   "a": "R020",
+   "b": "R086"
+  },
+  {
+   "a": "R038",
+   "b": "R086"
+  },
+  {
+   "a": "R023",
+   "b": "R031"
+  },
+  {
+   "a": "R025",
+   "b": "R076"
+  },
+  {
+   "a": "R025",
+   "b": "R088"
+  },
+  {
+   "a": "R076",
+   "b": "R088"
+  },
+  {
+   "a": "R026",
+   "b": "R097"
+  },
+  {
+   "a": "R028",
+   "b": "R033"
+  },
+  {
+   "a": "R028",
+   "b": "R094"
+  },
+  {
+   "a": "R033",
+   "b": "R094"
+  },
+  {
+   "a": "R029",
+   "b": "R070"
+  },
+  {
+   "a": "R029",
+   "b": "R084"
+  },
+  {
+   "a": "R070",
+   "b": "R084"
+  },
+  {
+   "a": "R039",
+   "b": "R049"
+  },
+  {
+   "a": "R039",
+   "b": "R057"
+  },
+  {
+   "a": "R049",
+   "b": "R057"
+  },
+  {
+   "a": "R041",
+   "b": "R055"
+  },
+  {
+   "a": "R053",
+   "b": "R075"
+  },
+  {
+   "a": "R062",
+   "b": "R085"
+  },
+  {
+   "a": "R067",
+   "b": "R100"
+  },
+  {
+   "a": "R073",
+   "b": "R092"
+  }
+ ],
+ "calls": [
+  {
+   "step": "check everything",
+   "start": 0.02,
+   "end": 17.0,
+   "cost": 0.054702,
+   "turns": 1,
+   "error": null,
+   "models": {
+    "claude-sonnet-5-6": {
+     "inputTokens": 2,
+     "outputTokens": 2879,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 6477,
+     "webSearchRequests": 0,
+     "costUSD": 0.054702,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 2139,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 6477,
+     "canonicalModel": "claude-sonnet-5-6",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "api_ms": 15798,
+   "system": "Run bcc44793.\n{{rules rules_people.md}}",
+   "prompt": "Find every matching pair in the records below.\nAnswer with one JSON object and nothing else: {\"findings\": [{\"a\": \"R001\", \"b\": \"R002\"}, ...]}\n\n{{doc R001}}\n\n{{doc R002}}\n\n{{doc R003}}\n\n{{doc R004}}\n\n{{doc R005}}\n\n{{doc R006}}\n\n{{doc R007}}\n\n{{doc R008}}\n\n{{doc R009}}\n\n{{doc R010}}\n\n{{doc R011}}\n\n{{doc R012}}\n\n{{doc R013}}\n\n{{doc R014}}\n\n{{doc R015}}\n\n{{doc R016}}\n\n{{doc R017}}\n\n{{doc R018}}\n\n{{doc R019}}\n\n{{doc R020}}\n\n{{doc R021}}\n\n{{doc R022}}\n\n{{doc R023}}\n\n{{doc R024}}\n\n{{doc R025}}\n\n{{doc R026}}\n\n{{doc R027}}\n\n{{doc R028}}\n\n{{doc R029}}\n\n{{doc R030}}\n\n{{doc R031}}\n\n{{doc R032}}\n\n{{doc R033}}\n\n{{doc R034}}\n\n{{doc R035}}\n\n{{doc R036}}\n\n{{doc R037}}\n\n{{doc R038}}\n\n{{doc R039}}\n\n{{doc R040}}\n\n{{doc R041}}\n\n{{doc R042}}\n\n{{doc R043}}\n\n{{doc R044}}\n\n{{doc R045}}\n\n{{doc R046}}\n\n{{doc R047}}\n\n{{doc R048}}\n\n{{doc R049}}\n\n{{doc R050}}\n\n{{doc R051}}\n\n{{doc R052}}\n\n{{doc R053}}\n\n{{doc R054}}\n\n{{doc R055}}\n\n{{doc R056}}\n\n{{doc R057}}\n\n{{doc R058}}\n\n{{doc R059}}\n\n{{doc R060}}\n\n{{doc R061}}\n\n{{doc R062}}\n\n{{doc R063}}\n\n{{doc R064}}\n\n{{doc R065}}\n\n{{doc R066}}\n\n{{doc R067}}\n\n{{doc R068}}\n\n{{doc R069}}\n\n{{doc R070}}\n\n{{doc R071}}\n\n{{doc R072}}\n\n{{doc R073}}\n\n{{doc R074}}\n\n{{doc R075}}\n\n{{doc R076}}\n\n{{doc R077}}\n\n{{doc R078}}\n\n{{doc R079}}\n\n{{doc R080}}\n\n{{doc R081}}\n\n{{doc R082}}\n\n{{doc R083}}\n\n{{doc R084}}\n\n{{doc R085}}\n\n{{doc R086}}\n\n{{doc R087}}\n\n{{doc R088}}\n\n{{doc R089}}\n\n{{doc R090}}\n\n{{doc R091}}\n\n{{doc R092}}\n\n{{doc R093}}\n\n{{doc R094}}\n\n{{doc R095}}\n\n{{doc R096}}\n\n{{doc R097}}\n\n{{doc R098}}\n\n{{doc R099}}\n\n{{doc R100}}",
+   "answer": "{\"findings\": [{\"a\": \"R016\", \"b\": \"R054\"}, {\"a\": \"R003\", \"b\": \"R036\"}, {\"a\": \"R007\", \"b\": \"R050\"}, {\"a\": \"R007\", \"b\": \"R089\"}, {\"a\": \"R050\", \"b\": \"R089\"}, {\"a\": \"R077\", \"b\": \"R098\"}, {\"a\": \"R027\", \"b\": \"R093\"}, {\"a\": \"R005\", \"b\": \"R063\"}, {\"a\": \"R008\", \"b\": \"R043\"}, {\"a\": \"R010\", \"b\": \"R083\"}, {\"a\": \"R011\", \"b\": \"R074\"}, {\"a\": \"R013\", \"b\": \"R065\"}, {\"a\": \"R051\", \"b\": \"R065\"}, {\"a\": \"R013\", \"b\": \"R051\"}, {\"a\": \"R014\", \"b\": \"R030\"}, {\"a\": \"R015\", \"b\": \"R087\"}, {\"a\": \"R017\", \"b\": \"R095\"}, {\"a\": \"R018\", \"b\": \"R035\"}, {\"a\": \"R018\", \"b\": \"R072\"}, {\"a\": \"R035\", \"b\": \"R072\"}, {\"a\": \"R019\", \"b\": \"R091\"}, {\"a\": \"R020\", \"b\": \"R038\"}, {\"a\": \"R020\", \"b\": \"R086\"}, {\"a\": \"R038\", \"b\": \"R086\"}, {\"a\": \"R023\", \"b\": \"R031\"}, {\"a\": \"R025\", \"b\": \"R076\"}, {\"a\": \"R025\", \"b\": \"R088\"}, {\"a\": \"R076\", \"b\": \"R088\"}, {\"a\": \"R026\", \"b\": \"R097\"}, {\"a\": \"R028\", \"b\": \"R033\"}, {\"a\": \"R028\", \"b\": \"R094\"}, {\"a\": \"R033\", \"b\": \"R094\"}, {\"a\": \"R029\", \"b\": \"R070\"}, {\"a\": \"R029\", \"b\": \"R084\"}, {\"a\": \"R070\", \"b\": \"R084\"}, {\"a\": \"R039\", \"b\": \"R049\"}, {\"a\": \"R039\", \"b\": \"R057\"}, {\"a\": \"R049\", \"b\": \"R057\"}, {\"a\": \"R041\", \"b\": \"R055\"}, {\"a\": \"R053\", \"b\": \"R075\"}, {\"a\": \"R062\", \"b\": \"R085\"}, {\"a\": \"R067\", \"b\": \"R100\"}, {\"a\": \"R073\", \"b\": \"R092\"}]}"
+  }
+ ],
+ "stopped": false
+}
